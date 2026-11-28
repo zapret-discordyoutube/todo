@@ -15,7 +15,7 @@ image: ZapretKVN/attachments/zapret-kvn-windows-header.jpg
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [jzesawgjsz.zapret.moe/ZapretKVN/ZapretKVN](https://jzesawgjsz.zapret.moe/ZapretKVN/ZapretKVN)
+> Актуальная версия этой страницы — на основной вики: [ojfrkwejcc.zapret.moe/ZapretKVN/ZapretKVN](https://ojfrkwejcc.zapret.moe/ZapretKVN/ZapretKVN)
 
 # 🛡 Zapret KVN: всё о приложении в одном месте
 
@@ -30,6 +30,7 @@ image: ZapretKVN/attachments/zapret-kvn-windows-header.jpg
 |---|---|---|
 | 🖥 Windows | Что такое Zapret KVN и Zapret 2 GUI, как работает каждая, два режима («Прокси» и «VPN (TUN)»), сравнение и подсказка, что выбрать | [[ZapretKVN/zapret-kvn-windows\|Zapret KVN и Zapret 2 GUI: что это и чем отличаются]] |
 | 🤖 Android | Что скачать, как добавить подписку, какие приложения пускать через VPN, второй Telegram, избранные серверы, автоматизация через Tasker | [[ZapretKVN/android\|VPN на Android: ZapretKVN по шагам]] |
+| 🧪 Windows, новое приложение | Пробная сборка Zapret KVN, переписанная на C#: где скачать, как подключиться, обновление по файлам, структурный редактор маршрутов, чего ещё нет | [[ZapretKVN/zapret-kvn-next\|Новый Zapret KVN для Windows: пробная сборка и первые шаги]] |
 
 ## С чего начать
 
@@ -50,4 +51,4 @@ image: ZapretKVN/attachments/zapret-kvn-windows-header.jpg
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/ZapretKVN/ZapretKVN.md) · [скачать весь репозиторий одним zip-архивом](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://ywumezrlvv.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/ZapretKVN/ZapretKVN.md) · [скачать весь репозиторий одним zip-архивом](https://ywumezrlvv.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
