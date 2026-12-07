@@ -69,7 +69,7 @@ If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it
 
 1. Open the app and add the link as a subscription: in ZapretKVN for Android «Серверы» → «Ссылка» → paste; in Zapret KVN for Windows — add a subscription by link; in Clash apps — «Profiles» → add by URL.
 2. If the server list is empty, refresh the subscription. An empty list explains itself: its entries say what to do, for example «⚠️ No keys yet — open the bot».
-3. Pick a server and press the big connect button. Android and iPhone ask for VPN permission the first time — allow it.
+3. Pick a server and press the big connect button. Android and iPhone ask for VPN permission the first time — allow it. Some servers are named «exit · entry», for example «🇳🇱 Hihihaha · Timentry»: the first word is the server abroad whose address you use on the internet (the flag is its country), the second is the server in Russia the app connects to, so your provider sees only the entry. Each pair is a server with its own key; its two lines ending in «· v25» and «· v26» are two ways to reach the same entry (gRPC and WebSocket) with the same key. If a pair stops opening, pick another pair with the same exit.
 4. Check: open YouTube or a site that does not open without a VPN.
 
 In Mihomo apps (Clash Mi, Clash Verge Rev) the choice is in the group «🌐 VPnBot»: «🛡 Stable» keeps the first working server, «⚡ By latency» picks the fastest one, «👆 Manual choice» is any server from the list. If your bot is in Russian, these groups have Russian names.
