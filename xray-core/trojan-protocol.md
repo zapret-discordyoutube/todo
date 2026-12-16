@@ -21,12 +21,15 @@ aliases:
   - trojan without TLS is prohibited
   - Ссылка trojan://
 description: "Протокол Trojan простыми словами и по коду Xray-core 26.11.9: что это, как он обходит блокировки, с чем работает и с чем нет, чем хорош и плох, как его распознают в Китае и в России и стоит ли выбирать его в 2027 году."
+image: xray-core/attachments/trojan-protocol-cover.jpg
 ---
 
 > [!mirror] Резервное зеркало
 > Актуальная версия этой страницы — на основной вики: [rzezohmtuo.zapret.moe/xray-core/trojan-protocol](https://rzezohmtuo.zapret.moe/xray-core/trojan-protocol)
 
 # 🐴 Протокол Trojan: что это, как работает и нужен ли он в 2027 году
+
+![[trojan-protocol-cover.jpg]]
 
 > [!info] О чём заметка
 > **Trojan** — один из старейших способов подключаться к VPN-серверу так, чтобы это было похоже на обычный заход на сайт. Его до сих пор предлагают многие панели, подписки и приложения: v2rayN, v2rayNG, Hiddify, Happ, Streisand, Clash Verge Rev. Здесь простыми словами разобрано, как он устроен, почему его когда-то считали неуловимым, с чем он работает, а с чем нет, как его научились замечать и стоит ли выбирать его сейчас.
