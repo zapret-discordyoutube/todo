@@ -15,7 +15,7 @@ description: "Настройка Zapret 2 GUI для новичков: выбо�
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [wiki2.zapret.moe/Zapret2/guide](https://wiki2.zapret.moe/Zapret2/guide)
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret2/guide](https://mnziyyxqvx.zapret.moe/Zapret2/guide)
 
 # 🚀 Как настроить под себя [[Zapret2]] GUI (гайд на настройку)
 
@@ -135,6 +135,7 @@ Zapret — [[Zapret/about#Обход DPI (система ТСПУ)|автоно�
 - Сайт ещё не в пресете — [[add-profile|как добавить свой профиль]]; домены сайта находят через [[find-site-domains|вкладку «Сеть» в браузере]], а набор доменов и портов для собственной категории описан в [[Создание своей категории|отдельной заметке]].
 - Какой-то сайт, наоборот, нужно оставить без обхода — [[exclusions|как исключить сайт]].
 - Игра, которая не подключается, — [[find-game-strategy|как подобрать стратегию для игры]].
+- Обход нужен только одной программе (игре, Discord, браузеру) или, наоборот, программу надо оставить без обхода — кнопка «Программы» в «Настройке пресета» и поле «Программы» в условиях профиля, см. [[Zapret/programs-filter-examples|примеры фильтра по программам]].
 - Не понятно, какой профиль сработал, — [[log-analyzer|анализ лога]].
 - Сайт сам закрылся для России, и дело не в блокировке провайдера — [[hosts|Редактор hosts]].
 
@@ -156,4 +157,4 @@ Zapret — [[Zapret/about#Обход DPI (система ТСПУ)|автоно�
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/guide.md) · [скачать весь репозиторий одним zip-архивом](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/guide.md) · [скачать весь репозиторий одним zip-архивом](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).

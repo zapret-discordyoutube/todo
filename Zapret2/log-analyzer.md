@@ -19,7 +19,7 @@ description: "Как читать debug-лог winws2 через «Анализ 
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [jzesawgjsz.zapret.moe/Zapret2/log-analyzer](https://jzesawgjsz.zapret.moe/Zapret2/log-analyzer)
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret2/log-analyzer](https://mnziyyxqvx.zapret.moe/Zapret2/log-analyzer)
 
 # 🔬 Анализ лога winws2: как читать debug-лог через GUI
 
@@ -266,6 +266,16 @@ DROPPING delayed packet #1
 > [!tip] Быстрый фильтр при разборе
 > Включите «Только modified/drop» — останутся лишь соединения, которые Zapret реально трогал. Если проблемный ресурс из списка исчез — он не дурится (профиль `0 (no_action)` или его нет в логе), и дальше работайте по первой–второй строке таблицы выше.
 
+### Профиль по программе: строки applist
+
+Если в пресете есть профиль с [[Zapret/programs-filter|фильтром по программам]] (`--filter-applist`, например профиль Tanki X), при выборе профиля debug-лог показывает, чья это программа и подошла ли она:
+
+```
+applist 'tankix' check for 'tankix.exe' : positive
+```
+
+`tankix` — имя списка из строки `--applist`, `tankix.exe` — программа соединения, `positive` — программа в списке, профиль подходит; `negative` — не в списке, движок проверяет следующий профиль. Если программу узнать не удалось (соединение открылось до запуска Zapret), профиль с `--filter-applist` в выборе не участвует вовсе. В этом случае перезапустите программу и повторите. Примеры настроек — [[Zapret/programs-filter-examples|примеры фильтра по программам]].
+
 ## Анализатор вместо Wireshark и TCPView: собрать адреса и порты игры
 
 Классический путь собрать адреса игры или приложения для своего [[profile|профиля]] — TCPView и Wireshark (пошагово — в [[find-game-strategy|заметке про стратегию для игры]] и [[Создание своей категории]]). Но у обоих инструментов есть неудобства. Wireshark требует освоить фильтры захвата и не утонуть в потоке чужих пакетов — для разовой задачи это ощутимый порог входа. TCPView плохо дружит с UDP: протокол безсоединительный, и удалённый адрес у UDP-сокетов в таблице часто пуст (`*`) — как раз игровой трафик реального времени (матчи, голос) TCPView толком не показывает.
@@ -315,4 +325,4 @@ DROPPING delayed packet #1
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование и скачивание всего репозитория одним zip-архивом доступны в Forgejo: [исходник этой заметки](https://git2.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/log-analyzer.md) · [весь репозиторий](https://git2.zapret.moe/zapretdiscordyoutube/todo/src/branch/main).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование и скачивание всего репозитория одним zip-архивом доступны в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/log-analyzer.md) · [весь репозиторий](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main).
