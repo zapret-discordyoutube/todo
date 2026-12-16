@@ -13,6 +13,9 @@ aliases:
 description: "Как в Zapret 2 GUI профиль пресета выбирается по программе (tankix.exe и другие): что такое --applist и --filter-applist, как это устроено в Windows и где ограничения."
 ---
 
+> [!mirror] Резервное зеркало
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret/programs-filter](https://mnziyyxqvx.zapret.moe/Zapret/programs-filter)
+
 # 🪟 Фильтр по программам: профиль только для одной программы
 
 ## TL;DR
@@ -21,6 +24,7 @@ description: "Как в Zapret 2 GUI профиль пресета выбира�
 - С версии 21.1.7.320 это настраивается мышью: страница «Программы» для всего пресета и поле «Программы» в условиях профиля.
 - Во всех встроенных пресетах winws2 профили «Tanki X» и «Tanki X UDP» так и устроены — вместо списков сайтов и адресов игры.
 - В пресетах winws1 фильтра по программам нет: старый движок его не умеет.
+- Шесть готовых примеров (игра, торрент мимо обхода, обход только для браузеров и Discord, своя стратегия для приложения) — в заметке [[Zapret/programs-filter-examples|примеры фильтра по программам]].
 
 ## Как это работает
 
@@ -99,3 +103,9 @@ description: "Как в Zapret 2 GUI профиль пресета выбира�
 - [[Zapret/Как пользоваться Zapret|Как пользоваться Zapret]]
 - [[Zapret/Blockcheck|BlockCheck]]
 - [[Zapret/wssize|wssize и wssize_fixer]]
+- [[Zapret/programs-filter-examples|Примеры фильтра по программам]] — шесть готовых настроек с текстом пресета
+
+---
+
+> [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret/programs-filter.md) · [скачать весь репозиторий одним zip-архивом](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).

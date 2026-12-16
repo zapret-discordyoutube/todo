@@ -26,7 +26,7 @@ description: "Как исключить сайт из Zapret 2: профиль p
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [jzesawgjsz.zapret.moe/Zapret2/exclusions](https://jzesawgjsz.zapret.moe/Zapret2/exclusions)
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret2/exclusions](https://mnziyyxqvx.zapret.moe/Zapret2/exclusions)
 
 # 🚫 Исключения в Zapret 2: почему такой кнопки нет и как они устроены на самом деле
 
@@ -220,10 +220,11 @@ xn--p1ai
 - [[hostlist]] · [[ipset]] — списки доменов и IP, которыми наполняются исключения
 - [[add-profile|Как добавить свой профиль]] — практика создания профиля в GUI
 - [[find-game-strategy|Как найти стратегию для игры]] — широкие профили «Все сайты» с exclude-списками в деле
+- [[Zapret/programs-filter-examples|Исключение по программе]] — торрент-клиент или игра мимо обхода целиком, страница «Программы» (winws2, с версии 22.0.0.1)
 - [[symptom-not-cause|«Не работает» — это симптом]] — когда сайту нужен `pass`, а когда обход
 - [[preset|Пресет]] — контейнер, в котором живут все эти профили
 
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/exclusions.md) · [скачать весь репозиторий одним zip-архивом](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/exclusions.md) · [скачать весь репозиторий одним zip-архивом](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
