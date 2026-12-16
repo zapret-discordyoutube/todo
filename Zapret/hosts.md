@@ -20,7 +20,7 @@ image: Zapret/attachments/hosts-v22-editor.png
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [jzesawgjsz.zapret.moe/Zapret/hosts](https://jzesawgjsz.zapret.moe/Zapret/hosts)
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret/hosts](https://mnziyyxqvx.zapret.moe/Zapret/hosts)
 
 # Редактор hosts в Zapret 2 GUI: как открыть сайты, которые сами закрылись для России
 
@@ -91,7 +91,7 @@ image: Zapret/attachments/hosts-v22-editor.png
 
 ## Шаг 2. Сервисы «Напрямую»: включите выключатель
 
-В группе «Напрямую» — сервисы, у которых в hosts пишется их собственный адрес: Discord, YouTube, GitHub, WhatsApp, x.com, Rutor, Instagram и другие. Это помогает, когда провайдер ломает DNS или когда у сервиса закрыта часть адресов: программа записывает проверенный рабочий адрес. У каждой плитки — выключатель: включили — строки сразу записаны в hosts, выключили — убраны.
+В группе «Напрямую» — сервисы, у которых в hosts пишется их собственный адрес: Discord, YouTube, Превью YouTube (картинки роликов и аватары каналов: `i.ytimg.com`, `yt3.ggpht.com` и другие), GitHub, WhatsApp, x.com, Rutor, Facebook, Instagram и другие. Плитки «Превью YouTube» и «Facebook» появились в каталоге 2026.12.16.1 (Zapret 2 GUI 21.1.7.323). Это помогает, когда провайдер ломает DNS или когда у сервиса закрыта часть адресов: программа записывает проверенный рабочий адрес. У каждой плитки — выключатель: включили — строки сразу записаны в hosts, выключили — убраны.
 
 После записи сводка покажет «Записано — перезапустите браузер, чтобы изменения заработали». Браузер держит старые адреса в памяти, поэтому без перезапуска изменения не видны.
 
@@ -207,4 +207,4 @@ nslookup -vc chatgpt.com 8.8.8.8
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret/hosts.md) · [скачать весь репозиторий одним zip-архивом](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret/hosts.md) · [скачать весь репозиторий одним zip-архивом](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
