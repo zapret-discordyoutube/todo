@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s03-two-controls" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="v11-s03-two-controls-t v11-s03-two-controls-d">
+<title id="v11-s03-two-controls-t">Два контрольных опыта и три свидетеля</title>
+<desc id="v11-s03-two-controls-d">Два контрольных опыта в нашей лаборатории, без nfqws2, один и тот же запрос на 250 байт. Опыт 1, без игрушки: приложение сервера получило 250 байт, поток равен отправленному (True); на r0 и на s0 один пакет данных в 250 байт; контроль проходит. Опыт 2, с игрушкой в роутере: приложение сервера получило 0 байт, поток не равен отправленному (False); счётчик игрушки показал 6 пакетов, 1812 байт (1812 / 302 = 6); в записях на r0 шесть одинаковых пакетов по 250 байт с одним и тем же номером TCP (клиент не получил подтверждения и повторяет отправку, паузы 0,21; 0,21; 0,43; 0,83; 1,66 с в этом запуске, число повторов зависит от времени), на s0 ни одного пакета с данными клиента; контроль блокируется. Три свидетеля читаются по порядку: приложение сервера, счётчик, записи пакетов.</desc>
+<style>.v11-s03-two-controls{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s03-two-controls{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s03-two-controls .bg{fill:var(--bg)}
+.v11-s03-two-controls text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s03-two-controls .tk{font-weight:600;fill:var(--fg)}
+.v11-s03-two-controls .sm{font-size:14.5px}
+.v11-s03-two-controls .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s03-two-controls .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s03-two-controls .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s03-two-controls .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s03-two-controls .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s03-two-controls .mu{fill:var(--mute)}.v11-s03-two-controls .fg{fill:var(--fg)}.v11-s03-two-controls .acc{fill:var(--acc)}.v11-s03-two-controls .rej{fill:var(--rej)}.v11-s03-two-controls .ok{fill:var(--ok)}.v11-s03-two-controls .amb{fill:var(--amb)}
+.v11-s03-two-controls .c{text-anchor:middle}.v11-s03-two-controls .r{text-anchor:end}
+.v11-s03-two-controls .nos{stroke:none}
+.v11-s03-two-controls .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s03-two-controls .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s03-two-controls .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s03-two-controls .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s03-two-controls .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s03-two-controls .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s03-two-controls .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s03-two-controls .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s03-two-controls .fa{fill:var(--acc);stroke:none}
+.v11-s03-two-controls .fo{fill:var(--ok);stroke:none}
+.v11-s03-two-controls .fr{fill:var(--rej);stroke:none}
+.v11-s03-two-controls .fm{fill:var(--line);stroke:none}
+.v11-s03-two-controls .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s03-two-controls .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s03-two-controls .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s03-two-controls .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s03-two-controls .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s03-two-controls .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s03-two-controls .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s03-two-controls .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s03-two-controls .hf{fill:var(--fg2)}.v11-s03-two-controls .ha{fill:var(--acc)}.v11-s03-two-controls .hr{fill:var(--rej)}.v11-s03-two-controls .hm{fill:var(--mute)}.v11-s03-two-controls .ho{fill:var(--ok)}.v11-s03-two-controls .hb{fill:var(--amb)}
+.v11-s03-two-controls .a{animation-duration:28s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s03-two-controls .a{animation:none}.v11-s03-two-controls .tr{display:none}}
+@keyframes v11-s03-two-controls-k1{0.0%{opacity:0}1.071%{opacity:0}3.929%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e1{animation-name:v11-s03-two-controls-k1}
+@keyframes v11-s03-two-controls-k2{0.0%{opacity:0}5.357%{opacity:0}8.214%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e2{animation-name:v11-s03-two-controls-k2}
+@keyframes v11-s03-two-controls-k3{0.0%{opacity:0}10.714%{opacity:0}13.571%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e3{animation-name:v11-s03-two-controls-k3}
+@keyframes v11-s03-two-controls-k4{0.0%{opacity:0}21.429%{opacity:0}24.286%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e4{animation-name:v11-s03-two-controls-k4}
+@keyframes v11-s03-two-controls-k5{0.0%{opacity:0}32.143%{opacity:0}35.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e5{animation-name:v11-s03-two-controls-k5}
+@keyframes v11-s03-two-controls-k6{0.0%{opacity:0}42.857%{opacity:0}45.714%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e6{animation-name:v11-s03-two-controls-k6}
+@keyframes v11-s03-two-controls-k7{0.0%{opacity:0}53.571%{opacity:0}56.429%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e7{animation-name:v11-s03-two-controls-k7}
+@keyframes v11-s03-two-controls-k8{0.0%{opacity:0}64.286%{opacity:0}67.143%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s03-two-controls .e8{animation-name:v11-s03-two-controls-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="540"/>
+<g class="a e1"><text class="cap" x="20" y="24">два контрольных опыта, три свидетеля</text><text class="sm mu" x="20" y="46">один и тот же запрос на 250 байт, без nfqws2; в нашей лаборатории, против нашей игрушки</text></g>
+<g class="a e2"><rect class="bxo" x="180" y="64" width="370" height="40" rx="10"/><text class="mk c" x="365" y="89">опыт 1: без игрушки</text><rect class="bxr" x="560" y="64" width="380" height="40" rx="10"/><text class="mk c" x="750" y="89">опыт 2: с игрушкой в роутере</text></g>
+<g class="a e3"><rect class="bxo" x="20" y="116" width="150" height="76" rx="10"/><text class="mk" x="34" y="146">1</text><text class="sm tk" x="34" y="168">сервер</text><rect class="bx" x="180" y="116" width="370" height="76" rx="8"/><rect class="bx" x="560" y="116" width="380" height="76" rx="8"/><text class="sm" x="196" y="146">total 250, поток равен</text><text class="sm" x="196" y="168">отправленному: True</text><text class="sm" x="576" y="146">total 0, поток равен</text><text class="sm" x="576" y="168">отправленному: False</text></g>
+<g class="a e4"><rect class="bxb" x="20" y="202" width="150" height="76" rx="10"/><text class="mk" x="34" y="232">2</text><text class="sm tk" x="34" y="254">счётчик</text><rect class="bx" x="180" y="202" width="370" height="76" rx="8"/><rect class="bx" x="560" y="202" width="380" height="76" rx="8"/><text class="sm" x="196" y="232">правила нет, считать нечего</text><text class="sm" x="576" y="232">packets 6, bytes 1812</text><text class="sm" x="576" y="254">1812 / 302 = 6 пакетов</text></g>
+<g class="a e5"><rect class="bxa" x="20" y="288" width="150" height="128" rx="10"/><text class="mk" x="34" y="318">3</text><text class="sm tk" x="34" y="340">записи</text><rect class="bx" x="180" y="288" width="370" height="128" rx="8"/><rect class="bx" x="560" y="288" width="380" height="128" rx="8"/><text class="sm" x="196" y="318">r0: один пакет данных, 250 байт</text><text class="sm" x="196" y="340">s0: тот же один пакет</text><text class="sm" x="576" y="312">r0: шесть одинаковых пакетов по 250 байт,</text><text class="sm" x="576" y="332">один и тот же номер TCP</text><text class="sm" x="576" y="354">s0: ни одного пакета с данными клиента</text></g>
+<g class="a e6"><rect class="fr" x="576" y="372" width="6" height="22" rx="2"/><rect class="fr" x="596.748502994012" y="372" width="6" height="22" rx="2"/><rect class="fr" x="617.497005988024" y="372" width="6" height="22" rx="2"/><rect class="fr" x="659.9820359281437" y="372" width="6" height="22" rx="2"/><rect class="fr" x="741.9880239520958" y="372" width="6" height="22" rx="2"/><rect class="fr" x="906" y="372" width="6" height="22" rx="2"/><text class="mt mu" x="576" y="410">паузы, с: 0,21 · 0,21 · 0,43 · 0,83 · 1,66</text></g>
+<g class="a e7"><rect class="bxo" x="180" y="426" width="370" height="32" rx="16"/><text class="mk c ok" x="365" y="447">контроль 1: проходит</text><rect class="bxr" x="560" y="426" width="380" height="32" rx="16"/><text class="mk c rej" x="750" y="447">контроль 2: блокируется</text></g>
+<g class="a e8"><text class="sm tk" x="20" y="490">теперь два контроля: без приёма запрос проходит, с игрушкой без приёма блокируется</text><text class="sm mu" x="20" y="512">число повторов зависит от времени, это не правило опыта</text></g>
+</svg>

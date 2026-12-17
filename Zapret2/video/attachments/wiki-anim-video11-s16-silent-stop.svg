@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s16-silent-stop" viewBox="0 0 960 500" width="960" height="500" role="img" aria-labelledby="v11-s16-silent-stop-t v11-s16-silent-stop-d">
+<title id="v11-s16-silent-stop-t">Два тихих отказа: список и ворота вызова</title>
+<desc id="v11-s16-silent-stop-d">Два случая, когда стратегия «молча не сработала», в нашем тесте. Слева: все списки дали negative, журнал печатает «desync profile 0 (no_action) matches» и «no lua functions in this profile», приветствие уходит целым: на проводе клиента один пакет PA 250 (приложение отдало 250 байт одним куском). Справа: профиль для порта 80 (--filter-tcp=80, без --filter-l7) с --payload=tls_client_hello, а отправлен запрос HTTP; красная строка «* lua 'multisplit_1_2' : payload_type 'http_req' does not satisfy filter» (nfq2/desync.c:1090), «packet: id=4 pass unmodified», на проводе один пакет PA 81 (81 байт). Ничего не сломалось, просто тихо не сработало. Ниже: профиль с автоматическим списком выигрывает, когда имя известно (строка «autohostlist profile 2 ... wins because hostname is known», nfq2/desync.c:277-281); по комментарию в коде (desync.c:276) он выигрывает, попало имя в списки или нет, но случай «нет ни в каких списках» мы не запускали и как пополняется список не проверяли.</desc>
+<style>.v11-s16-silent-stop{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s16-silent-stop{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s16-silent-stop .bg{fill:var(--bg)}
+.v11-s16-silent-stop text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s16-silent-stop .tk{font-weight:600;fill:var(--fg)}
+.v11-s16-silent-stop .sm{font-size:14.5px}
+.v11-s16-silent-stop .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s16-silent-stop .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s16-silent-stop .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s16-silent-stop .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s16-silent-stop .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s16-silent-stop .mu{fill:var(--mute)}.v11-s16-silent-stop .fg{fill:var(--fg)}.v11-s16-silent-stop .acc{fill:var(--acc)}.v11-s16-silent-stop .rej{fill:var(--rej)}.v11-s16-silent-stop .ok{fill:var(--ok)}.v11-s16-silent-stop .amb{fill:var(--amb)}
+.v11-s16-silent-stop .c{text-anchor:middle}.v11-s16-silent-stop .r{text-anchor:end}
+.v11-s16-silent-stop .nos{stroke:none}
+.v11-s16-silent-stop .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s16-silent-stop .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s16-silent-stop .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s16-silent-stop .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s16-silent-stop .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s16-silent-stop .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s16-silent-stop .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s16-silent-stop .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s16-silent-stop .fa{fill:var(--acc);stroke:none}
+.v11-s16-silent-stop .fo{fill:var(--ok);stroke:none}
+.v11-s16-silent-stop .fr{fill:var(--rej);stroke:none}
+.v11-s16-silent-stop .fm{fill:var(--line);stroke:none}
+.v11-s16-silent-stop .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s16-silent-stop .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s16-silent-stop .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s16-silent-stop .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s16-silent-stop .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s16-silent-stop .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s16-silent-stop .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s16-silent-stop .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s16-silent-stop .hf{fill:var(--fg2)}.v11-s16-silent-stop .ha{fill:var(--acc)}.v11-s16-silent-stop .hr{fill:var(--rej)}.v11-s16-silent-stop .hm{fill:var(--mute)}.v11-s16-silent-stop .ho{fill:var(--ok)}.v11-s16-silent-stop .hb{fill:var(--amb)}
+.v11-s16-silent-stop .a{animation-duration:22s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s16-silent-stop .a{animation:none}}
+@keyframes v11-s16-silent-stop-k1{0%{opacity:0}1.364%{opacity:0}5.455%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e1{animation-name:v11-s16-silent-stop-k1}
+@keyframes v11-s16-silent-stop-k2{0%{opacity:0}9.091%{opacity:0}13.182%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e2{animation-name:v11-s16-silent-stop-k2}
+@keyframes v11-s16-silent-stop-k3{0%{opacity:0}20.455%{opacity:0}24.545%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e3{animation-name:v11-s16-silent-stop-k3}
+@keyframes v11-s16-silent-stop-k4{0%{opacity:0}31.818%{opacity:0}35.909%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e4{animation-name:v11-s16-silent-stop-k4}
+@keyframes v11-s16-silent-stop-k5{0%{opacity:0}43.182%{opacity:0}47.273%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e5{animation-name:v11-s16-silent-stop-k5}
+@keyframes v11-s16-silent-stop-k6{0%{opacity:0}52.273%{opacity:0}56.364%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e6{animation-name:v11-s16-silent-stop-k6}
+@keyframes v11-s16-silent-stop-k7{0%{opacity:0}61.364%{opacity:0}65.455%{opacity:1}94.545%{opacity:1}98.182%{opacity:0}100%{opacity:0}}.v11-s16-silent-stop .e7{animation-name:v11-s16-silent-stop-k7}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="500"/>
+<g class="a e1"><text class="cap" x="20" y="24">два тихих «не сработало»: на проводе приветствие целым</text><text class="sm mu" x="20" y="46">в нашем тесте; ни одной ошибки программа не печатает</text></g>
+<g class="a e2"><rect class="bxb" x="20" y="66" width="450" height="230" rx="10"/><text class="sm tk" x="34" y="92">профиль ноль: все списки negative</text><text class="mt " x="34" y="120">desync profile 0 (no_action) matches</text><text class="mt " x="34" y="139">no lua functions in this profile</text><text class="sm" x="34" y="164">профиль ноль пуст: стратегий в нём нет, приветствие</text><text class="sm" x="34" y="184">уходит целым</text></g>
+<g class="a e3"><text class="cap" x="34" y="218">на проводе (интерфейс клиента)</text><rect class="bxa" x="34" y="230" width="150" height="30" rx="6"/><text class="mk c" x="109" y="250">PA 250</text><text class="sm" x="198" y="250">приложение: 250 байт, один кусок</text></g>
+<g class="a e4"><rect class="bxr" x="490" y="66" width="450" height="230" rx="10"/><text class="sm tk" x="504" y="92">ворота: не тот вид данных</text><text class="mt " x="504" y="120">--filter-tcp=80 --payload=tls_client_hello</text><text class="mt " x="504" y="139">отправлен запрос HTTP (порт 80)</text><text class="mt rej" x="504" y="158">* lua 'multisplit_1_2' : payload_type</text><text class="mt rej" x="504" y="177">  'http_req' does not satisfy filter</text><text class="mt " x="504" y="196">packet: id=4 pass unmodified</text></g>
+<g class="a e5"><text class="cap" x="504" y="218">на проводе (интерфейс клиента)</text><rect class="bxa" x="504" y="230" width="150" height="30" rx="6"/><text class="mk c" x="579" y="250">PA 81</text><text class="sm" x="668" y="250">81 байт, один кусок</text></g>
+<g class="a e6"><text class="sm tk" x="20" y="322">ничего не сломалось, просто тихо не сработало;</text><text class="sm tk" x="20" y="340">в профиле вид данных «приветствие TLS», а ушёл запрос HTTP (nfq2/desync.c:1090)</text></g>
+<g class="a e7"><rect class="bx" x="20" y="352" width="920" height="126" rx="10"/><text class="sm tk" x="34" y="376">профиль с автоматическим списком: выигрывает, когда имя известно</text><text class="mt" x="34" y="398">autohostlist profile 2 ... wins because hostname is known</text><text class="sm" x="34" y="424">в нашем тесте строка есть (nfq2/desync.c:277-281); по комментарию в коде (:276)</text><text class="sm" x="34" y="442">профиль выигрывает, попало имя в списки или нет.</text><text class="sm mu" x="34" y="462">случая «нет ни в каких списках» мы не запускали; как список пополняется, не проверяли</text></g>
+</svg>

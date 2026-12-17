@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s15-packet-block" viewBox="0 0 960 596" width="960" height="596" role="img" aria-labelledby="v11-s15-packet-block-t v11-s15-packet-block-d">
+<title id="v11-s15-packet-block-t">Блок пакета в журнале: шесть групп строк</title>
+<desc id="v11-s15-packet-block-d">Блок четвёртого пакета опыта с разрезальщиком (приветствие TLS, 250 байт данных) занимает 32 строки журнала и делится на шесть групп. 1) заголовок «packet: id=4 len=302 mark=00000000 ifin=(0) ifout=c0(3)» (nfq2/nfqws.c:316): номер пакета в очереди, длина 302 = 20 байт заголовка IP + 32 байта заголовка TCP + 250 байт данных. 2) две строки: «IP4:» с адресами и портами и «TCP: len=250 : 16 03 01 00 F5 ...» (nfq2/desync.c:144 и 160). 3) 15 строк находок: «packet contains tls_client_hello payload», «hostname: www.example.com», «desync profile 1 (noname) matches». 4) ворота каждого вызова, по три строки на вызов: диапазон пускает, вид данных подходит, «desync», то есть выполняется (desync.c:1053-1093). 5) семь строк отсечки и стратегии: «instance cutoff for multisplit_1_2 in=1 out=0» (lua.c:924), «resolved split pos: 104», часть 1 длиной 104 (размер пакета 156 = 20 + 32 + 104), часть 2 длиной 146 (размер 198 = 20 + 32 + 146). 6) штамп «packet: id=4 drop» (nfqws.c:333): оригинал убран, вместо него ушли две части. Имя вызова имеет вид функция_профиль_номер: multisplit_1_2 это multisplit, профиль 1, вызов 2; вызов 1 в этом опыте самописец pcap_1_1.</desc>
+<style>.v11-s15-packet-block{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s15-packet-block{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s15-packet-block .bg{fill:var(--bg)}
+.v11-s15-packet-block text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s15-packet-block .tk{font-weight:600;fill:var(--fg)}
+.v11-s15-packet-block .sm{font-size:14.5px}
+.v11-s15-packet-block .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s15-packet-block .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s15-packet-block .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:12.5px}
+.v11-s15-packet-block .big{font-size:22px;font-weight:600;fill:var(--fg)}
+.v11-s15-packet-block .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s15-packet-block .mu{fill:var(--mute)}.v11-s15-packet-block .fg{fill:var(--fg)}.v11-s15-packet-block .acc{fill:var(--acc)}.v11-s15-packet-block .rej{fill:var(--rej)}.v11-s15-packet-block .ok{fill:var(--ok)}.v11-s15-packet-block .amb{fill:var(--amb)}
+.v11-s15-packet-block .c{text-anchor:middle}.v11-s15-packet-block .r{text-anchor:end}
+.v11-s15-packet-block .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s15-packet-block .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s15-packet-block .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s15-packet-block .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s15-packet-block .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s15-packet-block .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s15-packet-block .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s15-packet-block .fa{fill:var(--acc);stroke:none}.v11-s15-packet-block .fo{fill:var(--ok);stroke:none}.v11-s15-packet-block .fr{fill:var(--rej);stroke:none}.v11-s15-packet-block .fb{fill:var(--amb);stroke:none}.v11-s15-packet-block .fm{fill:var(--mute);fill-opacity:.35;stroke:none}
+.v11-s15-packet-block .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s15-packet-block .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s15-packet-block .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s15-packet-block .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s15-packet-block .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s15-packet-block .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s15-packet-block .hm{fill:var(--mute)}.v11-s15-packet-block .ha{fill:var(--acc)}.v11-s15-packet-block .ho{fill:var(--ok)}.v11-s15-packet-block .hr{fill:var(--rej)}
+.v11-s15-packet-block .a{animation-duration:26s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.v11-s15-packet-block .gx{transform-box:fill-box;transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.v11-s15-packet-block .dt{display:none}.v11-s15-packet-block .a{animation:none}}
+@keyframes v11-s15-packet-block-k1{0%{opacity:0}1.154%{opacity:0}3.462%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e1{animation-name:v11-s15-packet-block-k1}
+@keyframes v11-s15-packet-block-k2{0%{opacity:0}5.769%{opacity:0}8.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e2{animation-name:v11-s15-packet-block-k2}
+@keyframes v11-s15-packet-block-k3{0%{opacity:0}15.769%{opacity:0}18.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e3{animation-name:v11-s15-packet-block-k3}
+@keyframes v11-s15-packet-block-k4{0%{opacity:0}25.769%{opacity:0}28.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e4{animation-name:v11-s15-packet-block-k4}
+@keyframes v11-s15-packet-block-k5{0%{opacity:0}35.769%{opacity:0}38.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e5{animation-name:v11-s15-packet-block-k5}
+@keyframes v11-s15-packet-block-k6{0%{opacity:0}45.769%{opacity:0}48.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e6{animation-name:v11-s15-packet-block-k6}
+@keyframes v11-s15-packet-block-k7{0%{opacity:0}55.769%{opacity:0}58.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e7{animation-name:v11-s15-packet-block-k7}
+@keyframes v11-s15-packet-block-k8{0%{opacity:0}69.231%{opacity:0}71.538%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s15-packet-block .e8{animation-name:v11-s15-packet-block-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="596"/>
+<g class="a e1"><text class="cap" x="20" y="24">блок пакета 4: шесть групп строк</text><text class="sm mu" x="20" y="46">всего 32 строки журнала разрезальщика (в нашем тесте); пакеты 1-10, 192 строки</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="70" width="920" height="64" rx="8"/><circle cx="46" cy="102" r="15" class="fa"/><text class="mk c" x="46" y="107" style="fill:var(--bg);stroke:none">1</text><text class="sm mu" x="76" y="92">1 строка</text><text class="mt fg" x="160" y="92">packet: id=4 len=302 mark=00000000 ifin=(0) ifout=c0(3)</text><text class="sm" x="160" y="116">заголовок: номер пакета в очереди, длина 302 = 20 (IP) + 32 (TCP) + 250 (данные); nfqws.c:316</text></g>
+<g class="a e3"><rect class="bx" x="20" y="144" width="920" height="64" rx="8"/><circle cx="46" cy="176" r="15" class="fa"/><text class="mk c" x="46" y="181" style="fill:var(--bg);stroke:none">2</text><text class="sm mu" x="76" y="166">2 строки</text><text class="mt fg" x="160" y="166">IP4: 10.1.0.1 =&gt; 10.2.0.2 ... sport=34980 dport=443</text><text class="sm" x="160" y="190">адреса, порты и первые 32 байта данных; desync.c:144, 160</text></g>
+<g class="a e4"><rect class="bxo" x="20" y="218" width="920" height="64" rx="8"/><circle cx="46" cy="250" r="15" class="fa"/><text class="mk c" x="46" y="255" style="fill:var(--bg);stroke:none">3</text><text class="sm mu" x="76" y="240">15 строк</text><text class="mt fg" x="160" y="240">packet contains tls_client_hello payload / hostname: www.example.com</text><text class="sm" x="160" y="264">что программа нашла: вид данных, имя сайта, профиль</text></g>
+<g class="a e5"><rect class="bxb" x="20" y="292" width="920" height="64" rx="8"/><circle cx="46" cy="324" r="15" class="fa"/><text class="mk c" x="46" y="329" style="fill:var(--bg);stroke:none">4</text><text class="sm mu" x="76" y="314">6 строк</text><text class="mt fg" x="160" y="314">* lua 'multisplit_1_2' : out pos a0 a0 in range a0-a0</text><text class="sm" x="160" y="338">ворота вызова, по три строки: диапазон, вид данных, «desync»; desync.c:1053-1093</text></g>
+<g class="a e6"><rect class="bx" x="20" y="366" width="920" height="64" rx="8"/><circle cx="46" cy="398" r="15" class="fa"/><text class="mk c" x="46" y="403" style="fill:var(--bg);stroke:none">5</text><text class="sm mu" x="76" y="388">7 строк</text><text class="mt fg" x="160" y="388">LUA: multisplit: resolved split pos: 104 / sending part 1 0-103 len=104</text><text class="sm" x="160" y="412">отсечка (lua.c:924) и стратегия: пакеты 156 = 20 + 32 + 104 и 198 = 20 + 32 + 146</text></g>
+<g class="a e7"><rect class="bxr" x="20" y="440" width="920" height="64" rx="8"/><circle cx="46" cy="472" r="15" class="fa"/><text class="mk c" x="46" y="477" style="fill:var(--bg);stroke:none">6</text><text class="sm mu" x="76" y="462">1 строка</text><text class="mt fg" x="160" y="462">packet: id=4 drop</text><text class="sm" x="160" y="486">штамп: оригинал убран, вместо него уже ушли две части; nfqws.c:333</text></g>
+<g class="a e8"><rect class="bxs" x="20" y="520" width="920" height="54" rx="8"/><text class="sm tk" x="34" y="543">имя вызова «функция_профиль_номер»: multisplit_1_2 = multisplit, профиль 1, вызов 2 в профиле;</text><text class="sm" x="34" y="563">вызов 1 это самописец pcap_1_1, он стоит в строке раньше</text></g>
+</svg>

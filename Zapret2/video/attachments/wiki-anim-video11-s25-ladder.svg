@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s25-ladder" viewBox="0 0 960 580" width="960" height="580" role="img" aria-labelledby="v11-s25-ladder-t v11-s25-ladder-d">
+<title id="v11-s25-ladder-t">Лестница диагностики из четырёх вопросов</title>
+<desc id="v11-s25-ladder-d">Лестница диагностики, четыре ступени по порядку. 1) Жива ли программа: состояние процесса (в лаборатории файл nfqws.state, значение alive или dead) и поток ошибок. 2) Выбран ли профиль: в журнале строка про профиль «desync profile … matches» (по коду nfq2/desync.c:1349-1419). 3) Пустили ли ворота вызов: проверка диапазона и вида данных до вызова стратегии; в журнале строки payload_type … satisfy filter, does not satisfy filter или out of range (nfq2/desync.c:1090). 4) Что на проводе: записи пакетов, куски в формате длина@номер и ответ сервера. Проверочный вопрос: на проводе приветствие целиком одним пакетом (PA 250@1), клиент получил ответ, в журнале пусто; начинать нужно с первой ступени, потому что так выглядят и мёртвая программа, и пустой профиль, и промах по списку. Лестница собрана по прогонам нашего теста.</desc>
+<style>.v11-s25-ladder{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s25-ladder{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s25-ladder .bg{fill:var(--bg)}
+.v11-s25-ladder text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s25-ladder .tk{font-weight:600;fill:var(--fg)}
+.v11-s25-ladder .sm{font-size:14.5px}
+.v11-s25-ladder .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s25-ladder .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s25-ladder .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s25-ladder .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s25-ladder .mu{fill:var(--mute)}.v11-s25-ladder .fg{fill:var(--fg)}.v11-s25-ladder .acc{fill:var(--acc)}.v11-s25-ladder .rej{fill:var(--rej)}.v11-s25-ladder .ok{fill:var(--ok)}.v11-s25-ladder .amb{fill:var(--amb)}
+.v11-s25-ladder .c{text-anchor:middle}.v11-s25-ladder .r{text-anchor:end}
+.v11-s25-ladder .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s25-ladder .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s25-ladder .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s25-ladder .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s25-ladder .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s25-ladder .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s25-ladder .ring{fill:none;stroke:var(--ok);stroke-width:2.6}
+.v11-s25-ladder .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s25-ladder .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s25-ladder .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s25-ladder .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s25-ladder .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s25-ladder .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s25-ladder .ha{fill:var(--acc)}.v11-s25-ladder .hr{fill:var(--rej)}.v11-s25-ladder .ho{fill:var(--ok)}.v11-s25-ladder .hb{fill:var(--amb)}.v11-s25-ladder .hm{fill:var(--mute)}
+.v11-s25-ladder .a{animation-duration:23s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s25-ladder .a{animation:none}}
+@keyframes v11-s25-ladder-k1{0%{opacity:0}0.87%{opacity:0}3.91%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e1{animation-name:v11-s25-ladder-k1}
+@keyframes v11-s25-ladder-k2{0%{opacity:0}6.52%{opacity:0}9.57%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e2{animation-name:v11-s25-ladder-k2}
+@keyframes v11-s25-ladder-k3{0%{opacity:0}19.57%{opacity:0}22.61%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e3{animation-name:v11-s25-ladder-k3}
+@keyframes v11-s25-ladder-k4{0%{opacity:0}32.61%{opacity:0}35.65%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e4{animation-name:v11-s25-ladder-k4}
+@keyframes v11-s25-ladder-k5{0%{opacity:0}45.65%{opacity:0}48.70%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e5{animation-name:v11-s25-ladder-k5}
+@keyframes v11-s25-ladder-k6{0%{opacity:0}65.22%{opacity:0}68.26%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s25-ladder .e6{animation-name:v11-s25-ladder-k6}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="580"/>
+<g class="a e1"><text class="cap" x="20" y="24">лестница диагностики: четыре вопроса по порядку</text><text class="sm mu" x="20" y="46">каждая ступень опирается на предыдущую; прыгать на четвёртую, не пройдя первых, значит гадать</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="66" width="900" height="80" rx="10"/><circle cx="54" cy="106" r="20" class="bxa"/><text class="ml c" x="54" y="113">1</text><text class="tk" x="88" y="96">жива ли программа?</text><text class="sm" x="88" y="120">состояние процесса (nfqws.state), поток ошибок</text><text class="sm mu" x="88" y="138">в нашем тесте: dead и сообщение при старте</text><path class="la" d="M54 146L54 158"/></g>
+<g class="a e3"><rect class="bx" x="80" y="158" width="840" height="80" rx="10"/><circle cx="114" cy="198" r="20" class="bxs"/><text class="ml c" x="114" y="205">2</text><text class="tk" x="148" y="188">выбран ли профиль?</text><text class="sm" x="148" y="212">в журнале строка «desync profile … matches»</text><text class="sm mu" x="148" y="230">nfq2/desync.c:1349-1419</text><path class="la" d="M114 238L114 250"/></g>
+<g class="a e4"><rect class="bx" x="140" y="250" width="780" height="80" rx="10"/><circle cx="174" cy="290" r="20" class="bxs"/><text class="ml c" x="174" y="297">3</text><text class="tk" x="208" y="280">пустили ли ворота вызов?</text><text class="sm" x="208" y="304">диапазон и вид данных проверяются до вызова стратегии</text><text class="sm mu" x="208" y="322">«payload_type … does not satisfy filter», nfq2/desync.c:1090</text><path class="la" d="M174 330L174 342"/></g>
+<g class="a e5"><rect class="bx" x="200" y="342" width="720" height="80" rx="10"/><circle cx="234" cy="382" r="20" class="bxs"/><text class="ml c" x="234" y="389">4</text><text class="tk" x="268" y="372">что на проводе?</text><text class="sm" x="268" y="396">записи пакетов: куски длина@номер, ответ сервера</text><text class="sm mu" x="268" y="414">последняя ступень, не первая</text></g>
+<g class="a e6"><rect class="bxb" x="20" y="444" width="920" height="118" rx="10"/><text class="sm tk" x="34" y="470">проверь себя: на проводе приветствие целиком PA 250@1, ответ сервера [250], в журнале пусто</text><text class="sm" x="34" y="496">с какой ступени начать? С первой: жива ли программа.</text><text class="sm" x="34" y="518">Ровно так выглядят и мёртвая программа, и пустой профиль, и промах по списку.</text><text class="sm" x="34" y="540">Если процесс не работает, остальные ступени бессмысленны.</text></g>
+</svg>

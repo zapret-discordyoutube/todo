@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s18-context-branch" viewBox="0 0 960 415" width="960" height="415" role="img" aria-labelledby="v11-s18-context-branch-t v11-s18-context-branch-d">
+<title id="v11-s18-context-branch-t">Откуда самописец берёт байты</title>
+<desc id="v11-s18-context-branch-d">Одна строка самописца (lua/zapret-pcap.lua:37): local raw = ctx and raw_packet(ctx) or reconstruct_dissect(desync.dis). Если у вызова есть контекст пакета, берутся байты в том виде, в каком их отдало ядро (raw_packet, nfq2/lua.c:1096-1107); в простой цепочке вызовов контекст есть всегда, поэтому в файле оригинал. Если контекста нет (вызов под посредником Lua), пакет пересобирается из таблицы полей и в файле то, что стало после изменений. По умолчанию вызов получает только исходящие пакеты (входящий диапазон «никогда», исходящий «всегда», nfq2/nfqws.c:2259); чтобы ответы сервера попали в файл, перед самописцем ставят --in-range=a, как в нашем опыте: --in-range=a --lua-desync=pcap:file=nfqws_seen.pcap --in-range=x.</desc>
+<style>.v11-s18-context-branch{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s18-context-branch{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s18-context-branch .bg{fill:var(--bg)}
+.v11-s18-context-branch text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s18-context-branch .tk{font-weight:600;fill:var(--fg)}
+.v11-s18-context-branch .sm{font-size:14.5px}
+.v11-s18-context-branch .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s18-context-branch .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s18-context-branch .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s18-context-branch .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s18-context-branch .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s18-context-branch .mu{fill:var(--mute)}.v11-s18-context-branch .fg{fill:var(--fg)}.v11-s18-context-branch .acc{fill:var(--acc)}.v11-s18-context-branch .rej{fill:var(--rej)}.v11-s18-context-branch .ok{fill:var(--ok)}.v11-s18-context-branch .amb{fill:var(--amb)}
+.v11-s18-context-branch .c{text-anchor:middle}.v11-s18-context-branch .r{text-anchor:end}
+.v11-s18-context-branch .nos{stroke:none}
+.v11-s18-context-branch .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s18-context-branch .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s18-context-branch .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s18-context-branch .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s18-context-branch .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s18-context-branch .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s18-context-branch .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s18-context-branch .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s18-context-branch .fa{fill:var(--acc);stroke:none}
+.v11-s18-context-branch .fo{fill:var(--ok);stroke:none}
+.v11-s18-context-branch .fr{fill:var(--rej);stroke:none}
+.v11-s18-context-branch .fm{fill:var(--line);stroke:none}
+.v11-s18-context-branch .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s18-context-branch .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s18-context-branch .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s18-context-branch .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s18-context-branch .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s18-context-branch .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s18-context-branch .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s18-context-branch .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s18-context-branch .hf{fill:var(--fg2)}.v11-s18-context-branch .ha{fill:var(--acc)}.v11-s18-context-branch .hr{fill:var(--rej)}.v11-s18-context-branch .hm{fill:var(--mute)}.v11-s18-context-branch .ho{fill:var(--ok)}.v11-s18-context-branch .hb{fill:var(--amb)}
+.v11-s18-context-branch .a{animation-duration:18s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s18-context-branch .a{animation:none}}
+@keyframes v11-s18-context-branch-k1{0%{opacity:0}1.667%{opacity:0}6.667%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e1{animation-name:v11-s18-context-branch-k1}
+@keyframes v11-s18-context-branch-k2{0%{opacity:0}11.111%{opacity:0}16.111%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e2{animation-name:v11-s18-context-branch-k2}
+@keyframes v11-s18-context-branch-k3{0%{opacity:0}22.222%{opacity:0}27.222%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e3{animation-name:v11-s18-context-branch-k3}
+@keyframes v11-s18-context-branch-k4{0%{opacity:0}33.333%{opacity:0}38.333%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e4{animation-name:v11-s18-context-branch-k4}
+@keyframes v11-s18-context-branch-k5{0%{opacity:0}50.000%{opacity:0}55.000%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e5{animation-name:v11-s18-context-branch-k5}
+@keyframes v11-s18-context-branch-k6{0%{opacity:0}55.556%{opacity:0}60.556%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v11-s18-context-branch .e6{animation-name:v11-s18-context-branch-k6}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="415"/>
+<g class="a e1"><text class="cap" x="20" y="24">как самописец берёт байты пакета</text><text class="sm mu" x="20" y="46">по коду: lua/zapret-pcap.lua:37, nfq2/lua.c:1096-1107</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="66" width="920" height="46" rx="8"/><text class="mk" x="34" y="96">local raw = ctx and raw_packet(ctx) or reconstruct_dissect(desync.dis)</text></g>
+<g class="a e3"><rect class="bxo" x="20" y="150" width="440" height="120" rx="8"/><text class="sm tk" x="34" y="176">есть контекст пакета</text><text class="sm" x="34" y="200">байты как отдало ядро (raw_packet)</text><text class="sm mu" x="34" y="222">контекст: ссылка на пакет, которую</text><text class="sm mu" x="34" y="240">программа передаёт вызову</text><text class="sm tk" x="34" y="262">в простой цепочке всегда это: в файле оригинал</text><path class="la" d="M140 114L140 146"/><path class="ha" d="M140 146L143.5 137.7L136.5 137.7Z"/></g>
+<g class="a e4"><rect class="bxb" x="500" y="150" width="440" height="120" rx="8"/><text class="sm tk" x="514" y="176">контекста нет</text><text class="sm" x="514" y="200">пакет пересобирается из таблицы полей</text><text class="sm mu" x="514" y="222">так бывает под посредником Lua: в файле</text><text class="sm mu" x="514" y="240">то, что стало после изменений</text><path class="lb" d="M700 114L700 146"/><path class="hb" d="M700 146L703.5 137.7L696.5 137.7Z"/></g>
+<g class="a e5"><text class="cap" x="20" y="310">и ещё условие: какие пакеты вообще попадают к самописцу</text></g>
+<g class="a e6"><rect class="bx" x="20" y="322" width="920" height="74" rx="8"/><text class="mk" x="34" y="346">--in-range=a</text><text class="m" x="147.1" y="346"> --lua-desync=pcap:file=nfqws_seen.pcap </text><text class="mk" x="486.4" y="346">--in-range=x</text><text class="sm" x="34" y="368">без «a» перед ним в файл идут только исходящие (по умолчанию вход «никогда»,</text><text class="sm" x="34" y="386">nfq2/nfqws.c:2259); «x» после него отключает входящие для следующих вызовов</text></g>
+</svg>

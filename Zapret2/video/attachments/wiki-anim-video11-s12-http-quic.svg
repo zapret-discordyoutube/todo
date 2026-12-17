@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s12-http-quic" viewBox="0 0 960 396" width="960" height="396" role="img" aria-labelledby="v11-s12-http-quic-t v11-s12-http-quic-d">
+<title id="v11-s12-http-quic-t">Профили HTTP и QUIC стандартной строки</title>
+<desc id="v11-s12-http-quic-d">Два других профиля стандартной строки проекта (config.default:87-91), в нашем тесте, на проводе клиента. Профиль 1, HTTP на порту 80, запрос в 81 байт: если сайт в списке, идёт подделка в 263 байта (встроенный образец fake_default_http) и два куска запроса, 2 и 79 байт, потому что multisplit режет по метке method+2; если сайта нет в списке, запрос уходит одним пакетом в 81 байт. Профиль 3, QUIC на UDP порту 443: шесть подделок по 620 байт (fake_default_quic, repeats=6) и настоящий начальный пакет в 1200 байт, всего семь датаграмм; наш приёмник UDP получил все семь (4920 байт = 6 x 620 + 1200). Как поведёт себя настоящий сервер QUIC, мы не проверяли.</desc>
+<style>.v11-s12-http-quic{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s12-http-quic{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s12-http-quic .bg{fill:var(--bg)}
+.v11-s12-http-quic text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s12-http-quic .tk{font-weight:600;fill:var(--fg)}
+.v11-s12-http-quic .sm{font-size:14.5px}
+.v11-s12-http-quic .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s12-http-quic .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s12-http-quic .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s12-http-quic .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s12-http-quic .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s12-http-quic .mu{fill:var(--mute)}.v11-s12-http-quic .fg{fill:var(--fg)}.v11-s12-http-quic .acc{fill:var(--acc)}.v11-s12-http-quic .rej{fill:var(--rej)}.v11-s12-http-quic .ok{fill:var(--ok)}.v11-s12-http-quic .amb{fill:var(--amb)}
+.v11-s12-http-quic .c{text-anchor:middle}.v11-s12-http-quic .r{text-anchor:end}
+.v11-s12-http-quic .nos{stroke:none}
+.v11-s12-http-quic .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s12-http-quic .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s12-http-quic .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s12-http-quic .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s12-http-quic .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s12-http-quic .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s12-http-quic .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s12-http-quic .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s12-http-quic .fa{fill:var(--acc);stroke:none}
+.v11-s12-http-quic .fo{fill:var(--ok);stroke:none}
+.v11-s12-http-quic .fr{fill:var(--rej);stroke:none}
+.v11-s12-http-quic .fm{fill:var(--line);stroke:none}
+.v11-s12-http-quic .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s12-http-quic .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s12-http-quic .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s12-http-quic .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s12-http-quic .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s12-http-quic .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s12-http-quic .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s12-http-quic .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s12-http-quic .hf{fill:var(--fg2)}.v11-s12-http-quic .ha{fill:var(--acc)}.v11-s12-http-quic .hr{fill:var(--rej)}.v11-s12-http-quic .hm{fill:var(--mute)}.v11-s12-http-quic .ho{fill:var(--ok)}.v11-s12-http-quic .hb{fill:var(--amb)}
+.v11-s12-http-quic .a{animation-duration:24s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s12-http-quic .a{animation:none}.v11-s12-http-quic .tr{display:none}}
+@keyframes v11-s12-http-quic-k1{0%{opacity:0}3.267%{opacity:0}4.167%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s12-http-quic .e1{animation-name:v11-s12-http-quic-k1}
+@keyframes v11-s12-http-quic-k2{0%{opacity:0}11.600%{opacity:0}12.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s12-http-quic .e2{animation-name:v11-s12-http-quic-k2}
+@keyframes v11-s12-http-quic-k3{0%{opacity:0}36.600%{opacity:0}37.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s12-http-quic .e3{animation-name:v11-s12-http-quic-k3}
+@keyframes v11-s12-http-quic-k4{0%{opacity:0}61.600%{opacity:0}62.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s12-http-quic .e4{animation-name:v11-s12-http-quic-k4}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="396"/>
+<g class="a e1"><text class="cap" x="20" y="24">два других профиля стандартной строки: HTTP и QUIC</text><text class="sm mu" x="20" y="46">в нашем тесте, на проводе клиента (c0), размер в байтах</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="64" width="920" height="132" rx="8"/><text class="sm tk" x="34" y="88">профиль 1: HTTP, порт 80 (запрос в 81 байт)</text><text class="sm" x="34" y="112">в списке:</text><rect class="bxr" x="120" y="100" width="120" height="38" rx="8"/><text class="sm tk rej c" x="180" y="116">263</text><text class="sm mu c" x="180" y="134">подделка</text><rect class="bxo" x="248" y="100" width="70" height="38" rx="8"/><text class="sm tk c" x="283" y="116">2</text><text class="sm mu c" x="283" y="134">кусок</text><rect class="bxo" x="326" y="100" width="80" height="38" rx="8"/><text class="sm tk c" x="366" y="116">79</text><text class="sm mu c" x="366" y="134">кусок</text><text class="sm" x="430" y="124">multisplit режет после «GE» (pos=method+2)</text><text class="sm" x="34" y="170">не в списке:</text><rect class="bxs" x="150" y="152" width="160" height="38" rx="8"/><text class="sm tk c" x="230" y="168">81</text><text class="sm mu c" x="230" y="186">одним пакетом</text></g>
+<g class="a e3"><rect class="bxb" x="20" y="212" width="920" height="112" rx="8"/><text class="sm tk" x="34" y="236">профиль 3: QUIC, UDP порт 443 (начальный пакет в 1200 байт)</text><rect class="bxr" x="34" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="79" y="269">620</text><text class="sm mu c" x="79" y="287">подделка</text><rect class="bxr" x="130" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="175" y="269">620</text><text class="sm mu c" x="175" y="287">подделка</text><rect class="bxr" x="226" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="271" y="269">620</text><text class="sm mu c" x="271" y="287">подделка</text><rect class="bxr" x="322" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="367" y="269">620</text><text class="sm mu c" x="367" y="287">подделка</text><rect class="bxr" x="418" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="463" y="269">620</text><text class="sm mu c" x="463" y="287">подделка</text><rect class="bxr" x="514" y="252" width="90" height="40" rx="8"/><text class="sm tk rej c" x="559" y="269">620</text><text class="sm mu c" x="559" y="287">подделка</text><rect class="bxo" x="610" y="252" width="110" height="40" rx="8"/><text class="sm tk c" x="665" y="269">1200</text><text class="sm mu c" x="665" y="287">настоящий</text><text class="sm" x="34" y="314">шесть подделок по 620 байт и настоящий пакет: семь датаграмм</text></g>
+<g class="a e4"><text class="sm tk" x="20" y="350">наш приёмник UDP получил все семь датаграмм (4920 байт = 6 x 620 + 1200)</text><text class="sm tk" x="20" y="372">как поведёт себя настоящий сервер QUIC, мы не проверяли</text></g>
+</svg>

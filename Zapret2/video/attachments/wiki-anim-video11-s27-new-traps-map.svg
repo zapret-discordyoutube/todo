@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s27-new-traps-map" viewBox="0 0 960 596" width="960" height="596" role="img" aria-labelledby="v11-s27-new-traps-map-t v11-s27-new-traps-map-d">
+<title id="v11-s27-new-traps-map-t">Карта новых ловушек 20-32</title>
+<desc id="v11-s27-new-traps-map-d">Карта тринадцати новых ловушек 20-32 с указанием сцены этого выпуска, где каждая показана: 20 имя аргумента (тихие отказы); 21 имя стратегии, мёртвая программа (тихие отказы); 22 разбор пропускает (семь ошибок); 23 режим списков без файлов (при чтении настоящей строки); 24 осталась заглушка (тихие отказы); 25 медленный диск (разбор журнала); 26 ловушки самописца (разбор самописца и код); 27 не тот вид данных (эта сцена); 28 неверное значение метки (тихие отказы); 29 ответ сервера не доказательство (лаборатория); 30 остатки соседнего опыта (лаборатория); 31 следы разбора (режим разбора); 32 число из документации привязано к пути (настоящие строки). Ловушка 27 в нашем тесте: фильтр --payload=tls_client_hello, а отправлен запрос HTTP; на c0 81@1 целиком, сервер получил [81]; ошибки нет, в журнале строка payload_type 'http_req' does not satisfy filter (nfq2/desync.c:1090), стратегию Lua даже не зовут.</desc>
+<style>.v11-s27-new-traps-map{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s27-new-traps-map{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s27-new-traps-map .bg{fill:var(--bg)}
+.v11-s27-new-traps-map text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s27-new-traps-map .tk{font-weight:600;fill:var(--fg)}
+.v11-s27-new-traps-map .sm{font-size:14.5px}
+.v11-s27-new-traps-map .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s27-new-traps-map .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s27-new-traps-map .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s27-new-traps-map .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s27-new-traps-map .mu{fill:var(--mute)}.v11-s27-new-traps-map .fg{fill:var(--fg)}.v11-s27-new-traps-map .acc{fill:var(--acc)}.v11-s27-new-traps-map .rej{fill:var(--rej)}.v11-s27-new-traps-map .ok{fill:var(--ok)}.v11-s27-new-traps-map .amb{fill:var(--amb)}
+.v11-s27-new-traps-map .c{text-anchor:middle}.v11-s27-new-traps-map .r{text-anchor:end}
+.v11-s27-new-traps-map .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s27-new-traps-map .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s27-new-traps-map .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s27-new-traps-map .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s27-new-traps-map .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s27-new-traps-map .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s27-new-traps-map .ring{fill:none;stroke:var(--ok);stroke-width:2.6}
+.v11-s27-new-traps-map .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s27-new-traps-map .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s27-new-traps-map .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s27-new-traps-map .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s27-new-traps-map .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s27-new-traps-map .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s27-new-traps-map .ha{fill:var(--acc)}.v11-s27-new-traps-map .hr{fill:var(--rej)}.v11-s27-new-traps-map .ho{fill:var(--ok)}.v11-s27-new-traps-map .hb{fill:var(--amb)}.v11-s27-new-traps-map .hm{fill:var(--mute)}
+.v11-s27-new-traps-map .a{animation-duration:32s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s27-new-traps-map .a{animation:none}}
+@keyframes v11-s27-new-traps-map-k1{0%{opacity:0}0.63%{opacity:0}2.81%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e1{animation-name:v11-s27-new-traps-map-k1}
+@keyframes v11-s27-new-traps-map-k2{0%{opacity:0}3.75%{opacity:0}5.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e2{animation-name:v11-s27-new-traps-map-k2}
+@keyframes v11-s27-new-traps-map-k3{0%{opacity:0}8.75%{opacity:0}10.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e3{animation-name:v11-s27-new-traps-map-k3}
+@keyframes v11-s27-new-traps-map-k4{0%{opacity:0}13.75%{opacity:0}15.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e4{animation-name:v11-s27-new-traps-map-k4}
+@keyframes v11-s27-new-traps-map-k5{0%{opacity:0}18.75%{opacity:0}20.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e5{animation-name:v11-s27-new-traps-map-k5}
+@keyframes v11-s27-new-traps-map-k6{0%{opacity:0}23.75%{opacity:0}25.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e6{animation-name:v11-s27-new-traps-map-k6}
+@keyframes v11-s27-new-traps-map-k7{0%{opacity:0}28.75%{opacity:0}30.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e7{animation-name:v11-s27-new-traps-map-k7}
+@keyframes v11-s27-new-traps-map-k8{0%{opacity:0}33.75%{opacity:0}35.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e8{animation-name:v11-s27-new-traps-map-k8}
+@keyframes v11-s27-new-traps-map-k9{0%{opacity:0}38.75%{opacity:0}40.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e9{animation-name:v11-s27-new-traps-map-k9}
+@keyframes v11-s27-new-traps-map-k10{0%{opacity:0}43.75%{opacity:0}45.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e10{animation-name:v11-s27-new-traps-map-k10}
+@keyframes v11-s27-new-traps-map-k11{0%{opacity:0}48.75%{opacity:0}50.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e11{animation-name:v11-s27-new-traps-map-k11}
+@keyframes v11-s27-new-traps-map-k12{0%{opacity:0}53.75%{opacity:0}55.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e12{animation-name:v11-s27-new-traps-map-k12}
+@keyframes v11-s27-new-traps-map-k13{0%{opacity:0}58.75%{opacity:0}60.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e13{animation-name:v11-s27-new-traps-map-k13}
+@keyframes v11-s27-new-traps-map-k14{0%{opacity:0}63.75%{opacity:0}65.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e14{animation-name:v11-s27-new-traps-map-k14}
+@keyframes v11-s27-new-traps-map-k15{0%{opacity:0}75.00%{opacity:0}77.19%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s27-new-traps-map .e15{animation-name:v11-s27-new-traps-map-k15}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="596"/>
+<g class="a e1"><text class="cap" x="20" y="24">новые ловушки 20-32: где мы их уже видели в этом выпуске</text><text class="sm mu" x="20" y="44">почти все показаны в других сценах; на проводе напоминаем одну, 27</text></g>
+<g class="a e2"><rect class="bx" x="20" y="64" width="216" height="88" rx="8"/><text class="ml" x="32" y="92">20</text><text class="sm tk" x="72" y="86">имя аргумента</text><text class="sm mu" x="32" y="144">тихие отказы</text></g>
+<g class="a e3"><rect class="bx" x="252" y="64" width="216" height="88" rx="8"/><text class="ml" x="264" y="92">21</text><text class="sm tk" x="304" y="86">имя стратегии:</text><text class="sm tk" x="304" y="103">мёртвая программа</text><text class="sm mu" x="264" y="144">тихие отказы</text></g>
+<g class="a e4"><rect class="bx" x="484" y="64" width="216" height="88" rx="8"/><text class="ml" x="496" y="92">22</text><text class="sm tk" x="536" y="86">разбор пропускает</text><text class="sm mu" x="496" y="144">семь ошибок</text></g>
+<g class="a e5"><rect class="bx" x="716" y="64" width="216" height="88" rx="8"/><text class="ml" x="728" y="92">23</text><text class="sm tk" x="768" y="86">режим списков без</text><text class="sm tk" x="768" y="103">файлов</text><text class="sm mu" x="728" y="144">чтение настоящей строки</text></g>
+<g class="a e6"><rect class="bx" x="20" y="162" width="216" height="88" rx="8"/><text class="ml" x="32" y="190">24</text><text class="sm tk" x="72" y="184">осталась заглушка</text><text class="sm mu" x="32" y="242">тихие отказы</text></g>
+<g class="a e7"><rect class="bx" x="252" y="162" width="216" height="88" rx="8"/><text class="ml" x="264" y="190">25</text><text class="sm tk" x="304" y="184">медленный диск</text><text class="sm mu" x="264" y="242">разбор журнала</text></g>
+<g class="a e8"><rect class="bx" x="484" y="162" width="216" height="88" rx="8"/><text class="ml" x="496" y="190">26</text><text class="sm tk" x="536" y="184">ловушки самописца</text><text class="sm mu" x="496" y="242">самописец и код</text></g>
+<g class="a e9"><rect class="bxa" x="716" y="162" width="216" height="88" rx="8"/><text class="ml" x="728" y="190">27</text><text class="sm tk" x="768" y="184">не тот вид данных</text><text class="sm acc" x="728" y="242">здесь, на проводе</text></g>
+<g class="a e10"><rect class="bx" x="20" y="260" width="216" height="88" rx="8"/><text class="ml" x="32" y="288">28</text><text class="sm tk" x="72" y="282">неверное значение</text><text class="sm tk" x="72" y="299">метки</text><text class="sm mu" x="32" y="340">тихие отказы</text></g>
+<g class="a e11"><rect class="bx" x="252" y="260" width="216" height="88" rx="8"/><text class="ml" x="264" y="288">29</text><text class="sm tk" x="304" y="282">ответ сервера не</text><text class="sm tk" x="304" y="299">доказательство</text><text class="sm mu" x="264" y="340">лаборатория</text></g>
+<g class="a e12"><rect class="bx" x="484" y="260" width="216" height="88" rx="8"/><text class="ml" x="496" y="288">30</text><text class="sm tk" x="536" y="282">остатки соседнего</text><text class="sm tk" x="536" y="299">опыта</text><text class="sm mu" x="496" y="340">лаборатория</text></g>
+<g class="a e13"><rect class="bx" x="716" y="260" width="216" height="88" rx="8"/><text class="ml" x="728" y="288">31</text><text class="sm tk" x="768" y="282">следы разбора</text><text class="sm mu" x="728" y="340">режим разбора</text></g>
+<g class="a e14"><rect class="bx" x="20" y="358" width="216" height="88" rx="8"/><text class="ml" x="32" y="386">32</text><text class="sm tk" x="72" y="380">число из</text><text class="sm tk" x="72" y="397">документации</text><text class="sm tk" x="72" y="414">привязано к пути</text><text class="sm mu" x="32" y="438">настоящие строки</text></g>
+<g class="a e15"><rect class="bxa" x="20" y="470" width="920" height="108" rx="8"/><text class="sm tk" x="34" y="494">ловушка 27 на проводе: фильтр на приветствие TLS, а отправлен запрос HTTP</text><text class="sm" x="34" y="518">c23: запрос 81@1 целиком, сервер [81]; ошибки нет</text><text class="m" style="font-size:12.5px" x="34" y="542">в журнале: * lua 'multisplit_1_2' : payload_type 'http_req' does not satisfy filter</text><text class="sm mu" x="34" y="564">по коду: nfq2/desync.c:1090, ветка стоит вместо вызова Lua</text></g>
+</svg>

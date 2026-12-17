@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s23-side-effects" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="v11-s23-side-effects-t v11-s23-side-effects-d">
+<title id="v11-s23-side-effects-t">Разбор не только читает: побочные следы</title>
+<desc id="v11-s23-side-effects-d">Режим разбора (--dry-run) не только читает, но и пишет. Если в строке есть журнал в файл (--debug=@файл), программа открывает этот файл на запись и опустошает его (fopen с режимом "wt", nfq2/nfqws.c:2335) и пишет в него свой журнал: в нашем тесте файл был 35 байт, после разбора стал 480 байт, старый текст пропал. Файл автосписка разбор создаёт: в нашем тесте до разбора файла не было (absent), после разбора он есть (present) (nfqws.c:2640, 2714). Значит, пробовать строку нужно на копиях файлов или зная об этих следах.</desc>
+<style>.v11-s23-side-effects{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s23-side-effects{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s23-side-effects .bg{fill:var(--bg)}
+.v11-s23-side-effects text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s23-side-effects .tk{font-weight:600;fill:var(--fg)}
+.v11-s23-side-effects .sm{font-size:14.5px}
+.v11-s23-side-effects .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s23-side-effects .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s23-side-effects .big{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,Consolas,monospace;font-size:34px;font-weight:700;fill:var(--fg)}
+.v11-s23-side-effects .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s23-side-effects .mu{fill:var(--mute)}.v11-s23-side-effects .fg{fill:var(--fg)}.v11-s23-side-effects .acc{fill:var(--acc)}.v11-s23-side-effects .rej{fill:var(--rej)}.v11-s23-side-effects .ok{fill:var(--ok)}.v11-s23-side-effects .amb{fill:var(--amb)}
+.v11-s23-side-effects .c{text-anchor:middle}.v11-s23-side-effects .r{text-anchor:end}
+.v11-s23-side-effects .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s23-side-effects .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s23-side-effects .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s23-side-effects .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s23-side-effects .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s23-side-effects .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s23-side-effects .la{fill:none;stroke:var(--acc);stroke-width:2}.v11-s23-side-effects .lm{fill:none;stroke:var(--mute);stroke-width:1.4}.v11-s23-side-effects .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s23-side-effects .ha{fill:var(--acc)}.v11-s23-side-effects .hf{fill:var(--fg2)}
+.v11-s23-side-effects .a{animation-duration:16s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s23-side-effects .a{animation:none}}
+@keyframes v11-s23-side-effects-k1{0%{opacity:0}0%{opacity:0}3.75%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e1{animation-name:v11-s23-side-effects-k1}
+@keyframes v11-s23-side-effects-k2{0%{opacity:0}6.25%{opacity:0}10%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e2{animation-name:v11-s23-side-effects-k2}
+@keyframes v11-s23-side-effects-k3{0%{opacity:0}25%{opacity:0}28.75%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e3{animation-name:v11-s23-side-effects-k3}
+@keyframes v11-s23-side-effects-k4{0%{opacity:0}50%{opacity:0}53.75%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e4{animation-name:v11-s23-side-effects-k4}
+@keyframes v11-s23-side-effects-k5{0%{opacity:0}75%{opacity:0}78.75%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e5{animation-name:v11-s23-side-effects-k5}
+@keyframes v11-s23-side-effects-k6{0%{opacity:0}93.75%{opacity:0}97.5%{opacity:1}91.25%{opacity:1}98.125%{opacity:0}100%{opacity:0}}.v11-s23-side-effects .e6{animation-name:v11-s23-side-effects-k6}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="380"/>
+<g class="a e1"><text class="cap" x="20" y="26">один и тот же запуск --dry-run, до и после</text></g>
+<g class="a e2"><rect class="bx" x="20" y="44" width="450" height="170" rx="8"/><text class="tk" x="36" y="72">файл журнала (--debug=@файл)</text><text class="sm mu" x="36" y="104">до</text><text class="big" x="100" y="108">35</text><text class="sm" x="180" y="108">байт</text></g>
+<g class="a e3"><text class="sm mu" x="36" y="150">после</text><text class="big rej" x="100" y="154">480</text><text class="sm" x="190" y="154">байт</text><text class="sm" x="36" y="190">старый текст пропал (fopen "wt", nfqws.c:2335)</text></g>
+<g class="a e4"><rect class="bx" x="490" y="44" width="450" height="170" rx="8"/><text class="tk" x="506" y="72">файл автосписка</text><text class="sm mu" x="506" y="108">до</text><text class="mk" x="566" y="108">absent</text><text class="sm mu" x="506" y="150">после</text><text class="mk ok" x="566" y="154">present</text><text class="sm" x="506" y="190">разбор создаёт файл (nfqws.c:2640, 2714)</text></g>
+<g class="a e5"><rect class="bxb" x="20" y="240" width="920" height="60" rx="8"/><text class="tk sm" x="36" y="266">«проверка» не бесследна: может обнулить ваш журнал и создать файл</text><text class="sm" x="36" y="288">пробуйте на копиях или помня об этих следах</text></g>
+<g class="a e6"><text class="sm mu" x="20" y="336">числа в нашем тесте; места в коде по nfq2/nfqws.c</text></g>
+</svg>

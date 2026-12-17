@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s15-tls-bytes" viewBox="0 0 960 530" width="960" height="530" role="img" aria-labelledby="v11-s15-tls-bytes-t v11-s15-tls-bytes-d">
+<title id="v11-s15-tls-bytes-t">Первые байты приветствия в журнале</title>
+<desc id="v11-s15-tls-bytes-d">Начало данных пакета 4 в журнале: «TCP: len=250 : 16 03 01 00 F5 01 00 00 F1 ...» (nfq2/desync.c:160, первые 32 байта). Байт 16 это тип записи «рукопожатие» (22 в десятичной записи), приветствие едет внутри. 03 01 версия записи (в журнале «TLS record layer version : TLS 1.0»). 00 F5 длина записи: F5 = 15 × 16 + 5 = 245. Дальше 01, тип сообщения «приветствие клиента» (по общим сведениям), и 00 00 F1, длина самого приветствия (по общим сведениям: 241 = 245 − 4). Заголовок записи занимает 5 байт, и 5 + 245 = 250, это и есть «len=250» из журнала.</desc>
+<style>.v11-s15-tls-bytes{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s15-tls-bytes{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s15-tls-bytes .bg{fill:var(--bg)}
+.v11-s15-tls-bytes text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s15-tls-bytes .tk{font-weight:600;fill:var(--fg)}
+.v11-s15-tls-bytes .sm{font-size:14.5px}
+.v11-s15-tls-bytes .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s15-tls-bytes .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s15-tls-bytes .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:12.5px}
+.v11-s15-tls-bytes .big{font-size:22px;font-weight:600;fill:var(--fg)}
+.v11-s15-tls-bytes .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s15-tls-bytes .mu{fill:var(--mute)}.v11-s15-tls-bytes .fg{fill:var(--fg)}.v11-s15-tls-bytes .acc{fill:var(--acc)}.v11-s15-tls-bytes .rej{fill:var(--rej)}.v11-s15-tls-bytes .ok{fill:var(--ok)}.v11-s15-tls-bytes .amb{fill:var(--amb)}
+.v11-s15-tls-bytes .c{text-anchor:middle}.v11-s15-tls-bytes .r{text-anchor:end}
+.v11-s15-tls-bytes .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s15-tls-bytes .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s15-tls-bytes .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s15-tls-bytes .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s15-tls-bytes .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s15-tls-bytes .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s15-tls-bytes .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s15-tls-bytes .fa{fill:var(--acc);stroke:none}.v11-s15-tls-bytes .fo{fill:var(--ok);stroke:none}.v11-s15-tls-bytes .fr{fill:var(--rej);stroke:none}.v11-s15-tls-bytes .fb{fill:var(--amb);stroke:none}.v11-s15-tls-bytes .fm{fill:var(--mute);fill-opacity:.35;stroke:none}
+.v11-s15-tls-bytes .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s15-tls-bytes .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s15-tls-bytes .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s15-tls-bytes .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s15-tls-bytes .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s15-tls-bytes .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s15-tls-bytes .hm{fill:var(--mute)}.v11-s15-tls-bytes .ha{fill:var(--acc)}.v11-s15-tls-bytes .ho{fill:var(--ok)}.v11-s15-tls-bytes .hr{fill:var(--rej)}
+.v11-s15-tls-bytes .a{animation-duration:28s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.v11-s15-tls-bytes .gx{transform-box:fill-box;transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.v11-s15-tls-bytes .dt{display:none}.v11-s15-tls-bytes .a{animation:none}}
+@keyframes v11-s15-tls-bytes-k1{0%{opacity:0}1.071%{opacity:0}3.214%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e1{animation-name:v11-s15-tls-bytes-k1}
+@keyframes v11-s15-tls-bytes-k2{0%{opacity:0}5.357%{opacity:0}7.5%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e2{animation-name:v11-s15-tls-bytes-k2}
+@keyframes v11-s15-tls-bytes-k3{0%{opacity:0}7.5%{opacity:0}9.643%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e3{animation-name:v11-s15-tls-bytes-k3}
+@keyframes v11-s15-tls-bytes-k4{0%{opacity:0}9.643%{opacity:0}11.786%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e4{animation-name:v11-s15-tls-bytes-k4}
+@keyframes v11-s15-tls-bytes-k5{0%{opacity:0}11.786%{opacity:0}13.929%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e5{animation-name:v11-s15-tls-bytes-k5}
+@keyframes v11-s15-tls-bytes-k6{0%{opacity:0}13.929%{opacity:0}16.071%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e6{animation-name:v11-s15-tls-bytes-k6}
+@keyframes v11-s15-tls-bytes-k7{0%{opacity:0}16.071%{opacity:0}18.214%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e7{animation-name:v11-s15-tls-bytes-k7}
+@keyframes v11-s15-tls-bytes-k8{0%{opacity:0}18.214%{opacity:0}20.357%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e8{animation-name:v11-s15-tls-bytes-k8}
+@keyframes v11-s15-tls-bytes-k9{0%{opacity:0}20.357%{opacity:0}22.5%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e9{animation-name:v11-s15-tls-bytes-k9}
+@keyframes v11-s15-tls-bytes-k10{0%{opacity:0}22.5%{opacity:0}24.643%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e10{animation-name:v11-s15-tls-bytes-k10}
+@keyframes v11-s15-tls-bytes-k11{0%{opacity:0}28.571%{opacity:0}30.714%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e11{animation-name:v11-s15-tls-bytes-k11}
+@keyframes v11-s15-tls-bytes-k12{0%{opacity:0}35%{opacity:0}37.143%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e12{animation-name:v11-s15-tls-bytes-k12}
+@keyframes v11-s15-tls-bytes-k13{0%{opacity:0}41.429%{opacity:0}43.571%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e13{animation-name:v11-s15-tls-bytes-k13}
+@keyframes v11-s15-tls-bytes-k14{0%{opacity:0}47.857%{opacity:0}50%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e14{animation-name:v11-s15-tls-bytes-k14}
+@keyframes v11-s15-tls-bytes-k15{0%{opacity:0}54.286%{opacity:0}56.429%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e15{animation-name:v11-s15-tls-bytes-k15}
+@keyframes v11-s15-tls-bytes-k16{0%{opacity:0}64.286%{opacity:0}66.429%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e16{animation-name:v11-s15-tls-bytes-k16}
+@keyframes v11-s15-tls-bytes-k17{0%{opacity:0;transform:scaleX(0)}66.071%{opacity:0;transform:scaleX(0)}68.214%{opacity:1;transform:scaleX(1)}94.286%{opacity:1;transform:scaleX(1)}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e17{animation-name:v11-s15-tls-bytes-k17}
+@keyframes v11-s15-tls-bytes-k18{0%{opacity:0;transform:scaleX(0)}67.857%{opacity:0;transform:scaleX(0)}70%{opacity:1;transform:scaleX(1)}94.286%{opacity:1;transform:scaleX(1)}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e18{animation-name:v11-s15-tls-bytes-k18}
+@keyframes v11-s15-tls-bytes-k19{0%{opacity:0}69.643%{opacity:0}71.786%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s15-tls-bytes .e19{animation-name:v11-s15-tls-bytes-k19}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="530"/>
+<g class="a e1"><text class="cap" x="20" y="24">первые байты данных пакета 4</text><text class="sm mu" x="20" y="46">строка «TCP: len=250 : 16 03 01 00 F5 ...» из журнала (в нашем тесте)</text></g>
+<g class="a e2"><rect class="bxa" x="30" y="70" width="68" height="44" rx="6"/><text class="big c" x="64" y="99">16</text><text class="mt c mu" x="64" y="132">один-шесть</text></g>
+<g class="a e3"><rect class="bxo" x="106" y="70" width="68" height="44" rx="6"/><text class="big c" x="140" y="99">03</text><text class="mt c mu" x="140" y="132">ноль-три</text></g>
+<g class="a e4"><rect class="bxo" x="182" y="70" width="68" height="44" rx="6"/><text class="big c" x="216" y="99">01</text><text class="mt c mu" x="216" y="132">ноль-один</text></g>
+<g class="a e5"><rect class="bxb" x="258" y="70" width="68" height="44" rx="6"/><text class="big c" x="292" y="99">00</text><text class="mt c mu" x="292" y="132">ноль-ноль</text></g>
+<g class="a e6"><rect class="bxb" x="334" y="70" width="68" height="44" rx="6"/><text class="big c" x="368" y="99">F5</text><text class="mt c mu" x="368" y="132">эф-пять</text></g>
+<g class="a e7"><rect class="bxr" x="410" y="70" width="68" height="44" rx="6"/><text class="big c" x="444" y="99">01</text><text class="mt c mu" x="444" y="132">ноль-один</text></g>
+<g class="a e8"><rect class="bxs" x="486" y="70" width="68" height="44" rx="6"/><text class="big c" x="520" y="99">00</text><text class="mt c mu" x="520" y="132">ноль-ноль</text></g>
+<g class="a e9"><rect class="bxs" x="562" y="70" width="68" height="44" rx="6"/><text class="big c" x="596" y="99">00</text><text class="mt c mu" x="596" y="132">ноль-ноль</text></g>
+<g class="a e10"><rect class="bxs" x="638" y="70" width="68" height="44" rx="6"/><text class="big c" x="672" y="99">F1</text><text class="mt c mu" x="672" y="132">эф-один</text></g>
+<g class="a e11"><rect class="bxa" x="30" y="166" width="110" height="34" rx="6"/><text class="mk c" x="85" y="189">16</text><text class="sm" x="154" y="189">тип записи: рукопожатие (в десятичной записи 22); приветствие едет внутри</text></g>
+<g class="a e12"><rect class="bxo" x="30" y="210" width="110" height="34" rx="6"/><text class="mk c" x="85" y="233">03 01</text><text class="sm" x="154" y="233">версия записи: в журнале «TLS record layer version : TLS 1.0»</text></g>
+<g class="a e13"><rect class="bxb" x="30" y="254" width="110" height="34" rx="6"/><text class="mk c" x="85" y="277">00 F5</text><text class="sm" x="154" y="277">длина записи: F5 = 15 × 16 + 5 = 245</text></g>
+<g class="a e14"><rect class="bxr" x="30" y="298" width="110" height="34" rx="6"/><text class="mk c" x="85" y="321">01</text><text class="sm" x="154" y="321">тип сообщения рукопожатия: приветствие клиента (по общим сведениям)</text></g>
+<g class="a e15"><rect class="bxs" x="30" y="342" width="110" height="34" rx="6"/><text class="mk c" x="85" y="365">00 00 F1</text><text class="sm" x="154" y="365">длина самого приветствия, F1 = 241 = 245 − 4 (по общим сведениям)</text></g>
+<g class="a e16"><text class="cap" x="20" y="420">сумма длины</text></g>
+<g class="a e17 gx"><rect class="fb" x="30" y="436" width="16" height="34" rx="3"/></g>
+<g class="a e18 gx"><rect class="fa" x="46" y="436" width="784" height="34" rx="3"/></g>
+<g class="a e19"><text class="tk c" x="38" y="458">5</text><text class="tk c" x="438" y="458">245: запись</text><text class="sm tk" x="30" y="498">заголовок записи занимает 5 байт (16 03 01 00 F5), 5 + 245 = 250 байт данных, как в «TCP: len=250»</text></g>
+</svg>

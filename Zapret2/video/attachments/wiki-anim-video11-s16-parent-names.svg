@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s16-parent-names" viewBox="0 0 960 526" width="960" height="526" role="img" aria-labelledby="v11-s16-parent-names-t v11-s16-parent-names-d">
+<title id="v11-s16-parent-names-t">Как имя ищут в списках</title>
+<desc id="v11-s16-parent-names-d">Проверка списков имён для www.example.com в нашем тесте: программа проверяет по порядку исключения, общий список и список пользователя, и для каждого списка пробует имя целиком, затем отрезает слева часть до точки (www.example.com, example.com, com; перебор родительских имён в nfq2/hostlist.c:204-219, порядок списков 258-286). Исключения: negative для всех трёх имён; общий список: negative для всех трёх; список пользователя: negative для www.example.com, positive для example.com, на этом перебор останавливается, имя com уже не проверяется; профиль 2 подошёл, строка example.com покрывает и поддомен www. Второй пример, имя www.youtube.com и строка youtube.com в общем списке: на первом шаге (полное имя) negative, на втором (youtube.com) positive. Данные «в нашем тесте», разбор перебора «по коду».</desc>
+<style>.v11-s16-parent-names{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s16-parent-names{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s16-parent-names .bg{fill:var(--bg)}
+.v11-s16-parent-names text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s16-parent-names .tk{font-weight:600;fill:var(--fg)}
+.v11-s16-parent-names .sm{font-size:14.5px}
+.v11-s16-parent-names .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s16-parent-names .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s16-parent-names .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s16-parent-names .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s16-parent-names .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s16-parent-names .mu{fill:var(--mute)}.v11-s16-parent-names .fg{fill:var(--fg)}.v11-s16-parent-names .acc{fill:var(--acc)}.v11-s16-parent-names .rej{fill:var(--rej)}.v11-s16-parent-names .ok{fill:var(--ok)}.v11-s16-parent-names .amb{fill:var(--amb)}
+.v11-s16-parent-names .c{text-anchor:middle}.v11-s16-parent-names .r{text-anchor:end}
+.v11-s16-parent-names .nos{stroke:none}
+.v11-s16-parent-names .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s16-parent-names .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s16-parent-names .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s16-parent-names .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s16-parent-names .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s16-parent-names .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s16-parent-names .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s16-parent-names .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s16-parent-names .fa{fill:var(--acc);stroke:none}
+.v11-s16-parent-names .fo{fill:var(--ok);stroke:none}
+.v11-s16-parent-names .fr{fill:var(--rej);stroke:none}
+.v11-s16-parent-names .fm{fill:var(--line);stroke:none}
+.v11-s16-parent-names .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s16-parent-names .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s16-parent-names .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s16-parent-names .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s16-parent-names .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s16-parent-names .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s16-parent-names .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s16-parent-names .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s16-parent-names .hf{fill:var(--fg2)}.v11-s16-parent-names .ha{fill:var(--acc)}.v11-s16-parent-names .hr{fill:var(--rej)}.v11-s16-parent-names .hm{fill:var(--mute)}.v11-s16-parent-names .ho{fill:var(--ok)}.v11-s16-parent-names .hb{fill:var(--amb)}
+.v11-s16-parent-names .a{animation-duration:26s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s16-parent-names .a{animation:none}}
+@keyframes v11-s16-parent-names-k1{0%{opacity:0}1.154%{opacity:0}4.615%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e1{animation-name:v11-s16-parent-names-k1}
+@keyframes v11-s16-parent-names-k2{0%{opacity:0}5.769%{opacity:0}9.231%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e2{animation-name:v11-s16-parent-names-k2}
+@keyframes v11-s16-parent-names-k3{0%{opacity:0}11.538%{opacity:0}15.000%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e3{animation-name:v11-s16-parent-names-k3}
+@keyframes v11-s16-parent-names-k4{0%{opacity:0}19.231%{opacity:0}22.692%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e4{animation-name:v11-s16-parent-names-k4}
+@keyframes v11-s16-parent-names-k5{0%{opacity:0}28.846%{opacity:0}32.308%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e5{animation-name:v11-s16-parent-names-k5}
+@keyframes v11-s16-parent-names-k6{0%{opacity:0}38.462%{opacity:0}41.923%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e6{animation-name:v11-s16-parent-names-k6}
+@keyframes v11-s16-parent-names-k7{0%{opacity:0}50.000%{opacity:0}53.462%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e7{animation-name:v11-s16-parent-names-k7}
+@keyframes v11-s16-parent-names-k8{0%{opacity:0}61.538%{opacity:0}65.000%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e8{animation-name:v11-s16-parent-names-k8}
+@keyframes v11-s16-parent-names-k9{0%{opacity:0}67.308%{opacity:0}70.769%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e9{animation-name:v11-s16-parent-names-k9}
+@keyframes v11-s16-parent-names-k10{0%{opacity:0}75.000%{opacity:0}78.462%{opacity:1}95.385%{opacity:1}98.462%{opacity:0}100%{opacity:0}}.v11-s16-parent-names .e10{animation-name:v11-s16-parent-names-k10}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="526"/>
+<g class="a e1"><text class="cap" x="20" y="24">как программа ищет имя в списках</text><text class="sm mu" x="20" y="46">в нашем тесте, имя www.example.com; родительские имена по коду (nfq2/hostlist.c:204-219)</text></g>
+<g class="a e2"><text class="mk c" x="420" y="86">www.example.com</text><text class="mk c" x="590" y="86">example.com</text><text class="mk c" x="760" y="86">com</text><path class="lm" d="M20 96L940 96"/><text class="cap" x="20" y="86">список</text></g>
+<g class="a e3"><path class="la" d="M495 76L520 76"/><path class="ha" d="M520 76L511.7 72.5L511.7 79.5Z"/><path class="la" d="M640 76L730 76"/><path class="ha" d="M730 76L721.7 72.5L721.7 79.5Z"/><text class="sm mu c" x="515" y="70">слева отрезано «www.»</text></g>
+<g class="a e4"><rect class="bx" x="20" y="104" width="920" height="42" rx="8"/><text class="sm" x="34" y="130">исключения (exclude)</text><text class="m c rej" x="420" y="130">negative</text><text class="m c rej" x="590" y="130">negative</text><text class="m c rej" x="760" y="130">negative</text></g>
+<g class="a e5"><rect class="bx" x="20" y="156" width="920" height="42" rx="8"/><text class="sm" x="34" y="182">общий список (zapret-hosts.txt)</text><text class="m c rej" x="420" y="182">negative</text><text class="m c rej" x="590" y="182">negative</text><text class="m c rej" x="760" y="182">negative</text></g>
+<g class="a e6"><rect class="bxo" x="20" y="208" width="920" height="42" rx="8"/><text class="sm" x="34" y="234">список пользователя (zapret-hosts-user.txt)</text><text class="m c rej" x="420" y="234">negative</text><text class="m c ok" x="590" y="234">positive</text><text class="mt c mu" x="760" y="234">уже не проверяется</text></g>
+<g class="a e7"><rect class="bxo" x="20" y="296" width="920" height="54" rx="8"/><text class="sm tk" x="34" y="318">итог: positive на втором шаге, «desync profile 2 (noname) matches»</text><text class="sm" x="34" y="338">строка example.com покрывает и поддомен www</text></g>
+<g class="a e8"><text class="cap" x="20" y="386">ещё пример: имя www.youtube.com, в общем списке строка youtube.com</text></g>
+<g class="a e9"><text class="mk c" x="420" y="418">www.youtube.com</text><text class="mk c" x="590" y="418">youtube.com</text><text class="m c rej" x="420" y="444">negative</text><text class="m c ok" x="590" y="444">positive</text><text class="sm" x="34" y="444">общий список</text><path class="la" d="M490 412L530 412"/><path class="ha" d="M530 412L521.7 408.5L521.7 415.5Z"/></g>
+<g class="a e10"><text class="sm tk" x="20" y="486">positive на втором шаге: сначала проверяется полное имя, потом имя</text><text class="sm tk" x="20" y="506">без левой части; на нём перебор останавливается</text></g>
+</svg>

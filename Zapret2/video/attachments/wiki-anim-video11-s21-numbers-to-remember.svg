@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s21-numbers-to-remember" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="v11-s21-numbers-to-remember-t v11-s21-numbers-to-remember-d">
+<title id="v11-s21-numbers-to-remember-t">Числа выпуска, которые стоит сверить со своими</title>
+<desc id="v11-s21-numbers-to-remember-d">Четыре числа части в нашем тесте. 192 строки журнала на 10 пакетов. 984 байта файла самописца: 24 + 160 + 800 = 984. Около 15 стартовых строк из 23 на экране без журнала (остальные 8 это печать по сигналу и завершение). Пауза перед первым куском приветствия: при журнале в памяти от 0.329 до 1.145 мс, то есть меньше 1,2 мс; при журнале на медленном диске от 51.263 до 66.900 мс, то есть 51-67 мс: примерно в сто раз больше. Числа получены в нашей лаборатории на Linux 6.18 под WSL2 и их стоит пересчитать на своих запусках.</desc>
+<style>.v11-s21-numbers-to-remember{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s21-numbers-to-remember{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s21-numbers-to-remember .bg{fill:var(--bg)}
+.v11-s21-numbers-to-remember text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s21-numbers-to-remember .tk{font-weight:600;fill:var(--fg)}
+.v11-s21-numbers-to-remember .sm{font-size:14.5px}
+.v11-s21-numbers-to-remember .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s21-numbers-to-remember .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s21-numbers-to-remember .big{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,Consolas,monospace;font-size:34px;font-weight:700;fill:var(--fg)}
+.v11-s21-numbers-to-remember .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s21-numbers-to-remember .mu{fill:var(--mute)}.v11-s21-numbers-to-remember .fg{fill:var(--fg)}.v11-s21-numbers-to-remember .acc{fill:var(--acc)}.v11-s21-numbers-to-remember .rej{fill:var(--rej)}.v11-s21-numbers-to-remember .ok{fill:var(--ok)}.v11-s21-numbers-to-remember .amb{fill:var(--amb)}
+.v11-s21-numbers-to-remember .c{text-anchor:middle}.v11-s21-numbers-to-remember .r{text-anchor:end}
+.v11-s21-numbers-to-remember .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s21-numbers-to-remember .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s21-numbers-to-remember .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s21-numbers-to-remember .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s21-numbers-to-remember .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s21-numbers-to-remember .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s21-numbers-to-remember .la{fill:none;stroke:var(--acc);stroke-width:2}.v11-s21-numbers-to-remember .lm{fill:none;stroke:var(--mute);stroke-width:1.4}.v11-s21-numbers-to-remember .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s21-numbers-to-remember .ha{fill:var(--acc)}.v11-s21-numbers-to-remember .hf{fill:var(--fg2)}
+.v11-s21-numbers-to-remember .a{animation-duration:24s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s21-numbers-to-remember .a{animation:none}}
+@keyframes v11-s21-numbers-to-remember-k1{0%{opacity:0}0%{opacity:0}2.5%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e1{animation-name:v11-s21-numbers-to-remember-k1}
+@keyframes v11-s21-numbers-to-remember-k2{0%{opacity:0}4.167%{opacity:0}6.667%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e2{animation-name:v11-s21-numbers-to-remember-k2}
+@keyframes v11-s21-numbers-to-remember-k3{0%{opacity:0}12.5%{opacity:0}15%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e3{animation-name:v11-s21-numbers-to-remember-k3}
+@keyframes v11-s21-numbers-to-remember-k4{0%{opacity:0}20.833%{opacity:0}23.333%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e4{animation-name:v11-s21-numbers-to-remember-k4}
+@keyframes v11-s21-numbers-to-remember-k5{0%{opacity:0}29.167%{opacity:0}31.667%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e5{animation-name:v11-s21-numbers-to-remember-k5}
+@keyframes v11-s21-numbers-to-remember-k6{0%{opacity:0}41.667%{opacity:0}44.167%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e6{animation-name:v11-s21-numbers-to-remember-k6}
+@keyframes v11-s21-numbers-to-remember-k7{0%{opacity:0}45.833%{opacity:0}48.333%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e7{animation-name:v11-s21-numbers-to-remember-k7}
+@keyframes v11-s21-numbers-to-remember-k8{0%{opacity:0}54.167%{opacity:0}56.667%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e8{animation-name:v11-s21-numbers-to-remember-k8}
+@keyframes v11-s21-numbers-to-remember-k9{0%{opacity:0}66.667%{opacity:0}69.167%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e9{animation-name:v11-s21-numbers-to-remember-k9}
+@keyframes v11-s21-numbers-to-remember-k10{0%{opacity:0}79.167%{opacity:0}81.667%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e10{animation-name:v11-s21-numbers-to-remember-k10}
+@keyframes v11-s21-numbers-to-remember-k11{0%{opacity:0}87.5%{opacity:0}90%{opacity:1}94.167%{opacity:1}98.75%{opacity:0}100%{opacity:0}}.v11-s21-numbers-to-remember .e11{animation-name:v11-s21-numbers-to-remember-k11}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="470"/>
+<g class="a e1"><text class="cap" x="20" y="26">числа нашего теста: пересчитайте на своих запусках</text></g>
+<g class="a e2"><rect class="bx" x="20" y="44" width="215" height="110" rx="8"/><text class="big c" x="127" y="98">192</text><text class="sm c" x="127" y="126">строки журнала</text><text class="sm c" x="127" y="144">на 10 пакетов</text></g>
+<g class="a e3"><rect class="bx" x="252" y="44" width="215" height="110" rx="8"/><text class="big c" x="359" y="98">984</text><text class="sm c" x="359" y="126">байта файла</text><text class="sm c m" x="359" y="144">24 + 160 + 800</text></g>
+<g class="a e4"><rect class="bx" x="484" y="44" width="215" height="110" rx="8"/><text class="big c" x="591" y="98">~15</text><text class="sm c" x="591" y="126">стартовых строк</text><text class="sm c" x="591" y="144">из 23, без журнала</text></g>
+<g class="a e5"><rect class="bxb" x="716" y="44" width="224" height="110" rx="8"/><text class="big c amb" x="828" y="98">~100×</text><text class="sm c" x="828" y="126">пауза с журналом</text><text class="sm c" x="828" y="144">на диске, а не в памяти</text></g>
+<g class="a e6"><text class="cap" x="20" y="196">пауза перед первым куском приветствия, миллисекунды (шкала логарифмическая)</text></g>
+<g class="a e7"><path class="lm" d="M130 210L130 330"/><text class="sm r tk" x="120" y="232">в памяти</text><text class="sm r m" x="120" y="252">0.33-1.15 мс</text><text class="sm r tk" x="120" y="300">на диске</text><text class="sm r m" x="120" y="320">51-67 мс</text></g>
+<g class="a e8"><rect class="bxo" x="233.43917958999486" y="222" width="108.3219177451865" height="30" rx="4"/><text class="sm ok tk" x="351.7610973351814" y="243">меньше 1,2 мс</text></g>
+<g class="a e9"><rect class="bxr" x="671.9608036522103" y="290" width="23.124419901354383" height="30" rx="4"/><text class="sm rej tk" x="575.0852235535647" y="283">от 51 до 67 мс</text></g>
+<g class="a e10"><path class="lm" d="M130 345L910 345"/><text class="sm c mu" x="130" y="365">0,1</text><path class="lm" d="M130 341L130 349"/><text class="sm c mu" x="330" y="365">1</text><path class="lm" d="M330 341L330 349"/><text class="sm c mu" x="530" y="365">10</text><path class="lm" d="M530 341L530 349"/><text class="sm c mu" x="730" y="365">100</text><path class="lm" d="M730 341L730 349"/><text class="sm mu" x="840" y="365">мс</text></g>
+<g class="a e11"><text class="sm tk" x="20" y="420">паузу измеряйте при журнале в памяти: журнал на диске сам её раздувает</text><text class="sm mu" x="20" y="444">в нашем тесте на Linux 6.18 под WSL2; на другом железе числа будут другими</text></g>
+</svg>

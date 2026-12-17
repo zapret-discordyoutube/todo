@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s19-plain-vs-orchestrator" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="v11-s19-plain-vs-orchestrator-t v11-s19-plain-vs-orchestrator-d">
+<title id="v11-s19-plain-vs-orchestrator-t">Оригинал или изменённое: два способа вызова</title>
+<desc id="v11-s19-plain-vs-orchestrator-d">В нашем тесте с запросом HTTP и стратегией http_domcase (lua/zapret-antidpi.lua:127), меняющей регистр букв в имени сайта, самописец после неё записывает разное в зависимости от способа вызова. В простой цепочке вызовов (--lua-desync=http_domcase --lua-desync=pcap:file=...) у вызова есть контекст пакета, в файле оригинал «Host: www.example.com», а на проводе c0 уже «Host: WwW.ExAmPlE.CoM». Под посредником Lua (desync_orchestrator_example, lua/zapret-lib.lua:268-272) контекста нет, самописец пересобирает пакет из таблицы (lua/zapret-pcap.lua:37), и в файле, и на проводе «Host: WwW.ExAmPlE.CoM». Смысл файла зависит от того, как вызвали самописец.</desc>
+<style>.v11-s19-plain-vs-orchestrator{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s19-plain-vs-orchestrator{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s19-plain-vs-orchestrator .bg{fill:var(--bg)}
+.v11-s19-plain-vs-orchestrator text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s19-plain-vs-orchestrator .tk{font-weight:600;fill:var(--fg)}
+.v11-s19-plain-vs-orchestrator .sm{font-size:14.5px}
+.v11-s19-plain-vs-orchestrator .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s19-plain-vs-orchestrator .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s19-plain-vs-orchestrator .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s19-plain-vs-orchestrator .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s19-plain-vs-orchestrator .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s19-plain-vs-orchestrator .mu{fill:var(--mute)}.v11-s19-plain-vs-orchestrator .fg{fill:var(--fg)}.v11-s19-plain-vs-orchestrator .acc{fill:var(--acc)}.v11-s19-plain-vs-orchestrator .rej{fill:var(--rej)}.v11-s19-plain-vs-orchestrator .ok{fill:var(--ok)}.v11-s19-plain-vs-orchestrator .amb{fill:var(--amb)}
+.v11-s19-plain-vs-orchestrator .c{text-anchor:middle}.v11-s19-plain-vs-orchestrator .r{text-anchor:end}
+.v11-s19-plain-vs-orchestrator .nos{stroke:none}
+.v11-s19-plain-vs-orchestrator .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s19-plain-vs-orchestrator .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s19-plain-vs-orchestrator .fa{fill:var(--acc);stroke:none}
+.v11-s19-plain-vs-orchestrator .fo{fill:var(--ok);stroke:none}
+.v11-s19-plain-vs-orchestrator .fr{fill:var(--rej);stroke:none}
+.v11-s19-plain-vs-orchestrator .fm{fill:var(--line);stroke:none}
+.v11-s19-plain-vs-orchestrator .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s19-plain-vs-orchestrator .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s19-plain-vs-orchestrator .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s19-plain-vs-orchestrator .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s19-plain-vs-orchestrator .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s19-plain-vs-orchestrator .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s19-plain-vs-orchestrator .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s19-plain-vs-orchestrator .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s19-plain-vs-orchestrator .hf{fill:var(--fg2)}.v11-s19-plain-vs-orchestrator .ha{fill:var(--acc)}.v11-s19-plain-vs-orchestrator .hr{fill:var(--rej)}.v11-s19-plain-vs-orchestrator .hm{fill:var(--mute)}.v11-s19-plain-vs-orchestrator .ho{fill:var(--ok)}.v11-s19-plain-vs-orchestrator .hb{fill:var(--amb)}
+.v11-s19-plain-vs-orchestrator .a{animation-duration:16s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s19-plain-vs-orchestrator .a{animation:none}}
+@keyframes v11-s19-plain-vs-orchestrator-k1{0%{opacity:0}1.875%{opacity:0}7.500%{opacity:1}92.500%{opacity:1}97.500%{opacity:0}100%{opacity:0}}.v11-s19-plain-vs-orchestrator .e1{animation-name:v11-s19-plain-vs-orchestrator-k1}
+@keyframes v11-s19-plain-vs-orchestrator-k2{0%{opacity:0}12.500%{opacity:0}18.125%{opacity:1}92.500%{opacity:1}97.500%{opacity:0}100%{opacity:0}}.v11-s19-plain-vs-orchestrator .e2{animation-name:v11-s19-plain-vs-orchestrator-k2}
+@keyframes v11-s19-plain-vs-orchestrator-k3{0%{opacity:0}37.500%{opacity:0}43.125%{opacity:1}92.500%{opacity:1}97.500%{opacity:0}100%{opacity:0}}.v11-s19-plain-vs-orchestrator .e3{animation-name:v11-s19-plain-vs-orchestrator-k3}
+@keyframes v11-s19-plain-vs-orchestrator-k4{0%{opacity:0}62.500%{opacity:0}68.125%{opacity:1}92.500%{opacity:1}97.500%{opacity:0}100%{opacity:0}}.v11-s19-plain-vs-orchestrator .e4{animation-name:v11-s19-plain-vs-orchestrator-k4}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="470"/>
+<g class="a e1"><text class="cap" x="20" y="24">смысл файла зависит от того, как вызвали самописец</text><text class="sm mu" x="20" y="46">в нашем тесте, запрос HTTP и стратегия http_domcase (lua/zapret-antidpi.lua:127): регистр букв в имени сайта</text></g>
+<g class="a e2"><rect class="bx" x="20" y="66" width="450" height="330" rx="10"/><text class="sm tk" x="34" y="92">простая цепочка</text><text class="mt" x="34" y="116">--lua-desync=http_domcase --lua-desync=pcap:file=...</text><text class="sm mu" x="34" y="140">контекст пакета есть: байты как отдало ядро</text><text class="cap" x="34" y="176">запись самописца</text><rect class="bxb" x="34" y="184" width="422" height="40" rx="6"/><text class="m" x="46" y="210">Host: www.example.com</text><text class="cap" x="34" y="252">провод c0</text><rect class="bxo" x="34" y="260" width="422" height="40" rx="6"/><text class="m" x="46" y="286">Host: WwW.ExAmPlE.CoM</text><text class="sm tk" x="34" y="336">в файле оригинал, на проводе уже изменённое</text><text class="sm mu" x="34" y="358">(контекст пакета есть: lua/zapret-pcap.lua:37)</text></g>
+<g class="a e3"><rect class="bx" x="490" y="66" width="450" height="330" rx="10"/><text class="sm tk" x="504" y="92">под посредником Lua</text><text class="mt" x="504" y="116">--lua-desync=desync_orchestrator_example ...</text><text class="sm mu" x="504" y="140">контекста нет: пакет пересобран из таблицы</text><text class="cap" x="504" y="176">запись самописца</text><rect class="bxo" x="504" y="184" width="422" height="40" rx="6"/><text class="m" x="516" y="210">Host: WwW.ExAmPlE.CoM</text><text class="cap" x="504" y="252">провод c0</text><rect class="bxo" x="504" y="260" width="422" height="40" rx="6"/><text class="m" x="516" y="286">Host: WwW.ExAmPlE.CoM</text><text class="sm tk" x="504" y="336">в файле изменённое, как на проводе</text><text class="sm mu" x="504" y="358">(посредник: lua/zapret-lib.lua:268-272)</text></g>
+<g class="a e4"><rect class="bxn" x="20" y="414" width="920" height="40" rx="8"/><text class="sm tk" x="34" y="439">один и тот же самописец, разные записи: смысл файла зависит от способа вызова</text></g>
+</svg>
