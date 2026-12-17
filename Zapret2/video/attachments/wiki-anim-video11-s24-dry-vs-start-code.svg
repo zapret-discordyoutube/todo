@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s24-dry-vs-start-code" viewBox="0 0 960 596" width="960" height="596" role="img" aria-labelledby="v11-s24-dry-vs-start-code-t v11-s24-dry-vs-start-code-d">
+<title id="v11-s24-dry-vs-start-code-t">Где в коде расходятся разбор и старт без перехвата</title>
+<desc id="v11-s24-dry-vs-start-code-d">Два пути в коде nfqws2 по чтению исходников. Режим разбора: после разбора опций печатается дерево профилей, проверяются файлы и списки, печатается «command line parameters verified» и вызывается exit_clean(0) (nfq2/nfqws.c:3351-3369); nfq_main() (nfqws.c:3381) не вызывается, поэтому Lua не создаётся и ни имя стратегии, ни файлы Lua не проверены. Старт без перехвата идёт через nfq_main(): lua_test_init_script_files (nfqws.c:468), rawsend_preinit (474), lua_init() (486), внутри которого lua_desync_functions_exist (nfq2/lua.c:4080-4100, вызов на 4676) для каждого вызова проверяет, что такая функция есть, иначе «desync function does not exist» и код 1; затем NoInterceptLoop (nfqws.c:493, определена на 243) крутит таймеры Lua, пока они есть, и «no intercept quit» (494).</desc>
+<style>.v11-s24-dry-vs-start-code{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s24-dry-vs-start-code{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s24-dry-vs-start-code .bg{fill:var(--bg)}
+.v11-s24-dry-vs-start-code text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s24-dry-vs-start-code .tk{font-weight:600;fill:var(--fg)}
+.v11-s24-dry-vs-start-code .sm{font-size:14.5px}
+.v11-s24-dry-vs-start-code .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s24-dry-vs-start-code .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s24-dry-vs-start-code .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s24-dry-vs-start-code .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s24-dry-vs-start-code .mu{fill:var(--mute)}.v11-s24-dry-vs-start-code .fg{fill:var(--fg)}.v11-s24-dry-vs-start-code .acc{fill:var(--acc)}.v11-s24-dry-vs-start-code .rej{fill:var(--rej)}.v11-s24-dry-vs-start-code .ok{fill:var(--ok)}.v11-s24-dry-vs-start-code .amb{fill:var(--amb)}
+.v11-s24-dry-vs-start-code .c{text-anchor:middle}.v11-s24-dry-vs-start-code .r{text-anchor:end}
+.v11-s24-dry-vs-start-code .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .ring{fill:none;stroke:var(--ok);stroke-width:2.6}
+.v11-s24-dry-vs-start-code .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s24-dry-vs-start-code .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s24-dry-vs-start-code .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s24-dry-vs-start-code .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s24-dry-vs-start-code .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s24-dry-vs-start-code .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s24-dry-vs-start-code .ha{fill:var(--acc)}.v11-s24-dry-vs-start-code .hr{fill:var(--rej)}.v11-s24-dry-vs-start-code .ho{fill:var(--ok)}.v11-s24-dry-vs-start-code .hb{fill:var(--amb)}.v11-s24-dry-vs-start-code .hm{fill:var(--mute)}
+.v11-s24-dry-vs-start-code .a{animation-duration:34s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s24-dry-vs-start-code .a{animation:none}}
+@keyframes v11-s24-dry-vs-start-code-k1{0%{opacity:0}0.59%{opacity:0}2.65%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e1{animation-name:v11-s24-dry-vs-start-code-k1}
+@keyframes v11-s24-dry-vs-start-code-k2{0%{opacity:0}2.94%{opacity:0}5.00%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e2{animation-name:v11-s24-dry-vs-start-code-k2}
+@keyframes v11-s24-dry-vs-start-code-k3{0%{opacity:0}5.88%{opacity:0}7.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e3{animation-name:v11-s24-dry-vs-start-code-k3}
+@keyframes v11-s24-dry-vs-start-code-k4{0%{opacity:0}10.59%{opacity:0}12.65%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e4{animation-name:v11-s24-dry-vs-start-code-k4}
+@keyframes v11-s24-dry-vs-start-code-k5{0%{opacity:0}15.29%{opacity:0}17.35%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e5{animation-name:v11-s24-dry-vs-start-code-k5}
+@keyframes v11-s24-dry-vs-start-code-k6{0%{opacity:0}20.00%{opacity:0}22.06%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e6{animation-name:v11-s24-dry-vs-start-code-k6}
+@keyframes v11-s24-dry-vs-start-code-k7{0%{opacity:0}24.71%{opacity:0}26.76%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e7{animation-name:v11-s24-dry-vs-start-code-k7}
+@keyframes v11-s24-dry-vs-start-code-k8{0%{opacity:0}30.88%{opacity:0}32.94%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e8{animation-name:v11-s24-dry-vs-start-code-k8}
+@keyframes v11-s24-dry-vs-start-code-k9{0%{opacity:0}35.29%{opacity:0}37.35%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e9{animation-name:v11-s24-dry-vs-start-code-k9}
+@keyframes v11-s24-dry-vs-start-code-k10{0%{opacity:0}40.00%{opacity:0}42.06%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e10{animation-name:v11-s24-dry-vs-start-code-k10}
+@keyframes v11-s24-dry-vs-start-code-k11{0%{opacity:0}44.71%{opacity:0}46.76%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e11{animation-name:v11-s24-dry-vs-start-code-k11}
+@keyframes v11-s24-dry-vs-start-code-k12{0%{opacity:0}49.41%{opacity:0}51.47%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e12{animation-name:v11-s24-dry-vs-start-code-k12}
+@keyframes v11-s24-dry-vs-start-code-k13{0%{opacity:0}54.12%{opacity:0}56.18%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e13{animation-name:v11-s24-dry-vs-start-code-k13}
+@keyframes v11-s24-dry-vs-start-code-k14{0%{opacity:0}58.82%{opacity:0}60.88%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e14{animation-name:v11-s24-dry-vs-start-code-k14}
+@keyframes v11-s24-dry-vs-start-code-k15{0%{opacity:0}63.53%{opacity:0}65.59%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e15{animation-name:v11-s24-dry-vs-start-code-k15}
+@keyframes v11-s24-dry-vs-start-code-k16{0%{opacity:0}70.59%{opacity:0}72.65%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e16{animation-name:v11-s24-dry-vs-start-code-k16}
+@keyframes v11-s24-dry-vs-start-code-k17{0%{opacity:0}76.47%{opacity:0}78.53%{opacity:1}96%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s24-dry-vs-start-code .e17{animation-name:v11-s24-dry-vs-start-code-k17}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="596"/>
+<g class="a e1"><text class="cap" x="20" y="24">почему так: два пути в коде программы</text><text class="sm mu" x="20" y="46">по коду (чтение исходников); результаты запусков из таблицы выше получены в нашем тесте</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="64" width="440" height="30" rx="15"/><text class="mk c" x="240" y="84">режим разбора (--dry-run)</text><rect class="bxb" x="490" y="64" width="450" height="30" rx="15"/><text class="mk c" x="715" y="84">старт без перехвата (--intercept=0)</text></g>
+<g class="a e3"><rect class="bx" x="20" y="110" width="440" height="42" rx="8"/><text class="sm tk" x="34" y="129">main(): разбор опций</text><text class="m mu" style="font-size:12px" x="34" y="146">nfqws.c, до 3351</text><path class="lm" d="M240 152L240 162"/></g>
+<g class="a e4"><rect class="bx" x="20" y="162" width="440" height="42" rx="8"/><text class="sm tk" x="34" y="181">печать дерева профилей</text><text class="m mu" style="font-size:12px" x="34" y="198">с debug видно postion</text><path class="lm" d="M240 204L240 214"/></g>
+<g class="a e5"><rect class="bx" x="20" y="214" width="440" height="42" rx="8"/><text class="sm tk" x="34" y="233">проверка файлов и списков имён</text><text class="m mu" style="font-size:12px" x="34" y="250">test_list_files, nfqws.c:3363</text><path class="lm" d="M240 256L240 266"/></g>
+<g class="a e6"><rect class="bx" x="20" y="266" width="440" height="42" rx="8"/><text class="sm tk" x="34" y="285">«command line parameters verified»</text><text class="m mu" style="font-size:12px" x="34" y="302">nfqws.c:3367</text><path class="lm" d="M240 308L240 318"/></g>
+<g class="a e7"><rect class="bx" x="20" y="318" width="440" height="42" rx="8"/><text class="sm tk" x="34" y="337">exit_clean(0)</text><text class="m mu" style="font-size:12px" x="34" y="354">выход из main, nfqws.c:3351-3369</text></g>
+<g class="a e8"><rect class="bxs" x="20" y="380" width="440" height="72" rx="8" stroke-dasharray="5 4" opacity=".8"/><text class="sm mu" x="34" y="402">nfq_main() (nfqws.c:3381): не вызывается</text><text class="sm mu" x="34" y="424">тут rawsend_preinit и lua_init()</text><text class="sm tk" x="34" y="444">Lua создаётся здесь, сюда не доходим</text><path class="lr" d="M400 392L440 440M440 392L400 440"/></g>
+<g class="a e9"><rect class="bx" x="490" y="110" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="126">nfq_main()</text><text class="m mu" style="font-size:12px" x="504" y="141">nfqws.c:3381</text><path class="lm" d="M715 146L715 154"/></g>
+<g class="a e10"><rect class="bx" x="490" y="154" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="170">lua_test_init_script_files</text><text class="m mu" style="font-size:12px" x="504" y="185">nfqws.c:468</text><path class="lm" d="M715 190L715 198"/></g>
+<g class="a e11"><rect class="bx" x="490" y="198" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="214">rawsend_preinit</text><text class="m mu" style="font-size:12px" x="504" y="229">nfqws.c:474</text><path class="lm" d="M715 234L715 242"/></g>
+<g class="a e12"><rect class="bx" x="490" y="242" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="258">lua_init()</text><text class="m mu" style="font-size:12px" x="504" y="273">nfqws.c:486: создаёт Lua, грузит файлы</text><path class="lm" d="M715 278L715 286"/></g>
+<g class="a e13"><rect class="bxr" x="490" y="286" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="302">lua_desync_functions_exist</text><text class="m mu" style="font-size:12px" x="504" y="317">lua.c:4080-4100, вызов 4676</text><path class="lm" d="M715 322L715 330"/></g>
+<g class="a e14"><rect class="bx" x="490" y="330" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="346">NoInterceptLoop()</text><text class="m mu" style="font-size:12px" x="504" y="361">nfqws.c:493, определена на 243</text><path class="lm" d="M715 366L715 374"/></g>
+<g class="a e15"><rect class="bx" x="490" y="374" width="450" height="36" rx="8"/><text class="sm tk" x="504" y="390">«no intercept quit»</text><text class="m mu" style="font-size:12px" x="504" y="405">nfqws.c:494, выход с 0</text></g>
+<g class="a e16"><rect class="bxb" x="490" y="424" width="450" height="92" rx="8"/><text class="sm tk" x="504" y="446">для каждого вызова: «такая функция есть?»</text><text class="sm" x="504" y="468">нет: «desync function … does not exist» и код 1</text><text class="sm" x="504" y="488">ошибка в файле Lua: тоже код 1, на этапе lua_init</text><text class="sm" x="504" y="508">таймеров Lua нет: цикл сразу заканчивается</text></g>
+<g class="a e17"><text class="sm mu" x="20" y="556">«Проверено» значит «написано разборчиво». Опечатка в значении (midsl вместо midsld)</text><text class="sm mu" x="20" y="576">не видна обоим режимам: её найдёт только настоящий пакет.</text></g>
+</svg>

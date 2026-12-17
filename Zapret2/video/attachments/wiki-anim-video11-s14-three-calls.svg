@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s14-three-calls" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="v11-s14-three-calls-t v11-s14-three-calls-d">
+<title id="v11-s14-three-calls-t">Три вида вызовов вывода: журнал, экран, ошибки</title>
+<desc id="v11-s14-three-calls-d">В программе три вида вызовов вывода (по коду: nfq2/params.c:221-247, общая функция DLOG_VA строки 180-219, консольный вывод DLOG_CON_VA строки 95-98). DLOG пишет только в журнал и только при включённом --debug. DLOG_CONDUP пишет в журнал и дублирует на экран, если журнал не идёт на экран. DLOG_ERR пишет так же, но на экран в канал ошибок (stderr). Поэтому стартовые строки и ошибки видны и без включателя журнала. В нашем тесте стратегия с намеренной ошибкой при выключенном журнале вывела в канал ошибок две строки: «LUA ERROR: ...:1: boom» и «desync ERROR. passing packet unmodified.»; приветствие ушло целым, 250 байт одним куском.</desc>
+<style>.v11-s14-three-calls{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s14-three-calls{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s14-three-calls .bg{fill:var(--bg)}
+.v11-s14-three-calls text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s14-three-calls .tk{font-weight:600;fill:var(--fg)}
+.v11-s14-three-calls .sm{font-size:14.5px}
+.v11-s14-three-calls .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s14-three-calls .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s14-three-calls .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:12.5px}
+.v11-s14-three-calls .big{font-size:22px;font-weight:600;fill:var(--fg)}
+.v11-s14-three-calls .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s14-three-calls .mu{fill:var(--mute)}.v11-s14-three-calls .fg{fill:var(--fg)}.v11-s14-three-calls .acc{fill:var(--acc)}.v11-s14-three-calls .rej{fill:var(--rej)}.v11-s14-three-calls .ok{fill:var(--ok)}.v11-s14-three-calls .amb{fill:var(--amb)}
+.v11-s14-three-calls .c{text-anchor:middle}.v11-s14-three-calls .r{text-anchor:end}
+.v11-s14-three-calls .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s14-three-calls .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s14-three-calls .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s14-three-calls .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s14-three-calls .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s14-three-calls .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s14-three-calls .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s14-three-calls .fa{fill:var(--acc);stroke:none}.v11-s14-three-calls .fo{fill:var(--ok);stroke:none}.v11-s14-three-calls .fr{fill:var(--rej);stroke:none}.v11-s14-three-calls .fb{fill:var(--amb);stroke:none}.v11-s14-three-calls .fm{fill:var(--mute);fill-opacity:.35;stroke:none}
+.v11-s14-three-calls .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s14-three-calls .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s14-three-calls .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s14-three-calls .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s14-three-calls .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s14-three-calls .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s14-three-calls .hm{fill:var(--mute)}.v11-s14-three-calls .ha{fill:var(--acc)}.v11-s14-three-calls .ho{fill:var(--ok)}.v11-s14-three-calls .hr{fill:var(--rej)}
+.v11-s14-three-calls .a{animation-duration:26s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.v11-s14-three-calls .gx{transform-box:fill-box;transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.v11-s14-three-calls .dt{display:none}.v11-s14-three-calls .a{animation:none}}
+@keyframes v11-s14-three-calls-k1{0%{opacity:0}1.154%{opacity:0}3.462%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e1{animation-name:v11-s14-three-calls-k1}
+@keyframes v11-s14-three-calls-k2{0%{opacity:0}3.846%{opacity:0}6.154%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e2{animation-name:v11-s14-three-calls-k2}
+@keyframes v11-s14-three-calls-k3{0%{opacity:0}9.615%{opacity:0}11.923%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e3{animation-name:v11-s14-three-calls-k3}
+@keyframes v11-s14-three-calls-k4{0%{opacity:0}19.231%{opacity:0}21.538%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e4{animation-name:v11-s14-three-calls-k4}
+@keyframes v11-s14-three-calls-k5{0%{opacity:0}28.846%{opacity:0}31.154%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e5{animation-name:v11-s14-three-calls-k5}
+@keyframes v11-s14-three-calls-k6{0%{opacity:0}42.308%{opacity:0}44.615%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e6{animation-name:v11-s14-three-calls-k6}
+@keyframes v11-s14-three-calls-k7{0%{opacity:0}46.154%{opacity:0}48.462%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e7{animation-name:v11-s14-three-calls-k7}
+@keyframes v11-s14-three-calls-k8{0%{opacity:0}55.769%{opacity:0}58.077%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e8{animation-name:v11-s14-three-calls-k8}
+@keyframes v11-s14-three-calls-k9{0%{opacity:0}59.615%{opacity:0}61.923%{opacity:1}93.846%{opacity:1}97.692%{opacity:0}100%{opacity:0}}.v11-s14-three-calls .e9{animation-name:v11-s14-three-calls-k9}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="560"/>
+<g class="a e1"><text class="cap" x="20" y="24">три вида вызовов вывода в программе</text><text class="sm mu" x="20" y="46">по коду: nfq2/params.c:221-247 (вызовы), 180-219 (DLOG_VA), 95-98 (DLOG_CON_VA)</text></g>
+<g class="a e2"><text class="cap" x="20" y="76">вызов</text><text class="cap" x="200" y="76">пишет в журнал</text><text class="cap" x="410" y="76">пишет на экран</text><text class="cap" x="690" y="76">зачем</text><path class="lm" d="M20 84H940"/></g>
+<g class="a e3"><rect class="bx" x="20" y="96" width="920" height="54" rx="8"/><text class="mk" x="34" y="128">DLOG</text><text class="sm" x="200" y="128">да, если есть --debug</text><text class="sm" x="410" y="128">только если журнал на экране</text><text class="sm mu" x="690" y="128">блоки пакетов</text></g>
+<g class="a e4"><rect class="bxa" x="20" y="160" width="920" height="54" rx="8"/><text class="mk" x="34" y="192">DLOG_CONDUP</text><text class="sm" x="200" y="192">да, если есть --debug</text><text class="sm" x="410" y="192">да, если журнал не на экране</text><text class="sm mu" x="690" y="192">старт и таблица</text></g>
+<g class="a e5"><rect class="bxr" x="20" y="224" width="920" height="54" rx="8"/><text class="mk" x="34" y="256">DLOG_ERR</text><text class="sm" x="200" y="256">да, если есть --debug</text><text class="sm" x="410" y="256">да, в канал ошибок (stderr)</text><text class="sm mu" x="690" y="256">ошибки, видны всегда</text></g>
+<g class="a e6"><text class="cap" x="20" y="326">пример в нашем тесте: стратегия с намеренной ошибкой, журнал выключен</text></g>
+<g class="a e7"><rect class="bxr" x="20" y="342" width="920" height="66" rx="8"/><text class="mk" x="34" y="366">LUA ERROR: ...:1: boom</text><text class="mk" x="34" y="392">desync ERROR. passing packet unmodified.</text><text class="sm rej" x="640" y="380">две строки в канале ошибок</text></g>
+<g class="a e8"><path class="lr" d="M480 412V440"/><path class="hr" d="M480 440l-5 -9h10z"/></g>
+<g class="a e9"><rect class="bxo" x="20" y="448" width="920" height="84" rx="8"/><text class="sm tk" x="34" y="472">приветствие ушло целым: 250 байт одним куском. Сломалась стратегия, пакет прошёл как есть.</text><text class="sm" x="34" y="516">ошибки видны без --debug: их печатает вызов третьего вида</text></g>
+</svg>

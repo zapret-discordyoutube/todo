@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s02-ttl-example" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="v11-s02-ttl-example-t v11-s02-ttl-example-d">
+<title id="v11-s02-ttl-example-t">Срок жизни один: где пропал пакет</title>
+<desc id="v11-s02-ttl-example-d">Опыт в нашей лаборатории: multisplit:pos=midsld:ip_ttl=1, запрос двумя кусками (104 и 146 байт) со сроком жизни один. Пакетов с данными по точкам записи: c0 12, r0 12, r1 0, s0 0. Роутер вычитает единицу, срок кончается, пакет дальше не идёт; на c0 приходят ответы роутера «срок жизни истёк» (ICMP тип 11, код 0, адрес 10.1.0.2). В этом запуске 6 попыток по 2 куска, число попыток зависит от времени. Проверь себя: пакет записан на r0, а на r1 его нет, значит он пропал внутри роутера (срок жизни кончился или его выбросила игрушка); какая причина, видно по ответу «срок истёк» на c0 и записям на соседних точках. Если пакет есть на обеих точках, его не остановили, но он мог измениться: в нашем тесте срок жизни 64 на c0 и r0 и 63 на r1 и s0.</desc>
+<style>.v11-s02-ttl-example{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s02-ttl-example{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s02-ttl-example .bg{fill:var(--bg)}
+.v11-s02-ttl-example text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s02-ttl-example .tk{font-weight:600;fill:var(--fg)}
+.v11-s02-ttl-example .sm{font-size:14.5px}
+.v11-s02-ttl-example .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s02-ttl-example .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s02-ttl-example .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s02-ttl-example .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s02-ttl-example .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s02-ttl-example .mu{fill:var(--mute)}.v11-s02-ttl-example .fg{fill:var(--fg)}.v11-s02-ttl-example .acc{fill:var(--acc)}.v11-s02-ttl-example .rej{fill:var(--rej)}.v11-s02-ttl-example .ok{fill:var(--ok)}.v11-s02-ttl-example .amb{fill:var(--amb)}
+.v11-s02-ttl-example .c{text-anchor:middle}.v11-s02-ttl-example .r{text-anchor:end}
+.v11-s02-ttl-example .nos{stroke:none}
+.v11-s02-ttl-example .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s02-ttl-example .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s02-ttl-example .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s02-ttl-example .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s02-ttl-example .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s02-ttl-example .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s02-ttl-example .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s02-ttl-example .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s02-ttl-example .fa{fill:var(--acc);stroke:none}
+.v11-s02-ttl-example .fo{fill:var(--ok);stroke:none}
+.v11-s02-ttl-example .fr{fill:var(--rej);stroke:none}
+.v11-s02-ttl-example .fm{fill:var(--line);stroke:none}
+.v11-s02-ttl-example .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s02-ttl-example .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s02-ttl-example .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s02-ttl-example .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s02-ttl-example .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s02-ttl-example .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s02-ttl-example .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s02-ttl-example .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s02-ttl-example .hf{fill:var(--fg2)}.v11-s02-ttl-example .ha{fill:var(--acc)}.v11-s02-ttl-example .hr{fill:var(--rej)}.v11-s02-ttl-example .hm{fill:var(--mute)}.v11-s02-ttl-example .ho{fill:var(--ok)}.v11-s02-ttl-example .hb{fill:var(--amb)}
+.v11-s02-ttl-example .a{animation-duration:26s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s02-ttl-example .a{animation:none}.v11-s02-ttl-example .tr{display:none}}
+@keyframes v11-s02-ttl-example-k1{0.0%{opacity:0}1.154%{opacity:0}4.231%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e1{animation-name:v11-s02-ttl-example-k1}
+@keyframes v11-s02-ttl-example-k2{0.0%{opacity:0}7.692%{opacity:0}10.769%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e2{animation-name:v11-s02-ttl-example-k2}
+@keyframes v11-s02-ttl-example-k3{0.0%{opacity:0}11.538%{opacity:0}14.615%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e3{animation-name:v11-s02-ttl-example-k3}
+@keyframes v11-s02-ttl-example-k4{0.0%{opacity:0}16.923%{opacity:0}20.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e4{animation-name:v11-s02-ttl-example-k4}
+@keyframes v11-s02-ttl-example-k5{0.0%{opacity:0}22.308%{opacity:0}25.385%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e5{animation-name:v11-s02-ttl-example-k5}
+@keyframes v11-s02-ttl-example-k6{0.0%{opacity:0}27.692%{opacity:0}30.769%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e6{animation-name:v11-s02-ttl-example-k6}
+@keyframes v11-s02-ttl-example-k7{0.0%{opacity:0}34.615%{opacity:0}37.692%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e7{animation-name:v11-s02-ttl-example-k7}
+@keyframes v11-s02-ttl-example-k8{0.0%{opacity:0}38.462%{opacity:0}41.538%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e8{animation-name:v11-s02-ttl-example-k8}
+@keyframes v11-s02-ttl-example-k9{0.0%{opacity:0}53.846%{opacity:0}56.923%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e9{animation-name:v11-s02-ttl-example-k9}
+@keyframes v11-s02-ttl-example-k10{0.0%{opacity:0}69.231%{opacity:0}72.308%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-ttl-example .e10{animation-name:v11-s02-ttl-example-k10}
+.v11-s02-ttl-example .big{font-size:40px}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="470"/>
+<g class="a e1"><text class="cap" x="20" y="24">пример: срок жизни один</text><text class="m" x="20" y="46">multisplit:pos=midsld:ip_ttl=1, запрос уходит двумя кусками (104 и 146 байт)</text></g>
+<g class="a e2"><text class="cap" x="20" y="86">пакеты с данными на каждой точке записи (в нашем тесте, один запуск)</text></g>
+<g class="a e3"><rect class="bxo" x="20" y="100" width="200" height="100" rx="10"/><text class="mk c" x="120" y="128">c0</text><text class="ml c big ok" x="120" y="178">12</text></g>
+<g class="a e4"><rect class="bxo" x="260" y="100" width="200" height="100" rx="10"/><text class="mk c" x="360" y="128">r0</text><text class="ml c big ok" x="360" y="178">12</text></g>
+<g class="a e5"><rect class="bxr" x="500" y="100" width="200" height="100" rx="10"/><text class="mk c" x="600" y="128">r1</text><text class="ml c big rej" x="600" y="178">0</text></g>
+<g class="a e6"><rect class="bxr" x="740" y="100" width="200" height="100" rx="10"/><text class="mk c" x="840" y="128">s0</text><text class="ml c big rej" x="840" y="178">0</text></g>
+<g class="a e7"><path class="lr" d="M462 150L498 150"/><rect class="bxr" x="462" y="208" width="76" height="26" rx="13"/><text class="sm c rej" x="500" y="226">TTL 1 → 0</text></g>
+<g class="a e8"><text class="sm" x="20" y="262">роутер вычитает единицу, срок кончился, пакет дальше не идёт; на c0 приходят</text><text class="sm mu" x="20" y="284">ответы роутера «срок жизни истёк» (ICMP); в этом запуске 6 попыток по 2 куска, число попыток зависит от времени</text></g>
+<g class="a e9"><rect class="bxb" x="20" y="306" width="920" height="84" rx="10"/><text class="sm tk" x="36" y="332">проверь себя: на r0 пакет записан, на r1 его нет. Что случилось?</text><text class="sm" x="36" y="356">пропал внутри роутера: кончился срок жизни или его выбросила игрушка</text><text class="sm" x="36" y="376">какая причина, видно по ответу «срок истёк» на c0 и по записям на соседних точках</text></g>
+<g class="a e10"><text class="sm tk" x="20" y="422">если пакет есть и на r0, и на r1, его не остановили, но он мог измениться:</text><text class="sm" x="20" y="444">в нашем тесте срок жизни был 64 на c0 и r0 и 63 на r1 и s0</text></g>
+</svg>

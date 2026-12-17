@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s13b-four-words" viewBox="0 0 960 630" width="960" height="630" role="img" aria-labelledby="v11-s13b-four-words-t v11-s13b-four-words-d">
+<title id="v11-s13b-four-words-t">Четыре слова, без которых журнал не прочитать</title>
+<desc id="v11-s13b-four-words-d">Четыре слова из устройства программы и строка журнала, по которой каждое узнают. Очередь: где ядро держит пакет, пока программа решает его судьбу; в журнале «packet: id=4 drop», номер очереди 200 и номер пакета. Запись соединения: блокнот об одном соединении со счётчиками, именем сайта (hostname: www.example.com) и отключёнными вызовами; в журнале «instance cutoff for multisplit_1_2 in=1 out=0» (nfq2/lua.c:924). Таблица пакета: пакет, разложенный по полям, который стратегия получает вторым предметом вместе со ссылкой на пакет как его отдало ядро (function pcap(ctx, desync), lua/zapret-pcap.lua:21; raw_packet(ctx), lua.c:1096); из таблицы пакет собирается обратно. Сборка: приветствие в 1484 байта пришло двумя пакетами, 1448 и 36 (счёт); программа придерживает первый кусок, склеивает приветствие и проигрывает куски через стратегии заново.</desc>
+<style>.v11-s13b-four-words{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s13b-four-words{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s13b-four-words .bg{fill:var(--bg)}
+.v11-s13b-four-words text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s13b-four-words .tk{font-weight:600;fill:var(--fg)}
+.v11-s13b-four-words .sm{font-size:14.5px}
+.v11-s13b-four-words .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s13b-four-words .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s13b-four-words .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:12.5px}
+.v11-s13b-four-words .big{font-size:22px;font-weight:600;fill:var(--fg)}
+.v11-s13b-four-words .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s13b-four-words .mu{fill:var(--mute)}.v11-s13b-four-words .fg{fill:var(--fg)}.v11-s13b-four-words .acc{fill:var(--acc)}.v11-s13b-four-words .rej{fill:var(--rej)}.v11-s13b-four-words .ok{fill:var(--ok)}.v11-s13b-four-words .amb{fill:var(--amb)}
+.v11-s13b-four-words .c{text-anchor:middle}.v11-s13b-four-words .r{text-anchor:end}
+.v11-s13b-four-words .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s13b-four-words .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s13b-four-words .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s13b-four-words .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s13b-four-words .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s13b-four-words .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s13b-four-words .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s13b-four-words .fa{fill:var(--acc);stroke:none}.v11-s13b-four-words .fo{fill:var(--ok);stroke:none}.v11-s13b-four-words .fr{fill:var(--rej);stroke:none}.v11-s13b-four-words .fb{fill:var(--amb);stroke:none}.v11-s13b-four-words .fm{fill:var(--mute);fill-opacity:.35;stroke:none}
+.v11-s13b-four-words .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s13b-four-words .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s13b-four-words .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s13b-four-words .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s13b-four-words .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s13b-four-words .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s13b-four-words .hm{fill:var(--mute)}.v11-s13b-four-words .ha{fill:var(--acc)}.v11-s13b-four-words .ho{fill:var(--ok)}.v11-s13b-four-words .hr{fill:var(--rej)}
+.v11-s13b-four-words .a{animation-duration:28s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.v11-s13b-four-words .gx{transform-box:fill-box;transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.v11-s13b-four-words .dt{display:none}.v11-s13b-four-words .a{animation:none}}
+@keyframes v11-s13b-four-words-k1{0%{opacity:0}1.071%{opacity:0}3.214%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e1{animation-name:v11-s13b-four-words-k1}
+@keyframes v11-s13b-four-words-k2{0%{opacity:0}3.571%{opacity:0}5.714%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e2{animation-name:v11-s13b-four-words-k2}
+@keyframes v11-s13b-four-words-k3{0%{opacity:0}10.714%{opacity:0}12.857%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e3{animation-name:v11-s13b-four-words-k3}
+@keyframes v11-s13b-four-words-k4{0%{opacity:0}21.429%{opacity:0}23.571%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e4{animation-name:v11-s13b-four-words-k4}
+@keyframes v11-s13b-four-words-k5{0%{opacity:0}32.143%{opacity:0}34.286%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e5{animation-name:v11-s13b-four-words-k5}
+@keyframes v11-s13b-four-words-k6{0%{opacity:0}42.857%{opacity:0}45%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e6{animation-name:v11-s13b-four-words-k6}
+@keyframes v11-s13b-four-words-k7{0%{opacity:0}57.143%{opacity:0}59.286%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e7{animation-name:v11-s13b-four-words-k7}
+@keyframes v11-s13b-four-words-k8{0%{opacity:0}64.286%{opacity:0}66.429%{opacity:1}94.286%{opacity:1}97.857%{opacity:0}100%{opacity:0}}.v11-s13b-four-words .e8{animation-name:v11-s13b-four-words-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="630"/>
+<g class="a e1"><text class="cap" x="20" y="24">четыре слова из устройства программы</text><text class="sm mu" x="20" y="46">каждое слово и строка журнала, по которой его узнают</text></g>
+<g class="a e2"><text class="cap" x="20" y="76">слово</text><text class="cap" x="236" y="76">что это</text><text class="cap" x="570" y="76">как выглядит в журнале</text><path class="lm" d="M20 84H940"/></g>
+<g class="a e3"><rect class="bxa" x="20" y="96" width="920" height="92" rx="8"/><text class="tk" x="34" y="130">очередь</text><text class="sm" x="236" y="126">где ядро держит пакет,</text><text class="sm" x="236" y="148">пока программа решает</text><text class="mt fg" x="570" y="122">packet: id=4 drop</text><text class="sm mu" x="570" y="146">номер очереди 200 и номер</text><text class="sm mu" x="570" y="166">пакета в ней (nfqws.c:316)</text></g>
+<g class="a e4"><rect class="bx" x="20" y="200" width="920" height="92" rx="8"/><text class="tk" x="34" y="234">запись соединения</text><text class="sm" x="236" y="230">блокнот об одном соединении:</text><text class="sm" x="236" y="252">счётчики, имя сайта, вызовы</text><text class="mt fg" x="570" y="226">instance cutoff for 'multisplit_1_2' in=1 out=0</text><text class="sm mu" x="570" y="250">отключённый вызов, lua.c:924;</text><text class="sm mu" x="570" y="270">имя сайта: hostname: www.example.com</text></g>
+<g class="a e5"><rect class="bxa" x="20" y="304" width="920" height="92" rx="8"/><text class="tk" x="34" y="338">таблица пакета</text><text class="sm" x="236" y="334">пакет по полям, который</text><text class="sm" x="236" y="356">получает стратегия</text><text class="mt fg" x="570" y="330">function pcap(ctx, desync)</text><text class="sm mu" x="570" y="354">lua/zapret-pcap.lua:21; сам пакет как</text><text class="sm mu" x="570" y="374">отдало ядро: raw_packet(ctx)</text></g>
+<g class="a e6"><rect class="bx" x="20" y="408" width="920" height="92" rx="8"/><text class="tk" x="34" y="442">сборка</text><text class="sm" x="236" y="438">приветствие из нескольких</text><text class="sm" x="236" y="460">пакетов склеивается заново</text><text class="mt fg" x="570" y="434">1484 байта = 1448 + 36</text><text class="sm mu" x="570" y="458">первый кусок придержан, затем</text><text class="sm mu" x="570" y="478">повторный проигрыш кусков</text></g>
+<g class="a e7"><text class="sm mu" x="20" y="536">подробности: выпуски конца серии «Внутри программы», «Память о соединении», «От байтов к таблице», «Lua</text><text class="sm mu" x="20" y="556">внутри программы», «Сборка и повторный проигрыш»</text></g>
+<g class="a e8"><text class="sm mu" x="20" y="586">1484 = 1448 + 36 это счёт по числам нашего опыта с большим приветствием; строки журнала взяты из опыта с</text><text class="sm mu" x="20" y="606">разрезальщиком</text></g>
+</svg>

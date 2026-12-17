@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s01-four-things" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="v11-s01-four-things-t v11-s01-four-things-d">
+<title id="v11-s01-four-things-t">Проверка это четыре вещи</title>
+<desc id="v11-s01-four-things-d">Четыре вещи проверки на выдуманном примере и в нашей лаборатории. Выдуманный пример: подруга говорит «мой рецепт кекса поднимается»; чтобы проверить, нужно испечь кекс без заветного ингредиента (контроль), испечь с ним (опыт), смотреть на кекс, а не на слова, то есть на весы и линейку (свидетели), и записать, что делали. Для zapret2 то же: опыт без приёма (контрольный), опыт с приёмом, свидетели, которые не зависят от самой программы (что получил сервер, что сосчитал игрушечный инспектор, что записано в пакетах), и записанная строка запуска, по которой опыт повторяется.</desc>
+<style>.v11-s01-four-things{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s01-four-things{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s01-four-things .bg{fill:var(--bg)}
+.v11-s01-four-things text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s01-four-things .tk{font-weight:600;fill:var(--fg)}
+.v11-s01-four-things .sm{font-size:14.5px}
+.v11-s01-four-things .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s01-four-things .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s01-four-things .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s01-four-things .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s01-four-things .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s01-four-things .mu{fill:var(--mute)}.v11-s01-four-things .fg{fill:var(--fg)}.v11-s01-four-things .acc{fill:var(--acc)}.v11-s01-four-things .rej{fill:var(--rej)}.v11-s01-four-things .ok{fill:var(--ok)}.v11-s01-four-things .amb{fill:var(--amb)}
+.v11-s01-four-things .c{text-anchor:middle}.v11-s01-four-things .r{text-anchor:end}
+.v11-s01-four-things .nos{stroke:none}
+.v11-s01-four-things .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s01-four-things .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s01-four-things .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s01-four-things .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s01-four-things .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s01-four-things .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s01-four-things .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s01-four-things .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s01-four-things .fa{fill:var(--acc);stroke:none}
+.v11-s01-four-things .fo{fill:var(--ok);stroke:none}
+.v11-s01-four-things .fr{fill:var(--rej);stroke:none}
+.v11-s01-four-things .fm{fill:var(--line);stroke:none}
+.v11-s01-four-things .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s01-four-things .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s01-four-things .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s01-four-things .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s01-four-things .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s01-four-things .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s01-four-things .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s01-four-things .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s01-four-things .hf{fill:var(--fg2)}.v11-s01-four-things .ha{fill:var(--acc)}.v11-s01-four-things .hr{fill:var(--rej)}.v11-s01-four-things .hm{fill:var(--mute)}.v11-s01-four-things .ho{fill:var(--ok)}.v11-s01-four-things .hb{fill:var(--amb)}
+.v11-s01-four-things .a{animation-duration:24s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s01-four-things .a{animation:none}.v11-s01-four-things .tr{display:none}}
+@keyframes v11-s01-four-things-k1{0.0%{opacity:0}1.250%{opacity:0}4.583%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e1{animation-name:v11-s01-four-things-k1}
+@keyframes v11-s01-four-things-k2{0.0%{opacity:0}6.250%{opacity:0}9.583%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e2{animation-name:v11-s01-four-things-k2}
+@keyframes v11-s01-four-things-k3{0.0%{opacity:0}14.583%{opacity:0}17.917%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e3{animation-name:v11-s01-four-things-k3}
+@keyframes v11-s01-four-things-k4{0.0%{opacity:0}25.000%{opacity:0}28.333%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e4{animation-name:v11-s01-four-things-k4}
+@keyframes v11-s01-four-things-k5{0.0%{opacity:0}35.417%{opacity:0}38.750%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e5{animation-name:v11-s01-four-things-k5}
+@keyframes v11-s01-four-things-k6{0.0%{opacity:0}45.833%{opacity:0}49.167%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e6{animation-name:v11-s01-four-things-k6}
+@keyframes v11-s01-four-things-k7{0.0%{opacity:0}58.333%{opacity:0}61.667%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s01-four-things .e7{animation-name:v11-s01-four-things-k7}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="470"/>
+<g class="a e1"><text class="cap" x="20" y="24">проверка: четыре вещи</text><text class="sm mu" x="20" y="46">слева выдуманный пример, справа наш опыт с zapret2</text></g>
+<g class="a e2"><text class="cap" x="20" y="80">вещь</text><text class="cap" x="190" y="80">кекс подруги (выдуманный пример)</text><text class="cap" x="560" y="80">zapret2 (в нашем тесте)</text><path class="lm" d="M20 88L940 88"/></g>
+<g class="a e3"><rect class="bxo" x="20" y="100" width="150" height="60" rx="10"/><text class="mk" x="34" y="136">1  контроль</text><rect class="bx" x="190" y="100" width="350" height="60" rx="8"/><rect class="bx" x="560" y="100" width="380" height="60" rx="8"/><text class="sm" x="204" y="126">испечь без заветного ингредиента:</text><text class="sm" x="204" y="146">есть с чем сравнить</text><text class="sm" x="574" y="126">опыт без приёма (контрольный):</text><text class="sm" x="574" y="146">запрос идёт как есть</text><path class="la" d="M542 130L558 130"/></g>
+<g class="a e4"><rect class="bxa" x="20" y="176" width="150" height="60" rx="10"/><text class="mk" x="34" y="212">2  опыт</text><rect class="bx" x="190" y="176" width="350" height="60" rx="8"/><rect class="bx" x="560" y="176" width="380" height="60" rx="8"/><text class="sm" x="204" y="202">испечь с ним</text><text class="sm" x="574" y="202">опыт с приёмом: та же лаборатория,</text><text class="sm" x="574" y="222">одна записанная строка запуска</text><path class="la" d="M542 206L558 206"/></g>
+<g class="a e5"><rect class="bxb" x="20" y="252" width="150" height="60" rx="10"/><text class="mk" x="34" y="288">3  свидетели</text><rect class="bx" x="190" y="252" width="350" height="60" rx="8"/><rect class="bx" x="560" y="252" width="380" height="60" rx="8"/><text class="sm" x="204" y="278">смотреть на кекс, а не на слова:</text><text class="sm" x="204" y="298">весы и линейка</text><text class="sm" x="574" y="278">сервер, счётчик игрушечного инспектора,</text><text class="sm" x="574" y="298">записи пакетов: не зависят от программы</text><path class="la" d="M542 282L558 282"/></g>
+<g class="a e6"><rect class="bxs" x="20" y="328" width="150" height="60" rx="10"/><text class="mk" x="34" y="364">4  запись</text><rect class="bx" x="190" y="328" width="350" height="60" rx="8"/><rect class="bx" x="560" y="328" width="380" height="60" rx="8"/><text class="sm" x="204" y="354">записать, что именно делали,</text><text class="sm" x="204" y="374">чтобы опыт повторили</text><text class="sm" x="574" y="354">записанная строка запуска:</text><text class="sm" x="574" y="374">по ней опыт повторяется</text><path class="la" d="M542 358L558 358"/></g>
+<g class="a e7"><text class="sm tk" x="20" y="424">слова подруги не свидетель: проверять надо сравнением с контролем и чтением свидетелей</text><text class="sm mu" x="20" y="446">тот же порядок для любой стратегии zapret2</text></g>
+</svg>
