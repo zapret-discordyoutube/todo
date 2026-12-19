@@ -258,6 +258,7 @@ IPv6 оркестратор не выключает никогда: часто �
 - [Выпуск Zapret 22.0.1.34 на Forgejo — проверка «адрес закрыт» по уровням](https://oiwvldrhch.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.34)
 - [Выпуск Zapret 22.0.1.35 на Forgejo — «закрыт по IP» после повторной проверки](https://oiwvldrhch.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.35)
 - [Выпуск Zapret 22.0.1.36 на Forgejo — без перебора стратегий на адресах, закрытых по IP](https://oiwvldrhch.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.36)
+- [Выпуск Zapret 22.0.1.37 на Forgejo — перепроверка закрытых адресов каждые 2 минуты](https://oiwvldrhch.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.37)
 
 ## 📚 См. также
 
