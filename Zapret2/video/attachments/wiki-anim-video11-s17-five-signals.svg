@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s17-five-signals" viewBox="0 0 960 476" width="960" height="476" role="img" aria-labelledby="v11-s17-five-signals-t v11-s17-five-signals-d">
+<title id="v11-s17-five-signals-t">Пять сигналов: что каждый делает</title>
+<desc id="v11-s17-five-signals-d">Программа понимает пять сигналов (catch_signals, nfq2/nfqws.c:133-150), посылают их командой kill. HUP перечитывает списки имён (onhup, nfqws.c:59-86). USR1 печатает таблицу соединений (nfqws.c:88-96), USR2 печатает списки неудач по профилям и кеш адресов (nfqws.c:97-111); обе печатают на экран при любом режиме журнала и в коде помечены «debug-only signal. no async safety» (nfqws.c:90, 99), на нагруженном роутере ими лучше не злоупотреблять. INT и TERM завершают работу (nfqws.c:114-132). В нашем живом запуске при --debug=0 сработали USR1, USR2, HUP и TERM, INT не посылали. Всё делается на живой программе без перезапуска.</desc>
+<style>.v11-s17-five-signals{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s17-five-signals{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s17-five-signals .bg{fill:var(--bg)}
+.v11-s17-five-signals text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s17-five-signals .tk{font-weight:600;fill:var(--fg)}
+.v11-s17-five-signals .sm{font-size:14.5px}
+.v11-s17-five-signals .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s17-five-signals .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s17-five-signals .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s17-five-signals .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s17-five-signals .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s17-five-signals .mu{fill:var(--mute)}.v11-s17-five-signals .fg{fill:var(--fg)}.v11-s17-five-signals .acc{fill:var(--acc)}.v11-s17-five-signals .rej{fill:var(--rej)}.v11-s17-five-signals .ok{fill:var(--ok)}.v11-s17-five-signals .amb{fill:var(--amb)}
+.v11-s17-five-signals .c{text-anchor:middle}.v11-s17-five-signals .r{text-anchor:end}
+.v11-s17-five-signals .nos{stroke:none}
+.v11-s17-five-signals .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s17-five-signals .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s17-five-signals .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s17-five-signals .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s17-five-signals .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s17-five-signals .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s17-five-signals .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s17-five-signals .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s17-five-signals .fa{fill:var(--acc);stroke:none}
+.v11-s17-five-signals .fo{fill:var(--ok);stroke:none}
+.v11-s17-five-signals .fr{fill:var(--rej);stroke:none}
+.v11-s17-five-signals .fm{fill:var(--line);stroke:none}
+.v11-s17-five-signals .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s17-five-signals .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s17-five-signals .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s17-five-signals .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s17-five-signals .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s17-five-signals .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s17-five-signals .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s17-five-signals .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s17-five-signals .hf{fill:var(--fg2)}.v11-s17-five-signals .ha{fill:var(--acc)}.v11-s17-five-signals .hr{fill:var(--rej)}.v11-s17-five-signals .hm{fill:var(--mute)}.v11-s17-five-signals .ho{fill:var(--ok)}.v11-s17-five-signals .hb{fill:var(--amb)}
+.v11-s17-five-signals .a{animation-duration:20s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s17-five-signals .a{animation:none}}
+@keyframes v11-s17-five-signals-k1{0%{opacity:0}1.500%{opacity:0}6.000%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e1{animation-name:v11-s17-five-signals-k1}
+@keyframes v11-s17-five-signals-k2{0%{opacity:0}7.500%{opacity:0}12.000%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e2{animation-name:v11-s17-five-signals-k2}
+@keyframes v11-s17-five-signals-k3{0%{opacity:0}15.000%{opacity:0}19.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e3{animation-name:v11-s17-five-signals-k3}
+@keyframes v11-s17-five-signals-k4{0%{opacity:0}22.000%{opacity:0}26.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e4{animation-name:v11-s17-five-signals-k4}
+@keyframes v11-s17-five-signals-k5{0%{opacity:0}29.000%{opacity:0}33.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e5{animation-name:v11-s17-five-signals-k5}
+@keyframes v11-s17-five-signals-k6{0%{opacity:0}36.000%{opacity:0}40.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e6{animation-name:v11-s17-five-signals-k6}
+@keyframes v11-s17-five-signals-k7{0%{opacity:0}43.000%{opacity:0}47.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e7{animation-name:v11-s17-five-signals-k7}
+@keyframes v11-s17-five-signals-k8{0%{opacity:0}55.000%{opacity:0}59.500%{opacity:1}94.000%{opacity:1}98.000%{opacity:0}100%{opacity:0}}.v11-s17-five-signals .e8{animation-name:v11-s17-five-signals-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="476"/>
+<g class="a e1"><text class="cap" x="20" y="24">пять сигналов, которые понимает программа</text><text class="sm mu" x="20" y="46">по коду (nfq2/nfqws.c:133-150); послать сигнал: kill -ИМЯ pid</text></g>
+<g class="a e2"><text class="cap" x="20" y="80">сигнал</text><text class="cap" x="140" y="80">что делает</text><text class="cap" x="640" y="80">код</text><path class="lm" d="M20 90L940 90"/></g>
+<g class="a e3"><rect class="bxo" x="20" y="102" width="100" height="32" rx="16"/><text class="mk c" x="70" y="123">HUP</text><text class="sm" x="140" y="123">перечитать списки имён</text><text class="m mu" x="640" y="123">nfqws.c:59-86</text></g>
+<g class="a e4"><rect class="bxa" x="20" y="146" width="100" height="32" rx="16"/><text class="mk c" x="70" y="167">USR1</text><text class="sm" x="140" y="167">напечатать таблицу соединений</text><text class="m mu" x="640" y="167">nfqws.c:88-96</text></g>
+<g class="a e5"><rect class="bxa" x="20" y="190" width="100" height="32" rx="16"/><text class="mk c" x="70" y="211">USR2</text><text class="sm" x="140" y="211">напечатать списки неудач и кеш адресов</text><text class="m mu" x="640" y="211">nfqws.c:97-111</text></g>
+<g class="a e6"><rect class="bxr" x="20" y="234" width="100" height="32" rx="16"/><text class="mk c" x="70" y="255">INT</text><text class="sm" x="140" y="255">завершить работу («INT received !»)</text><text class="m mu" x="640" y="255">nfqws.c:114-132</text></g>
+<g class="a e7"><rect class="bxr" x="20" y="278" width="100" height="32" rx="16"/><text class="mk c" x="70" y="299">TERM</text><text class="sm" x="140" y="299">завершить работу («TERM received !»)</text><text class="m mu" x="640" y="299">nfqws.c:114-132</text></g>
+<g class="a e8"><rect class="bxb" x="20" y="332" width="920" height="126" rx="8"/><text class="sm tk" x="34" y="358">USR1 и USR2: в коде «debug-only signal. no async safety» (nfqws.c:90, 99)</text><text class="sm" x="34" y="380">печать идёт на экран при любом режиме, без включателя журнала;</text><text class="sm" x="34" y="400">на нагруженном роутере ею лучше не злоупотреблять</text><text class="sm mu" x="34" y="422">в нашем живом запуске при --debug=0 сработали USR1, USR2, HUP и TERM; INT не посылали</text><text class="sm mu" x="34" y="442">всё это делается на живой программе, без перезапуска</text></g>
+</svg>

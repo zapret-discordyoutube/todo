@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s19-before-after" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="v11-s19-before-after-t v11-s19-before-after-d">
+<title id="v11-s19-before-after-t">Самописец до и после стратегий</title>
+<desc id="v11-s19-before-after-d">В нашем тесте в строке профиля TLS в режиме списков два самописца: pcap:file=before.pcap перед стратегиями (после --in-range=a) и pcap:file=after.pcap после них (за --in-range=x и фильтром --payload=tls_client_hello). Соединение глазами программы это 12 пакетов; до приветствия имя сайта неизвестно и работал пустой профиль, поэтому самописец внутри профиля начинает с пакета, который выбрал профиль, и 3 пакета рукопожатия в before.pcap не попали. before.pcap: 9 записей длиной 302, 64, 64, 52, 66, 52, 52, 52, 52 (первая приветствие), 24 + 9 x 16 + 756 = 924 байта. after.pcap: одна запись, то же приветствие 302 байта, 24 + 16 + 302 = 342 байта; запись одна, потому что самописец унаследовал фильтр вида данных «приветствие TLS», а ответы сервера в файл не идут из-за --in-range=x за первым самописцем; части, отправленные программой, самописец не получал (фильтр наследуется до --new, nfq2/nfqws.c:2954-2966, 2758-2766). На проводе клиента c0 в том же опыте PA 680, PA 146, PA 103, PA 1: подделка и три куска.</desc>
+<style>.v11-s19-before-after{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s19-before-after{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s19-before-after .bg{fill:var(--bg)}
+.v11-s19-before-after text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s19-before-after .tk{font-weight:600;fill:var(--fg)}
+.v11-s19-before-after .sm{font-size:14.5px}
+.v11-s19-before-after .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s19-before-after .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s19-before-after .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s19-before-after .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s19-before-after .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s19-before-after .mu{fill:var(--mute)}.v11-s19-before-after .fg{fill:var(--fg)}.v11-s19-before-after .acc{fill:var(--acc)}.v11-s19-before-after .rej{fill:var(--rej)}.v11-s19-before-after .ok{fill:var(--ok)}.v11-s19-before-after .amb{fill:var(--amb)}
+.v11-s19-before-after .c{text-anchor:middle}.v11-s19-before-after .r{text-anchor:end}
+.v11-s19-before-after .nos{stroke:none}
+.v11-s19-before-after .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s19-before-after .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s19-before-after .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s19-before-after .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s19-before-after .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s19-before-after .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s19-before-after .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s19-before-after .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s19-before-after .fa{fill:var(--acc);stroke:none}
+.v11-s19-before-after .fo{fill:var(--ok);stroke:none}
+.v11-s19-before-after .fr{fill:var(--rej);stroke:none}
+.v11-s19-before-after .fm{fill:var(--line);stroke:none}
+.v11-s19-before-after .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s19-before-after .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s19-before-after .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s19-before-after .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s19-before-after .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s19-before-after .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s19-before-after .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s19-before-after .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s19-before-after .hf{fill:var(--fg2)}.v11-s19-before-after .ha{fill:var(--acc)}.v11-s19-before-after .hr{fill:var(--rej)}.v11-s19-before-after .hm{fill:var(--mute)}.v11-s19-before-after .ho{fill:var(--ok)}.v11-s19-before-after .hb{fill:var(--amb)}
+.v11-s19-before-after .a{animation-duration:24s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s19-before-after .a{animation:none}}
+@keyframes v11-s19-before-after-k1{0%{opacity:0}1.250%{opacity:0}5.000%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e1{animation-name:v11-s19-before-after-k1}
+@keyframes v11-s19-before-after-k2{0%{opacity:0}6.250%{opacity:0}10.000%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e2{animation-name:v11-s19-before-after-k2}
+@keyframes v11-s19-before-after-k3{0%{opacity:0}16.667%{opacity:0}20.417%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e3{animation-name:v11-s19-before-after-k3}
+@keyframes v11-s19-before-after-k4{0%{opacity:0}25.000%{opacity:0}28.750%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e4{animation-name:v11-s19-before-after-k4}
+@keyframes v11-s19-before-after-k5{0%{opacity:0}37.500%{opacity:0}41.250%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e5{animation-name:v11-s19-before-after-k5}
+@keyframes v11-s19-before-after-k6{0%{opacity:0}45.833%{opacity:0}49.583%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e6{animation-name:v11-s19-before-after-k6}
+@keyframes v11-s19-before-after-k7{0%{opacity:0}46.667%{opacity:0}50.417%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e7{animation-name:v11-s19-before-after-k7}
+@keyframes v11-s19-before-after-k8{0%{opacity:0}58.333%{opacity:0}62.083%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e8{animation-name:v11-s19-before-after-k8}
+@keyframes v11-s19-before-after-k9{0%{opacity:0}70.833%{opacity:0}74.583%{opacity:1}95.000%{opacity:1}98.333%{opacity:0}100%{opacity:0}}.v11-s19-before-after .e9{animation-name:v11-s19-before-after-k9}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="520"/>
+<g class="a e1"><text class="cap" x="20" y="24">самописец до и после стратегий в профиле со списками</text><text class="sm mu" x="20" y="46">в нашем тесте, профиль TLS в режиме списков; два самописца в одной строке</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="64" width="260" height="56" rx="8"/><text class="mk" x="32" y="88">pcap:file=before.pcap</text><text class="sm" x="32" y="108">--in-range=a перед ним</text><rect class="bx" x="290" y="64" width="370" height="56" rx="8"/><text class="mk" x="302" y="88">стратегии профиля</text><text class="sm" x="302" y="108">--payload=tls_client_hello, fake, multidisorder</text><rect class="bxa" x="670" y="64" width="270" height="56" rx="8"/><text class="mk" x="682" y="88">pcap:file=after.pcap</text><text class="sm" x="682" y="108">--in-range=x выше по строке</text></g>
+<g class="a e3"><text class="cap" x="20" y="156">соединение глазами программы: 12 пакетов</text><rect class="bx" x="24" y="166" width="72" height="36" rx="6"/><text class="mt c mu" x="60" y="189">SYN</text><rect class="bx" x="100" y="166" width="72" height="36" rx="6"/><text class="mt c mu" x="136" y="189">SYN,ACK</text><rect class="bx" x="176" y="166" width="72" height="36" rx="6"/><text class="mt c mu" x="212" y="189">ACK</text><rect class="bxr" x="252" y="166" width="72" height="36" rx="6"/><text class="mt c" x="288" y="189">302</text><rect class="bxa" x="328" y="166" width="72" height="36" rx="6"/><text class="mt c" x="364" y="189">64</text><rect class="bxa" x="404" y="166" width="72" height="36" rx="6"/><text class="mt c" x="440" y="189">64</text><rect class="bxa" x="480" y="166" width="72" height="36" rx="6"/><text class="mt c" x="516" y="189">52</text><rect class="bxa" x="556" y="166" width="72" height="36" rx="6"/><text class="mt c" x="592" y="189">66</text><rect class="bxa" x="632" y="166" width="72" height="36" rx="6"/><text class="mt c" x="668" y="189">52</text><rect class="bxa" x="708" y="166" width="72" height="36" rx="6"/><text class="mt c" x="744" y="189">52</text><rect class="bxa" x="784" y="166" width="72" height="36" rx="6"/><text class="mt c" x="820" y="189">52</text><rect class="bxa" x="860" y="166" width="72" height="36" rx="6"/><text class="mt c" x="896" y="189">52</text></g>
+<g class="a e4"><path class="lb" d="M252 214L252 220L932 220L932 214"/><text class="sm tk c" x="592" y="240">before.pcap: 9 записей, начиная с приветствия</text><text class="sm mu" x="24" y="240"></text><text class="sm mu" x="24" y="262">рукопожатия (3 пакета) нет: до приветствия имя неизвестно и работал пустой профиль;</text><text class="sm mu" x="24" y="280">самописец внутри профиля начинает с пакета, который выбрал профиль</text></g>
+<g class="a e5"><text class="m" x="24" y="306">24 + 9 x 16 + 756 = 924 байта</text><text class="sm mu" x="320" y="306">длины 302 + 64 + 64 + 52 + 66 + 52 x 4 = 756</text></g>
+<g class="a e6"></g>
+<g class="a e7"><text class="sm tk" x="24" y="346">after.pcap: одна запись, то же приветствие 302 байта</text><text class="m" x="24" y="372">24 + 16 + 302 = 342 байта</text></g>
+<g class="a e8"><text class="sm" x="24" y="402">запись одна по двум причинам: (1) унаследован фильтр вида данных «приветствие TLS», (2) за первым самописцем</text><text class="sm" x="24" y="422">стоит --in-range=x, ответы сервера в файл не идут. Куски самописец не получал.</text></g>
+<g class="a e9"><text class="cap" x="24" y="456">на проводе клиента c0 в том же опыте</text><rect class="bxo" x="24" y="466" width="110" height="32" rx="6"/><text class="mk c" x="79" y="488">PA 680</text><rect class="bxo" x="144" y="466" width="110" height="32" rx="6"/><text class="mk c" x="199" y="488">PA 146</text><rect class="bxo" x="264" y="466" width="110" height="32" rx="6"/><text class="mk c" x="319" y="488">PA 103</text><rect class="bxo" x="384" y="466" width="90" height="32" rx="6"/><text class="mk c" x="429" y="488">PA 1</text><text class="sm mu" x="490" y="488">подделка и три куска; в after.pcap их нет</text></g>
+</svg>

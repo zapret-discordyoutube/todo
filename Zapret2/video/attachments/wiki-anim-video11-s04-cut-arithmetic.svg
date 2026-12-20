@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s04-cut-arithmetic" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="v11-s04-cut-arithmetic-t v11-s04-cut-arithmetic-d">
+<title id="v11-s04-cut-arithmetic-t">Куда попадёт разрез по середине слова</title>
+<desc id="v11-s04-cut-arithmetic-d">Строка опыта: --payload=tls_client_hello --lua-desync=multisplit:pos=midsld. Метка midsld ставит разрез в середину слова второго уровня имени (по счёту): слово example начинается в байте 101, в нём 7 букв, 7 / 2 = 3 нацело, 101 + 3 = 104. Запрос в 250 байт делится на куски 0..103 (104 байта) и 104..249 (146 байт). Имя www.example.com занимает байты 97..111; первый кусок кончается на «www.exa», второй начинается с «mple.com»: имя разорвано пополам.</desc>
+<style>.v11-s04-cut-arithmetic{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s04-cut-arithmetic{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s04-cut-arithmetic .bg{fill:var(--bg)}
+.v11-s04-cut-arithmetic text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s04-cut-arithmetic .tk{font-weight:600;fill:var(--fg)}
+.v11-s04-cut-arithmetic .sm{font-size:14.5px}
+.v11-s04-cut-arithmetic .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s04-cut-arithmetic .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s04-cut-arithmetic .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s04-cut-arithmetic .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s04-cut-arithmetic .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s04-cut-arithmetic .mu{fill:var(--mute)}.v11-s04-cut-arithmetic .fg{fill:var(--fg)}.v11-s04-cut-arithmetic .acc{fill:var(--acc)}.v11-s04-cut-arithmetic .rej{fill:var(--rej)}.v11-s04-cut-arithmetic .ok{fill:var(--ok)}.v11-s04-cut-arithmetic .amb{fill:var(--amb)}
+.v11-s04-cut-arithmetic .c{text-anchor:middle}.v11-s04-cut-arithmetic .r{text-anchor:end}
+.v11-s04-cut-arithmetic .nos{stroke:none}
+.v11-s04-cut-arithmetic .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s04-cut-arithmetic .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s04-cut-arithmetic .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s04-cut-arithmetic .fa{fill:var(--acc);stroke:none}
+.v11-s04-cut-arithmetic .fo{fill:var(--ok);stroke:none}
+.v11-s04-cut-arithmetic .fr{fill:var(--rej);stroke:none}
+.v11-s04-cut-arithmetic .fm{fill:var(--line);stroke:none}
+.v11-s04-cut-arithmetic .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s04-cut-arithmetic .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s04-cut-arithmetic .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s04-cut-arithmetic .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s04-cut-arithmetic .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s04-cut-arithmetic .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s04-cut-arithmetic .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s04-cut-arithmetic .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s04-cut-arithmetic .hf{fill:var(--fg2)}.v11-s04-cut-arithmetic .ha{fill:var(--acc)}.v11-s04-cut-arithmetic .hr{fill:var(--rej)}.v11-s04-cut-arithmetic .hm{fill:var(--mute)}.v11-s04-cut-arithmetic .ho{fill:var(--ok)}.v11-s04-cut-arithmetic .hb{fill:var(--amb)}
+.v11-s04-cut-arithmetic .a{animation-duration:24s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s04-cut-arithmetic .a{animation:none}.v11-s04-cut-arithmetic .tr{display:none}}
+@keyframes v11-s04-cut-arithmetic-k1{0.0%{opacity:0}1.250%{opacity:0}4.583%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e1{animation-name:v11-s04-cut-arithmetic-k1}
+@keyframes v11-s04-cut-arithmetic-k2{0.0%{opacity:0}6.250%{opacity:0}9.583%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e2{animation-name:v11-s04-cut-arithmetic-k2}
+@keyframes v11-s04-cut-arithmetic-k3{0.0%{opacity:0}20.833%{opacity:0}24.167%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e3{animation-name:v11-s04-cut-arithmetic-k3}
+@keyframes v11-s04-cut-arithmetic-k4{0.0%{opacity:0}29.167%{opacity:0}32.500%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e4{animation-name:v11-s04-cut-arithmetic-k4}
+@keyframes v11-s04-cut-arithmetic-k5{0.0%{opacity:0}37.500%{opacity:0}40.833%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e5{animation-name:v11-s04-cut-arithmetic-k5}
+@keyframes v11-s04-cut-arithmetic-k6{0.0%{opacity:0}45.833%{opacity:0}49.167%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e6{animation-name:v11-s04-cut-arithmetic-k6}
+@keyframes v11-s04-cut-arithmetic-k7{0.0%{opacity:0}58.333%{opacity:0}61.667%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e7{animation-name:v11-s04-cut-arithmetic-k7}
+@keyframes v11-s04-cut-arithmetic-k8{0.0%{opacity:0}70.833%{opacity:0}74.167%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-cut-arithmetic .e8{animation-name:v11-s04-cut-arithmetic-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="480"/>
+<g class="a e1"><text class="cap" x="20" y="24">где окажется разрез: midsld</text><text class="m" x="20" y="46">--payload=tls_client_hello --lua-desync=multisplit:pos=midsld</text></g>
+<g class="a e2"><text class="sm" x="20" y="84">слово example начинается в байте 101</text><text class="sm" x="20" y="108">в нём 7 букв, 7 / 2 = 3 нацело</text><text class="ml" x="20" y="132">101 + 3 = 104</text></g>
+<g class="a e3"><text class="cap" x="20" y="164">запрос, 250 байт</text><rect class="bx" x="30" y="176" width="900" height="36" rx="3"/><text class="mt mu" x="30" y="234">0</text><text class="mt mu r" x="926.4" y="234">249</text></g>
+<g class="a e4"><rect class="bxa" x="379.2" y="176" width="54" height="36" rx="2"/><text class="mt r" x="373" y="168">имя 97..111</text></g>
+<g class="a e5"><path class="la" d="M404.40000000000003 158L404.40000000000003 222"/><text class="mk" x="412.40000000000003" y="152">разрез на 104</text></g>
+<g class="a e6"><rect class="bxo" x="30" y="244" width="374.40000000000003" height="26" rx="6"/><text class="sm c" x="217.20000000000002" y="262">0..103: 104 байта</text><rect class="bxb" x="404.40000000000003" y="244" width="525.6" height="26" rx="6"/><text class="sm c" x="667.2" y="262">104..249: 146 байт</text></g>
+<g class="a e7"><text class="cap" x="20" y="304">имя крупно</text><rect class="bxo" x="130" y="330" width="42" height="40" rx="4"/><text class="mk c" x="151" y="357">w</text><text class="mt c mu" x="151" y="388">97</text><rect class="bxo" x="174" y="330" width="42" height="40" rx="4"/><text class="mk c" x="195" y="357">w</text><text class="mt c mu" x="195" y="388">98</text><rect class="bxo" x="218" y="330" width="42" height="40" rx="4"/><text class="mk c" x="239" y="357">w</text><text class="mt c mu" x="239" y="388">99</text><rect class="bxo" x="262" y="330" width="42" height="40" rx="4"/><text class="mk c" x="283" y="357">.</text><text class="mt c mu" x="283" y="388">100</text><rect class="bxo" x="306" y="330" width="42" height="40" rx="4"/><text class="mk c" x="327" y="357">e</text><text class="mt c mu" x="327" y="388">101</text><rect class="bxo" x="350" y="330" width="42" height="40" rx="4"/><text class="mk c" x="371" y="357">x</text><text class="mt c mu" x="371" y="388">102</text><rect class="bxo" x="394" y="330" width="42" height="40" rx="4"/><text class="mk c" x="415" y="357">a</text><text class="mt c mu" x="415" y="388">103</text><rect class="bxb" x="462" y="330" width="42" height="40" rx="4"/><text class="mk c" x="483" y="357">m</text><text class="mt c mu" x="483" y="388">104</text><rect class="bxb" x="506" y="330" width="42" height="40" rx="4"/><text class="mk c" x="527" y="357">p</text><text class="mt c mu" x="527" y="388">105</text><rect class="bxb" x="550" y="330" width="42" height="40" rx="4"/><text class="mk c" x="571" y="357">l</text><text class="mt c mu" x="571" y="388">106</text><rect class="bxb" x="594" y="330" width="42" height="40" rx="4"/><text class="mk c" x="615" y="357">e</text><text class="mt c mu" x="615" y="388">107</text><rect class="bxb" x="638" y="330" width="42" height="40" rx="4"/><text class="mk c" x="659" y="357">.</text><text class="mt c mu" x="659" y="388">108</text><rect class="bxb" x="682" y="330" width="42" height="40" rx="4"/><text class="mk c" x="703" y="357">c</text><text class="mt c mu" x="703" y="388">109</text><rect class="bxb" x="726" y="330" width="42" height="40" rx="4"/><text class="mk c" x="747" y="357">o</text><text class="mt c mu" x="747" y="388">110</text><rect class="bxb" x="770" y="330" width="42" height="40" rx="4"/><text class="mk c" x="791" y="357">m</text><text class="mt c mu" x="791" y="388">111</text><path class="lr" d="M449 322L449 378"/></g>
+<g class="a e8"><text class="sm tk" x="20" y="432">первый кусок кончается на «www.exa», второй начинается с «mple.com»: имя разорвано пополам</text><text class="sm mu" x="20" y="454">по счёту: 104 + 146 = 250; метка midsld из выпуска про метки</text></g>
+</svg>

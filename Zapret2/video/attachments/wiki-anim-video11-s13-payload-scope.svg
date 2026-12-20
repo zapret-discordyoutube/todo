@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s13-payload-scope" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="v11-s13-payload-scope-t v11-s13-payload-scope-d">
+<title id="v11-s13-payload-scope-t">Фильтр вида данных действует вправо</title>
+<desc id="v11-s13-payload-scope-d">Строка документации (docs/readme.md:110-114): один профиль с общим условием «--filter-tcp=80,443 --filter-l7=tls,http» и тремя вызовами, перед каждым из которых записан свой --payload: tls_client_hello для fake с подделкой TLS (tls_mod=rnd,rndsni,dupsid), http_req для fake с подделкой HTTP (fake_default_http), tls_client_hello,http_req для multisplit (pos=1, seqovl=5). Фильтр вида данных действует на свой вызов и на все вызовы правее, пока не встретится новый --payload или --new (по коду: nfq2/nfqws.c:2954-2966 копирует текущий вид данных в каждый следующий --lua-desync, сброс на 2758-2766). Если бы остался только первый --payload, все три вызова ждали бы только приветствие TLS (по коду, не запускали). В нашем тесте приветствие TLS ушло пакетами с данными 680 (подделка), 6 (1 настоящий байт и 5 байт накладки seqovl=5) и 249, приложение получило 250 байт кусками 1 и 249; запрос HTTP: 263, 6 и 80, приложение получило 81 байт кусками 1 и 80.</desc>
+<style>.v11-s13-payload-scope{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s13-payload-scope{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s13-payload-scope .bg{fill:var(--bg)}
+.v11-s13-payload-scope text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s13-payload-scope .tk{font-weight:600;fill:var(--fg)}
+.v11-s13-payload-scope .sm{font-size:14.5px}
+.v11-s13-payload-scope .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px}
+.v11-s13-payload-scope .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14px;font-weight:600;fill:var(--fg)}
+.v11-s13-payload-scope .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:12.5px}
+.v11-s13-payload-scope .big{font-size:22px;font-weight:600;fill:var(--fg)}
+.v11-s13-payload-scope .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s13-payload-scope .mu{fill:var(--mute)}.v11-s13-payload-scope .fg{fill:var(--fg)}.v11-s13-payload-scope .acc{fill:var(--acc)}.v11-s13-payload-scope .rej{fill:var(--rej)}.v11-s13-payload-scope .ok{fill:var(--ok)}.v11-s13-payload-scope .amb{fill:var(--amb)}
+.v11-s13-payload-scope .c{text-anchor:middle}.v11-s13-payload-scope .r{text-anchor:end}
+.v11-s13-payload-scope .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s13-payload-scope .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s13-payload-scope .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s13-payload-scope .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s13-payload-scope .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s13-payload-scope .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s13-payload-scope .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s13-payload-scope .fa{fill:var(--acc);stroke:none}.v11-s13-payload-scope .fo{fill:var(--ok);stroke:none}.v11-s13-payload-scope .fr{fill:var(--rej);stroke:none}.v11-s13-payload-scope .fb{fill:var(--amb);stroke:none}.v11-s13-payload-scope .fm{fill:var(--mute);fill-opacity:.35;stroke:none}
+.v11-s13-payload-scope .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s13-payload-scope .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s13-payload-scope .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s13-payload-scope .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s13-payload-scope .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s13-payload-scope .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s13-payload-scope .hm{fill:var(--mute)}.v11-s13-payload-scope .ha{fill:var(--acc)}.v11-s13-payload-scope .ho{fill:var(--ok)}.v11-s13-payload-scope .hr{fill:var(--rej)}
+.v11-s13-payload-scope .a{animation-duration:30s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.v11-s13-payload-scope .gx{transform-box:fill-box;transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.v11-s13-payload-scope .dt{display:none}.v11-s13-payload-scope .a{animation:none}}
+@keyframes v11-s13-payload-scope-k1{0%{opacity:0}1%{opacity:0}3%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e1{animation-name:v11-s13-payload-scope-k1}
+@keyframes v11-s13-payload-scope-k2{0%{opacity:0}5%{opacity:0}7%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e2{animation-name:v11-s13-payload-scope-k2}
+@keyframes v11-s13-payload-scope-k3{0%{opacity:0}10%{opacity:0}12%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e3{animation-name:v11-s13-payload-scope-k3}
+@keyframes v11-s13-payload-scope-k4{0%{opacity:0}17.333%{opacity:0}19.333%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e4{animation-name:v11-s13-payload-scope-k4}
+@keyframes v11-s13-payload-scope-k5{0%{opacity:0}24.667%{opacity:0}26.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e5{animation-name:v11-s13-payload-scope-k5}
+@keyframes v11-s13-payload-scope-k6{0%{opacity:0}33.333%{opacity:0}35.333%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e6{animation-name:v11-s13-payload-scope-k6}
+@keyframes v11-s13-payload-scope-k7{0%{opacity:0}40%{opacity:0}42%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e7{animation-name:v11-s13-payload-scope-k7}
+@keyframes v11-s13-payload-scope-k8{0%{opacity:0}42.667%{opacity:0}44.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e8{animation-name:v11-s13-payload-scope-k8}
+@keyframes v11-s13-payload-scope-k9{0%{opacity:0}46.667%{opacity:0}48.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e9{animation-name:v11-s13-payload-scope-k9}
+@keyframes v11-s13-payload-scope-k10{0%{opacity:0}50.667%{opacity:0}52.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e10{animation-name:v11-s13-payload-scope-k10}
+@keyframes v11-s13-payload-scope-k11{0%{opacity:0}54.667%{opacity:0}56.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e11{animation-name:v11-s13-payload-scope-k11}
+@keyframes v11-s13-payload-scope-k12{0%{opacity:0}60%{opacity:0}62%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e12{animation-name:v11-s13-payload-scope-k12}
+@keyframes v11-s13-payload-scope-k13{0%{opacity:0}66.667%{opacity:0}68.667%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e13{animation-name:v11-s13-payload-scope-k13}
+@keyframes v11-s13-payload-scope-k14{0%{opacity:0}75%{opacity:0}77%{opacity:1}94.667%{opacity:1}98%{opacity:0}100%{opacity:0}}.v11-s13-payload-scope .e14{animation-name:v11-s13-payload-scope-k14}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="700"/>
+<g class="a e1"><text class="cap" x="20" y="24">фильтр вида данных: куда он достаёт</text><text class="sm mu" x="20" y="46">по docs/readme.md:110-114 и nfq2/nfqws.c:2954-2966 (по коду)</text></g>
+<g class="a e2"><rect class="bxa" x="20" y="64" width="920" height="34" rx="8"/><text class="mk" x="34" y="86">--filter-tcp=80,443 --filter-l7=tls,http</text><text class="sm" x="700" y="86">общее условие профиля</text></g>
+<g class="a e3"><rect class="bxb" x="20" y="114" width="330" height="44" rx="8"/><text class="mk" x="32" y="141">--payload=tls_client_hello</text><path class="lo" d="M350 136H372"/><path class="ho" d="M372 136l-9 -5v10z"/><rect class="bx" x="374" y="114" width="290" height="44" rx="8"/><text class="sm" x="386" y="141">fake: подделка TLS</text><path class="lm" d="M664 136H686"/><text class="sm tk" x="692" y="141">видит: TLS</text></g>
+<g class="a e4"><rect class="bxb" x="20" y="172" width="330" height="44" rx="8"/><text class="mk" x="32" y="199">--payload=http_req</text><path class="lo" d="M350 194H372"/><path class="ho" d="M372 194l-9 -5v10z"/><rect class="bx" x="374" y="172" width="290" height="44" rx="8"/><text class="sm" x="386" y="199">fake: подделка HTTP</text><path class="lm" d="M664 194H686"/><text class="sm tk" x="692" y="199">видит: HTTP</text></g>
+<g class="a e5"><rect class="bxb" x="20" y="230" width="330" height="44" rx="8"/><text class="mk" x="32" y="257">--payload=tls_client_hello,http_req</text><path class="lo" d="M350 252H372"/><path class="ho" d="M372 252l-9 -5v10z"/><rect class="bx" x="374" y="230" width="290" height="44" rx="8"/><text class="sm" x="386" y="257">multisplit: pos=1, seqovl=5</text><path class="lm" d="M664 252H686"/><text class="sm tk" x="692" y="257">видит: оба вида</text></g>
+<g class="a e6"><text class="sm tk" x="20" y="300">каждый --payload задаёт вид данных для своего вызова и для вызовов правее; новый</text><text class="sm tk" x="20" y="320">--payload или --new заменяет его</text></g>
+<g class="a e7"><text class="cap" x="20" y="356">если бы второго и третьего --payload не было (по коду, не запускали)</text></g>
+<g class="a e8"><rect class="bxb" x="20" y="370" width="330" height="44" rx="8"/><text class="mk" x="32" y="397">--payload=tls_client_hello</text><path class="lo" d="M350 392H372"/><path class="ho" d="M372 392l-9 -5v10z"/></g>
+<g class="a e9"><rect class="bx" x="374" y="370" width="200" height="38" rx="8"/><text class="sm" x="386" y="394">fake (TLS)</text><path class="lm" d="M574 389H596"/><text class="sm rej" x="602" y="394">ждёт только TLS</text></g>
+<g class="a e10"><rect class="bx" x="374" y="416" width="200" height="38" rx="8"/><text class="sm" x="386" y="440">fake (HTTP)</text><path class="lm" d="M574 435H596"/><text class="sm rej" x="602" y="440">ждёт только TLS</text></g>
+<g class="a e11"><rect class="bx" x="374" y="462" width="200" height="38" rx="8"/><text class="sm" x="386" y="486">multisplit</text><path class="lm" d="M574 481H596"/><text class="sm rej" x="602" y="486">ждёт только TLS</text></g>
+<g class="a e12"><path class="bxd" d="M366 366V500"/><text class="sm mu" x="374" y="516">фильтр достаёт вправо до конца профиля</text></g>
+<g class="a e13"><rect class="bxs" x="20" y="530" width="920" height="28" rx="8"/><text class="sm" x="34" y="549">в строке документации перед каждым вызовом свой --payload, поэтому каждый работает со своим видом</text></g>
+<g class="a e14"><text class="sm tk" x="20" y="606">в нашем тесте: приветствие TLS ушло пакетами с данными 680 (подделка), 6 (1 настоящий</text><text class="sm tk" x="20" y="626">байт и 5 байт накладки) и 249; приложение получило 250 байт кусками 1 и 249.</text><text class="sm tk" x="20" y="666">Запрос HTTP: 263, 6 и 80; приложение получило 81 байт кусками 1 и 80.</text></g>
+</svg>

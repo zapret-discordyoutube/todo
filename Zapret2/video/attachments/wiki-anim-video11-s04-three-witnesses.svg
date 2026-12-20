@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s04-three-witnesses" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="v11-s04-three-witnesses-t v11-s04-three-witnesses-d">
+<title id="v11-s04-three-witnesses-t">Разрез внутри имени: три свидетеля</title>
+<desc id="v11-s04-three-witnesses-d">Опыт три в нашей лаборатории, против нашей игрушки: --payload=tls_client_hello --lua-desync=multisplit:pos=midsld. Первый свидетель, приложение сервера: total 250, чтения (104) и (146), поток равен отправленному (True). Второй, счётчик игрушки: packets 0, bytes 0, правило ни разу не нашло свои 15 байт. Третий, записи пакетов на r0 и s0: два пакета данных, 104 и 146 байт (на проводе 156 и 198 = 20 + 32 + 104 и 20 + 32 + 146), относительные номера TCP 1 и 105 (1 + 104). Контроль из предыдущего опыта (то же правило, без приёма): сервер 0 байт, счётчик 6 пакетов и 1812 байт, на r0 шесть пакетов, на s0 ни одного. Ноль на счётчике что-то значит только рядом с контролем. Опыт удачен при двух условиях: игрушку не заметили и сервер получил всё. Оба опыта повторены второй раз: размеры кусков и счётчики (0 и 6) совпали. Разбивка на чтения зависит от времени.</desc>
+<style>.v11-s04-three-witnesses{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s04-three-witnesses{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s04-three-witnesses .bg{fill:var(--bg)}
+.v11-s04-three-witnesses text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s04-three-witnesses .tk{font-weight:600;fill:var(--fg)}
+.v11-s04-three-witnesses .sm{font-size:14.5px}
+.v11-s04-three-witnesses .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s04-three-witnesses .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s04-three-witnesses .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s04-three-witnesses .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s04-three-witnesses .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s04-three-witnesses .mu{fill:var(--mute)}.v11-s04-three-witnesses .fg{fill:var(--fg)}.v11-s04-three-witnesses .acc{fill:var(--acc)}.v11-s04-three-witnesses .rej{fill:var(--rej)}.v11-s04-three-witnesses .ok{fill:var(--ok)}.v11-s04-three-witnesses .amb{fill:var(--amb)}
+.v11-s04-three-witnesses .c{text-anchor:middle}.v11-s04-three-witnesses .r{text-anchor:end}
+.v11-s04-three-witnesses .nos{stroke:none}
+.v11-s04-three-witnesses .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s04-three-witnesses .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s04-three-witnesses .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s04-three-witnesses .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s04-three-witnesses .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s04-three-witnesses .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s04-three-witnesses .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s04-three-witnesses .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s04-three-witnesses .fa{fill:var(--acc);stroke:none}
+.v11-s04-three-witnesses .fo{fill:var(--ok);stroke:none}
+.v11-s04-three-witnesses .fr{fill:var(--rej);stroke:none}
+.v11-s04-three-witnesses .fm{fill:var(--line);stroke:none}
+.v11-s04-three-witnesses .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s04-three-witnesses .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s04-three-witnesses .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s04-three-witnesses .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s04-three-witnesses .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s04-three-witnesses .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s04-three-witnesses .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s04-three-witnesses .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s04-three-witnesses .hf{fill:var(--fg2)}.v11-s04-three-witnesses .ha{fill:var(--acc)}.v11-s04-three-witnesses .hr{fill:var(--rej)}.v11-s04-three-witnesses .hm{fill:var(--mute)}.v11-s04-three-witnesses .ho{fill:var(--ok)}.v11-s04-three-witnesses .hb{fill:var(--amb)}
+.v11-s04-three-witnesses .a{animation-duration:28s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s04-three-witnesses .a{animation:none}.v11-s04-three-witnesses .tr{display:none}}
+@keyframes v11-s04-three-witnesses-k1{0.0%{opacity:0}1.071%{opacity:0}3.929%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e1{animation-name:v11-s04-three-witnesses-k1}
+@keyframes v11-s04-three-witnesses-k2{0.0%{opacity:0}5.357%{opacity:0}8.214%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e2{animation-name:v11-s04-three-witnesses-k2}
+@keyframes v11-s04-three-witnesses-k3{0.0%{opacity:0}10.714%{opacity:0}13.571%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e3{animation-name:v11-s04-three-witnesses-k3}
+@keyframes v11-s04-three-witnesses-k4{0.0%{opacity:0}21.429%{opacity:0}24.286%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e4{animation-name:v11-s04-three-witnesses-k4}
+@keyframes v11-s04-three-witnesses-k5{0.0%{opacity:0}32.143%{opacity:0}35.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e5{animation-name:v11-s04-three-witnesses-k5}
+@keyframes v11-s04-three-witnesses-k6{0.0%{opacity:0}46.429%{opacity:0}49.286%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e6{animation-name:v11-s04-three-witnesses-k6}
+@keyframes v11-s04-three-witnesses-k7{0.0%{opacity:0}57.143%{opacity:0}60.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s04-three-witnesses .e7{animation-name:v11-s04-three-witnesses-k7}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="560"/>
+<g class="a e1"><text class="cap" x="20" y="24">опыт три: разрез внутри имени, те же три свидетеля</text><text class="sm mu" x="20" y="46">в нашем тесте, против нашей игрушки; справа контроль из прошлого опыта (то же правило, без приёма)</text></g>
+<g class="a e2"><rect class="bxa" x="180" y="64" width="430" height="36" rx="10"/><text class="mk c" x="395" y="88">multisplit:pos=midsld</text><rect class="bxr" x="620" y="64" width="320" height="36" rx="10"/><text class="sm c tk" x="780" y="88">контроль: без приёма, с игрушкой</text></g>
+<g class="a e3"><rect class="bxo" x="20" y="112" width="150" height="70" rx="10"/><text class="sm tk" x="34" y="152">1 сервер</text><rect class="bx" x="180" y="112" width="430" height="70" rx="8"/><rect class="bx" x="620" y="112" width="320" height="70" rx="8"/><text class="sm" x="194" y="140">total 250, чтения (104) и (146)</text><text class="sm" x="194" y="162">поток равен отправленному: True</text><text class="sm" x="634" y="140">total 0</text><text class="sm" x="634" y="162">поток равен: False</text></g>
+<g class="a e4"><rect class="bxb" x="20" y="192" width="150" height="70" rx="10"/><text class="sm tk" x="34" y="232">2 счётчик</text><rect class="bx" x="180" y="192" width="430" height="70" rx="8"/><rect class="bx" x="620" y="192" width="320" height="70" rx="8"/><text class="sm" x="194" y="220">counter packets 0 bytes 0 drop</text><text class="sm" x="194" y="242">правило ни разу не нашло свои 15 байт</text><text class="sm" x="634" y="220">packets 6 bytes 1812</text><text class="sm" x="634" y="242">то же правило насчитало шесть</text></g>
+<g class="a e5"><rect class="bxa" x="20" y="272" width="150" height="92" rx="10"/><text class="sm tk" x="34" y="323">3 записи</text><rect class="bx" x="180" y="272" width="430" height="92" rx="8"/><rect class="bx" x="620" y="272" width="320" height="92" rx="8"/><text class="sm" x="194" y="300">r0 и s0: два пакета данных, 104 и 146 байт</text><text class="sm" x="194" y="322">на проводе 156 и 198 (20 + 32 + 104, 20 + 32 + 146)</text><text class="sm" x="194" y="344">относительные номера TCP: 1 и 105 (1 + 104)</text><text class="sm" x="634" y="300">r0: шесть пакетов, s0: ни одного</text></g>
+<g class="a e6"><rect class="bxo" x="180" y="378" width="430" height="32" rx="16"/><text class="mk c ok" x="395" y="399">против нашей игрушки: прошло</text></g>
+<g class="a e7"><text class="sm tk" x="20" y="446">ноль на счётчике что-то значит только рядом с контролем: то же правило там насчитало 6</text><text class="sm tk" x="20" y="468">опыт удачен при двух условиях: игрушку не заметили (счётчик 0)</text><text class="sm mu" x="20" y="490">и сервер получил всё (250 из 250). Оба опыта повторены второй раз: размеры и счётчики (0 и 6) совпали</text></g>
+</svg>

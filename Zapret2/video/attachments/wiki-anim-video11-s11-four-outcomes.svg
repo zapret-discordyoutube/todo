@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s11-four-outcomes" viewBox="0 0 960 428" width="960" height="428" role="img" aria-labelledby="v11-s11-four-outcomes-t v11-s11-four-outcomes-d">
+<title id="v11-s11-four-outcomes-t">Четыре разреза и два игрушечных инспектора</title>
+<desc id="v11-s11-four-outcomes-d">Итоги опытов в нашей лаборатории: одно приветствие TLS в 250 байт, имя www.example.com в байтах 97-111, четыре варианта против двух игрушечных инспекторов (это модели проекта, не настоящее оборудование). Игрушка с фиксированным местом: без разреза блок (счётчик 6, сервер получил 0 байт); разрез по середине слова (pos=midsld, куски 104 и 146) пропуск (счётчик 0, сервер 250 байт); разрез по двести (pos=200) блок (счётчик 5, сервер 0 байт); разрез по два (pos=2, куски 2 и 248) пропуск (счётчик 0, сервер 250 байт). Игрушка-поиск, которая ищет имя в каждом куске: без разреза блок; разрез по середине слова пропуск, потому что имя разрезано и ни в одном куске его нет целиком; разрез по двести блок; разрез по два блок, потому что имя целиком лежит во втором куске в 248 байт, сервер получил только 2 байта. Вывод в нашем тесте и только против этих двух игрушек: разрез по середине слова прошёл мимо обеих, разрез по два обманул только игрушку с фиксированным местом. Число повторов клиента в счётчике зависит от времени и в утверждение не ставится. Большинство опытов запущено один раз.</desc>
+<style>.v11-s11-four-outcomes{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s11-four-outcomes{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s11-four-outcomes .bg{fill:var(--bg)}
+.v11-s11-four-outcomes text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s11-four-outcomes .tk{font-weight:600;fill:var(--fg)}
+.v11-s11-four-outcomes .sm{font-size:14.5px}
+.v11-s11-four-outcomes .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s11-four-outcomes .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s11-four-outcomes .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s11-four-outcomes .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s11-four-outcomes .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s11-four-outcomes .mu{fill:var(--mute)}.v11-s11-four-outcomes .fg{fill:var(--fg)}.v11-s11-four-outcomes .acc{fill:var(--acc)}.v11-s11-four-outcomes .rej{fill:var(--rej)}.v11-s11-four-outcomes .ok{fill:var(--ok)}.v11-s11-four-outcomes .amb{fill:var(--amb)}
+.v11-s11-four-outcomes .c{text-anchor:middle}.v11-s11-four-outcomes .r{text-anchor:end}
+.v11-s11-four-outcomes .nos{stroke:none}
+.v11-s11-four-outcomes .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s11-four-outcomes .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s11-four-outcomes .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s11-four-outcomes .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s11-four-outcomes .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s11-four-outcomes .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s11-four-outcomes .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s11-four-outcomes .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s11-four-outcomes .fa{fill:var(--acc);stroke:none}
+.v11-s11-four-outcomes .fo{fill:var(--ok);stroke:none}
+.v11-s11-four-outcomes .fr{fill:var(--rej);stroke:none}
+.v11-s11-four-outcomes .fm{fill:var(--line);stroke:none}
+.v11-s11-four-outcomes .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s11-four-outcomes .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s11-four-outcomes .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s11-four-outcomes .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s11-four-outcomes .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s11-four-outcomes .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s11-four-outcomes .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s11-four-outcomes .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s11-four-outcomes .hf{fill:var(--fg2)}.v11-s11-four-outcomes .ha{fill:var(--acc)}.v11-s11-four-outcomes .hr{fill:var(--rej)}.v11-s11-four-outcomes .hm{fill:var(--mute)}.v11-s11-four-outcomes .ho{fill:var(--ok)}.v11-s11-four-outcomes .hb{fill:var(--amb)}
+.v11-s11-four-outcomes .a{animation-duration:38s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s11-four-outcomes .a{animation:none}.v11-s11-four-outcomes .tr{display:none}}
+@keyframes v11-s11-four-outcomes-k1{0%{opacity:0}1.732%{opacity:0}2.632%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e1{animation-name:v11-s11-four-outcomes-k1}
+@keyframes v11-s11-four-outcomes-k2{0%{opacity:0}6.995%{opacity:0}7.895%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e2{animation-name:v11-s11-four-outcomes-k2}
+@keyframes v11-s11-four-outcomes-k3{0%{opacity:0}12.258%{opacity:0}13.158%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e3{animation-name:v11-s11-four-outcomes-k3}
+@keyframes v11-s11-four-outcomes-k4{0%{opacity:0}17.521%{opacity:0}18.421%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e4{animation-name:v11-s11-four-outcomes-k4}
+@keyframes v11-s11-four-outcomes-k5{0%{opacity:0}22.258%{opacity:0}23.158%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e5{animation-name:v11-s11-four-outcomes-k5}
+@keyframes v11-s11-four-outcomes-k6{0%{opacity:0}26.995%{opacity:0}27.895%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e6{animation-name:v11-s11-four-outcomes-k6}
+@keyframes v11-s11-four-outcomes-k7{0%{opacity:0}31.732%{opacity:0}32.632%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e7{animation-name:v11-s11-four-outcomes-k7}
+@keyframes v11-s11-four-outcomes-k8{0%{opacity:0}41.205%{opacity:0}42.105%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e8{animation-name:v11-s11-four-outcomes-k8}
+@keyframes v11-s11-four-outcomes-k9{0%{opacity:0}46.468%{opacity:0}47.368%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e9{animation-name:v11-s11-four-outcomes-k9}
+@keyframes v11-s11-four-outcomes-k10{0%{opacity:0}51.205%{opacity:0}52.105%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e10{animation-name:v11-s11-four-outcomes-k10}
+@keyframes v11-s11-four-outcomes-k11{0%{opacity:0}55.942%{opacity:0}56.842%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e11{animation-name:v11-s11-four-outcomes-k11}
+@keyframes v11-s11-four-outcomes-k12{0%{opacity:0}60.679%{opacity:0}61.579%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e12{animation-name:v11-s11-four-outcomes-k12}
+@keyframes v11-s11-four-outcomes-k13{0%{opacity:0}70.153%{opacity:0}71.053%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e13{animation-name:v11-s11-four-outcomes-k13}
+@keyframes v11-s11-four-outcomes-k14{0%{opacity:0}80.679%{opacity:0}81.579%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s11-four-outcomes .e14{animation-name:v11-s11-four-outcomes-k14}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="428"/>
+<g class="a e1"><text class="cap" x="20" y="24">четыре разреза против двух игрушечных инспекторов</text><text class="sm mu" x="20" y="46">наши опыты: стратегия multisplit на приветствии в 250 байт с именем в байтах 97-111</text></g>
+<g class="a e2"><text class="sm tk c" x="367.5" y="86">без разреза</text><text class="mt mu c" x="367.5" y="104">без стратегии</text><text class="sm tk c" x="532.5" y="86">по середине слова</text><text class="mt mu c" x="532.5" y="104">pos=midsld</text><text class="sm tk c" x="697.5" y="86">по двести</text><text class="mt mu c" x="697.5" y="104">pos=200</text><text class="sm tk c" x="862.5" y="86">по два</text><text class="mt mu c" x="862.5" y="104">pos=2</text></g>
+<g class="a e3"><rect class="bxs" x="20" y="116" width="258" height="86" rx="8"/><text class="sm tk" x="34" y="142">игрушка с фиксированным</text><text class="sm tk" x="34" y="162">местом</text><text class="sm mu" x="34" y="184">смотрит в одно место потока</text></g>
+<g class="a e4"><rect class="bxr" x="290" y="116" width="155" height="86" rx="8"/><text class="sm tk rej c" x="367.5" y="142">блок</text><text class="sm mu c" x="367.5" y="166">счётчик 6</text><text class="sm mu c" x="367.5" y="184">сервер 0 Б</text></g>
+<g class="a e5"><rect class="bxo" x="455" y="116" width="155" height="86" rx="8"/><text class="sm tk ok c" x="532.5" y="142">пропуск</text><text class="sm mu c" x="532.5" y="166">счётчик 0</text><text class="sm mu c" x="532.5" y="184">сервер 250 Б</text></g>
+<g class="a e6"><rect class="bxr" x="620" y="116" width="155" height="86" rx="8"/><text class="sm tk rej c" x="697.5" y="142">блок</text><text class="sm mu c" x="697.5" y="166">счётчик 5</text><text class="sm mu c" x="697.5" y="184">сервер 0 Б</text></g>
+<g class="a e7"><rect class="bxo" x="785" y="116" width="155" height="86" rx="8"/><text class="sm tk ok c" x="862.5" y="142">пропуск</text><text class="sm mu c" x="862.5" y="166">счётчик 0</text><text class="sm mu c" x="862.5" y="184">сервер 250 Б</text></g>
+<g class="a e8"><rect class="bxs" x="20" y="214" width="258" height="86" rx="8"/><text class="sm tk" x="34" y="240">игрушка-поиск</text><text class="sm mu" x="34" y="262">ищет имя в каждом куске</text><text class="sm mu" x="34" y="282">отдельно</text></g>
+<g class="a e9"><rect class="bxr" x="290" y="214" width="155" height="86" rx="8"/><text class="sm tk rej c" x="367.5" y="240">блок</text><text class="sm mu c" x="367.5" y="264">сервер 0 Б</text></g>
+<g class="a e10"><rect class="bxo" x="455" y="214" width="155" height="86" rx="8"/><text class="sm tk ok c" x="532.5" y="240">пропуск</text><text class="sm mu c" x="532.5" y="264">имя разрезано</text><text class="sm mu c" x="532.5" y="282">сервер 250 Б</text></g>
+<g class="a e11"><rect class="bxr" x="620" y="214" width="155" height="86" rx="8"/><text class="sm tk rej c" x="697.5" y="240">блок</text><text class="sm mu c" x="697.5" y="264">сервер 0 Б</text></g>
+<g class="a e12"><rect class="bxr" x="785" y="214" width="155" height="86" rx="8"/><text class="sm tk rej c" x="862.5" y="240">блок</text><text class="sm mu c" x="862.5" y="264">имя во втором куске</text><text class="sm mu c" x="862.5" y="282">сервер 2 Б</text></g>
+<g class="a e13"><text class="sm tk" x="20" y="332">разрез по середине слова прошёл мимо обеих игрушек</text><text class="sm" x="20" y="354">разрез по два обманул только игрушку с фиксированным местом: игрушка-поиск нашла имя во втором куске</text></g>
+<g class="a e14"><text class="sm mu" x="20" y="384">это про наши две игрушки и наш сервер; числа повторов клиента в счётчике зависят от времени,</text><text class="sm mu" x="20" y="404">в утверждение ставим только пропуск или блок и размеры кусков</text></g>
+</svg>

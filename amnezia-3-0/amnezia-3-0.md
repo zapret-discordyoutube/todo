@@ -33,6 +33,7 @@ description: "Раздел про AmneziaWG 3.0 — WireGuard с шифрова�
 ## 📚 См. также
 
 - [[amnezia-2-0/reference|AmneziaWG 2.0 — справочник параметров]] — предыдущее поколение протокола
+- [[DPI/ipobfs|ipobfs]] — маскировка WireGuard на уровне IP-пакетов для Linux-роутера и сервера: чем она слабее AmneziaWG и когда всё же пригодится
 
 ---
 

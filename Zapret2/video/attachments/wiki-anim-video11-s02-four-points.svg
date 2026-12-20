@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s02-four-points" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="v11-s02-four-points-t v11-s02-four-points-d">
+<title id="v11-s02-four-points-t">Три комнаты и четыре записи</title>
+<desc id="v11-s02-four-points-d">Схема лаборатории: три узла в изолированных сетевых пространствах имён, клиент (ваша комната, запущена через unshare -Urn, внутри неё работает nfqws2), роутер R (по желанию в нём игрушечный инспектор) и сервер S (приложение записывает каждый полученный байт); два виртуальных провода. Интерфейсы: c0 10.1.0.1 у клиента, r0 10.1.0.2 вход в роутер, r1 10.2.0.1 выход из роутера, s0 10.2.0.2 сетевая карта сервера. Четыре точки записи: c0 после работы nfqws2 (то, что клиент реально отправил в сеть, «на проводе»), r0, r1, s0. Главная мысль: разница между соседними записями называет причину; если пакет есть на двух соседних точках, между ними его не остановили (измениться он мог), если пропал, причина между ними. По общим сведениям, внутри своего пространства вы администратор, снаружи остаётесь обычным пользователем.</desc>
+<style>.v11-s02-four-points{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s02-four-points{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s02-four-points .bg{fill:var(--bg)}
+.v11-s02-four-points text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s02-four-points .tk{font-weight:600;fill:var(--fg)}
+.v11-s02-four-points .sm{font-size:14.5px}
+.v11-s02-four-points .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s02-four-points .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s02-four-points .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s02-four-points .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s02-four-points .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s02-four-points .mu{fill:var(--mute)}.v11-s02-four-points .fg{fill:var(--fg)}.v11-s02-four-points .acc{fill:var(--acc)}.v11-s02-four-points .rej{fill:var(--rej)}.v11-s02-four-points .ok{fill:var(--ok)}.v11-s02-four-points .amb{fill:var(--amb)}
+.v11-s02-four-points .c{text-anchor:middle}.v11-s02-four-points .r{text-anchor:end}
+.v11-s02-four-points .nos{stroke:none}
+.v11-s02-four-points .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s02-four-points .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s02-four-points .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s02-four-points .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s02-four-points .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s02-four-points .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s02-four-points .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s02-four-points .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s02-four-points .fa{fill:var(--acc);stroke:none}
+.v11-s02-four-points .fo{fill:var(--ok);stroke:none}
+.v11-s02-four-points .fr{fill:var(--rej);stroke:none}
+.v11-s02-four-points .fm{fill:var(--line);stroke:none}
+.v11-s02-four-points .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s02-four-points .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s02-four-points .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s02-four-points .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s02-four-points .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s02-four-points .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s02-four-points .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s02-four-points .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s02-four-points .hf{fill:var(--fg2)}.v11-s02-four-points .ha{fill:var(--acc)}.v11-s02-four-points .hr{fill:var(--rej)}.v11-s02-four-points .hm{fill:var(--mute)}.v11-s02-four-points .ho{fill:var(--ok)}.v11-s02-four-points .hb{fill:var(--amb)}
+.v11-s02-four-points .a{animation-duration:26s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s02-four-points .a{animation:none}.v11-s02-four-points .tr{display:none}}
+@keyframes v11-s02-four-points-k1{0.0%{opacity:0}1.154%{opacity:0}4.231%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e1{animation-name:v11-s02-four-points-k1}
+@keyframes v11-s02-four-points-k2{0.0%{opacity:0}5.769%{opacity:0}8.846%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e2{animation-name:v11-s02-four-points-k2}
+@keyframes v11-s02-four-points-k3{0.0%{opacity:0}11.538%{opacity:0}14.615%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e3{animation-name:v11-s02-four-points-k3}
+@keyframes v11-s02-four-points-k4{0.0%{opacity:0}17.308%{opacity:0}20.385%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e4{animation-name:v11-s02-four-points-k4}
+@keyframes v11-s02-four-points-k5{0.0%{opacity:0}29.615%{opacity:0}32.692%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e5{animation-name:v11-s02-four-points-k5}
+@keyframes v11-s02-four-points-k6{0.0%{opacity:0}41.923%{opacity:0}45.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e6{animation-name:v11-s02-four-points-k6}
+@keyframes v11-s02-four-points-k7{0.0%{opacity:0}54.231%{opacity:0}57.308%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e7{animation-name:v11-s02-four-points-k7}
+@keyframes v11-s02-four-points-k8{0.0%{opacity:0}19.615%{opacity:0}22.692%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e8{animation-name:v11-s02-four-points-k8}
+@keyframes v11-s02-four-points-k9{0.0%{opacity:0}31.923%{opacity:0}35.000%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e9{animation-name:v11-s02-four-points-k9}
+@keyframes v11-s02-four-points-k10{0.0%{opacity:0}44.231%{opacity:0}47.308%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e10{animation-name:v11-s02-four-points-k10}
+@keyframes v11-s02-four-points-k11{0.0%{opacity:0}56.538%{opacity:0}59.615%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e11{animation-name:v11-s02-four-points-k11}
+@keyframes v11-s02-four-points-k12{0.0%{opacity:0}69.231%{opacity:0}72.308%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e12{animation-name:v11-s02-four-points-k12}
+@keyframes v11-s02-four-points-k13{0.0%{opacity:0}80.769%{opacity:0}83.846%{opacity:1}97.9%{opacity:1}99%{opacity:0}100%{opacity:0}}.v11-s02-four-points .e13{animation-name:v11-s02-four-points-k13}
+@keyframes v11-s02-four-points-mv{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(460px);opacity:0}}.v11-s02-four-points .dot{animation:v11-s02-four-points-mv 3.2s linear infinite}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="540"/>
+<g class="a e1"><text class="cap" x="20" y="24">лаборатория: три комнаты и четыре записи</text><text class="sm mu" x="20" y="46">комната = сетевое пространство имён; провода виртуальные (veth)</text></g>
+<g class="a e2"><rect class="bx" x="20" y="100" width="230" height="170" rx="10"/><text class="tk" x="36" y="126">клиент (комната)</text><rect class="bxa" x="36" y="140" width="100" height="24" rx="12"/><text class="mk c" x="86" y="157">nfqws2</text><rect class="bx" x="365" y="100" width="230" height="170" rx="10"/><text class="tk" x="381" y="126">роутер R</text><rect class="bxb" x="381" y="140" width="198" height="24" rx="12"/><text class="mt c" x="480" y="157">инспектор (по желанию)</text><rect class="bx" x="710" y="100" width="230" height="170" rx="10"/><text class="tk" x="726" y="126">сервер S</text><rect class="bxo" x="726" y="140" width="198" height="24" rx="12"/><text class="mt c" x="825" y="157">приложение пишет байты</text></g>
+<g class="a e3"><path class="lf" d="M250 200L365 200"/><path class="lf" d="M595 200L710 200"/><circle class="fa tr dot" cx="250" cy="200" r="5"/></g>
+<g class="a e4"><circle class="fa" cx="250" cy="200" r="11"/><text class="mk c nos" x="250" y="205">1</text><text class="mk r" x="236" y="238">c0</text><text class="mt mu r" x="236" y="256">10.1.0.1</text></g>
+<g class="a e5"><circle class="fa" cx="365" cy="200" r="11"/><text class="mk c nos" x="365" y="205">2</text><text class="mk " x="379" y="238">r0</text><text class="mt mu " x="379" y="256">10.1.0.2</text></g>
+<g class="a e6"><circle class="fa" cx="585" cy="200" r="11"/><text class="mk c nos" x="585" y="205">3</text><text class="mk r" x="571" y="238">r1</text><text class="mt mu r" x="571" y="256">10.2.0.1</text></g>
+<g class="a e7"><circle class="fa" cx="710" cy="200" r="11"/><text class="mk c nos" x="710" y="205">4</text><text class="mk " x="724" y="238">s0</text><text class="mt mu " x="724" y="256">10.2.0.2</text></g>
+<g class="a e8"><rect class="bxa" x="20" y="294" width="56" height="24" rx="12"/><text class="mk c" x="48" y="311">c0</text><text class="sm" x="90" y="312">после nfqws2, карта клиента: что клиент реально отправил в сеть («на проводе»)</text></g>
+<g class="a e9"><rect class="bxa" x="20" y="322" width="56" height="24" rx="12"/><text class="mk c" x="48" y="339">r0</text><text class="sm" x="90" y="340">вход в роутер, где стоит инспектор</text></g>
+<g class="a e10"><rect class="bxa" x="20" y="350" width="56" height="24" rx="12"/><text class="mk c" x="48" y="367">r1</text><text class="sm" x="90" y="368">выход из роутера</text></g>
+<g class="a e11"><rect class="bxa" x="20" y="378" width="56" height="24" rx="12"/><text class="mk c" x="48" y="395">s0</text><text class="sm" x="90" y="396">сетевая карта сервера</text></g>
+<g class="a e12"><rect class="bxa" x="20" y="432" width="920" height="60" rx="10"/><text class="sm tk" x="36" y="458">разница между соседними записями называет причину:</text><text class="sm" x="36" y="480">есть на обеих, значит между ними не остановили (изменился мог); пропал, значит причина между ними</text></g>
+<g class="a e13"><text class="sm mu" x="20" y="520">клиент: ваше пространство (unshare -Urn); R и S: два пространства unshare -n; провода c0-r0 и r1-s0</text></g>
+</svg>

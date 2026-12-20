@@ -21,7 +21,7 @@ link: https://github.com/bol-van/zapret2/blob/master/docs/manual.md
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [jzesawgjsz.zapret.moe/Zapret2/preset](https://jzesawgjsz.zapret.moe/Zapret2/preset)
+> Актуальная версия этой страницы — на основной вики: [mnziyyxqvx.zapret.moe/Zapret2/preset](https://mnziyyxqvx.zapret.moe/Zapret2/preset)
 
 # 🗂 Пресет в Zapret 2: что внутри файла и как с ним работает программа
 
@@ -75,6 +75,7 @@ link: https://github.com/bol-van/zapret2/blob/master/docs/manual.md
 - **`--lua-init`** загружает библиотеки, в которых написаны функции обхода. В пресетах Zapret 2 GUI блок из этих восьми строк обязателен: без него строки `--lua-desync` вызывать нечего. Если строк не хватает, программа восстанавливает блок при сохранении — это одно из немногих изменений текста, которые она делает сама.
 - **`--wf-…`** — фильтр [[wf|перехвата WinDivert]]: какие пакеты Windows вообще передаст движку. Соединение, которое сюда не попало, не увидит ни один профиль.
 - **`--ctrack-disable`** и **`--ipcache-hostname`** — общие настройки отслеживания соединений и запоминания имени сайта по адресу.
+- **`--applist`** — объявление списка программ для [[Zapret/programs-filter|фильтра по программам]]: `--applist=tankix:tankix.exe`. Есть во всех встроенных пресетах winws2 с декабря 2026 года (профиль Tanki X); страница «Программы» в «Настройке пресета» добавляет сюда свои списки `zg_skip` или `zg_only`. Примеры — [[Zapret/programs-filter-examples|примеры фильтра по программам]].
 
 ### 3. Заготовки фейков: `--blob`
 
@@ -241,4 +242,4 @@ start "zapret: http,https,quic" /min "%~dp0winws2.exe" ^
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/preset.md) · [скачать весь репозиторий одним zip-архивом](https://cwdnvtsqdc.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret2/preset.md) · [скачать весь репозиторий одним zip-архивом](https://bgmucturtf.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).

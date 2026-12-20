@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="v11-s09-call-names" viewBox="0 0 960 620" width="960" height="620" role="img" aria-labelledby="v11-s09-call-names-t v11-s09-call-names-d">
+<title id="v11-s09-call-names-t">Как читать имя вызова в журнале пакета</title>
+<desc id="v11-s09-call-names-d">Имя вызова в журнале пакета состоит из трёх частей: функция, номер профиля, номер вызова в профиле, имя собирается по шаблону «%s_%u_%u» (nfq2/lua.c:52-55). В нашем запуске со стандартной строкой в профиле 2 первый вызов fake даёт имя fake_2_1 («* lua 'fake_2_1' : out pos a0 a0 in range a0-a0»), второй вызов multidisorder даёт имя multidisorder_2_2. Читать имя нужно справа налево, потому что подчёркивания бывают и в имени самой функции: сначала номер вызова, потом номер профиля, потом всё, что левее, это функция. Проверка: имя multisplit_1_2 значит профиль 1, второй вызов; в нашей строке это профиль для обычного веба, где первым стоит fake, вторым multisplit.</desc>
+<style>.v11-s09-call-names{--fg:var(--dark,#2b2b2b);--fg2:var(--darkgray,#4e4e4e);--mute:var(--gray,#767676);--line:var(--lightgray,#d4d4d4);--acc:var(--secondary,#1f7fb5);--tint:var(--highlight,rgba(178,225,255,.28));--bg:var(--light,#faf8f8);--rej:#c4372b;--rejt:rgba(196,55,43,.10);--ok:#237a4b;--okt:rgba(35,122,75,.11);--amb:#a8610a;--ambt:rgba(168,97,10,.13)}
+@media (prefers-color-scheme:dark){.v11-s09-call-names{--fg:var(--dark,#ebebec);--fg2:var(--darkgray,#d4d4d4);--mute:var(--gray,#9a9a9a);--line:var(--lightgray,#4a474a);--acc:var(--secondary,#b2e1ff);--tint:var(--highlight,rgba(178,225,255,.14));--bg:var(--light,#161618);--rej:#ff8f80;--rejt:rgba(255,143,128,.14);--ok:#7fd9a1;--okt:rgba(127,217,161,.13);--amb:#f0b866;--ambt:rgba(240,184,102,.14)}}
+.v11-s09-call-names .bg{fill:var(--bg)}
+.v11-s09-call-names text{font-family:var(--bodyFont,'Source Sans 3'),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;fill:var(--fg2);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.v11-s09-call-names .tk{font-weight:600;fill:var(--fg)}
+.v11-s09-call-names .sm{font-size:14.5px}
+.v11-s09-call-names .m{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px}
+.v11-s09-call-names .mk{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:14.5px;font-weight:600;fill:var(--fg)}
+.v11-s09-call-names .ml{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:17px;font-weight:600;fill:var(--fg)}
+.v11-s09-call-names .mt{font-family:var(--codeFont,'JetBrains Mono'),ui-monospace,'Cascadia Code',Consolas,monospace;font-size:13px}
+.v11-s09-call-names .cap{font-family:var(--headerFont,Inter),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--mute)}
+.v11-s09-call-names .mu{fill:var(--mute)}.v11-s09-call-names .fg{fill:var(--fg)}.v11-s09-call-names .acc{fill:var(--acc)}.v11-s09-call-names .rej{fill:var(--rej)}.v11-s09-call-names .ok{fill:var(--ok)}.v11-s09-call-names .amb{fill:var(--amb)}
+.v11-s09-call-names .c{text-anchor:middle}.v11-s09-call-names .r{text-anchor:end}
+.v11-s09-call-names .nos{stroke:none}
+.v11-s09-call-names .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.v11-s09-call-names .bxs{fill:var(--bg);stroke:var(--mute);stroke-width:1.4}
+.v11-s09-call-names .bxa{fill:var(--tint);stroke:var(--acc);stroke-width:1.4}
+.v11-s09-call-names .bxr{fill:var(--rejt);stroke:var(--rej);stroke-width:1.4}
+.v11-s09-call-names .bxo{fill:var(--okt);stroke:var(--ok);stroke-width:1.4}
+.v11-s09-call-names .bxb{fill:var(--ambt);stroke:var(--amb);stroke-width:1.4}
+.v11-s09-call-names .bxn{fill:none;stroke:var(--fg);stroke-width:2}
+.v11-s09-call-names .bxd{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:5 4}
+.v11-s09-call-names .fa{fill:var(--acc);stroke:none}
+.v11-s09-call-names .fo{fill:var(--ok);stroke:none}
+.v11-s09-call-names .fr{fill:var(--rej);stroke:none}
+.v11-s09-call-names .fm{fill:var(--line);stroke:none}
+.v11-s09-call-names .fs{fill:var(--mute);fill-opacity:.22;stroke:none}
+.v11-s09-call-names .lf{fill:none;stroke:var(--fg2);stroke-width:2}
+.v11-s09-call-names .lm{fill:none;stroke:var(--mute);stroke-width:1.4}
+.v11-s09-call-names .lmd{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:5 4}
+.v11-s09-call-names .la{fill:none;stroke:var(--acc);stroke-width:2}
+.v11-s09-call-names .lo{fill:none;stroke:var(--ok);stroke-width:2.4}
+.v11-s09-call-names .lr{fill:none;stroke:var(--rej);stroke-width:2.4}
+.v11-s09-call-names .lb{fill:none;stroke:var(--amb);stroke-width:2}
+.v11-s09-call-names .hf{fill:var(--fg2)}.v11-s09-call-names .ha{fill:var(--acc)}.v11-s09-call-names .hr{fill:var(--rej)}.v11-s09-call-names .hm{fill:var(--mute)}.v11-s09-call-names .ho{fill:var(--ok)}.v11-s09-call-names .hb{fill:var(--amb)}
+.v11-s09-call-names .a{animation-duration:40s;animation-timing-function:cubic-bezier(.3,.6,.25,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){.v11-s09-call-names .a{animation:none}.v11-s09-call-names .tr{display:none}}
+@keyframes v11-s09-call-names-k1{0%{opacity:0}1.600%{opacity:0}2.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e1{animation-name:v11-s09-call-names-k1}
+@keyframes v11-s09-call-names-k2{0%{opacity:0}6.600%{opacity:0}7.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e2{animation-name:v11-s09-call-names-k2}
+@keyframes v11-s09-call-names-k3{0%{opacity:0}16.600%{opacity:0}17.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e3{animation-name:v11-s09-call-names-k3}
+@keyframes v11-s09-call-names-k4{0%{opacity:0}26.600%{opacity:0}27.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e4{animation-name:v11-s09-call-names-k4}
+@keyframes v11-s09-call-names-k5{0%{opacity:0}34.100%{opacity:0}35.000%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e5{animation-name:v11-s09-call-names-k5}
+@keyframes v11-s09-call-names-k6{0%{opacity:0}46.600%{opacity:0}47.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e6{animation-name:v11-s09-call-names-k6}
+@keyframes v11-s09-call-names-k7{0%{opacity:0}61.600%{opacity:0}62.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e7{animation-name:v11-s09-call-names-k7}
+@keyframes v11-s09-call-names-k8{0%{opacity:0}76.600%{opacity:0}77.500%{opacity:1}97.900%{opacity:1}99.000%{opacity:0}100%{opacity:0}}.v11-s09-call-names .e8{animation-name:v11-s09-call-names-k8}
+</style>
+<rect class="bg" x="0" y="0" width="960" height="620"/>
+<g class="a e1"><text class="cap" x="20" y="24">имя вызова в журнале пакета: функция, профиль, номер вызова</text><text class="sm mu" x="20" y="46">строки журнала нашего запуска; имя собирает desync_instance как «%s_%u_%u» (nfq2/lua.c:52-55)</text></g>
+<g class="a e2"><text class="sm tk" x="20" y="86">печать профилей при запуске</text><text class="m" x="20" y="108">profile 2 (noname) lua fake(…)</text><text class="m" x="20" y="130">profile 2 (noname) lua multidisorder(…)</text><text class="sm tk" x="480" y="86">журнал, когда пакет дошёл до вызова</text><text class="mt" x="480" y="108">* lua 'fake_2_1' : out pos a0 a0 in range a0-a0</text><text class="mt" x="480" y="130">* lua 'multidisorder_2_2' : out pos a0 a0 in range a0-a0</text><path class="lm" d="M400 104L461.0 104.0"/><polygon class="hm" points="470,104 461.0,108.5 461.0,99.5"/><path class="lm" d="M400 126L461.0 126.0"/><polygon class="hm" points="470,126 461.0,130.5 461.0,121.5"/></g>
+<g class="a e3"><text class="cap" x="20" y="166">три части имени:</text><rect class="bxa" x="40" y="184" width="300" height="56" rx="8"/><text class="ml c" x="190" y="220">multidisorder</text><text class="sm tk c" x="190" y="264">функция</text><text class="ml" x="350" y="220">_</text><rect class="bxo" x="372" y="184" width="120" height="56" rx="8"/><text class="ml c" x="432" y="220">2</text><text class="sm tk c" x="432" y="264">профиль</text><text class="ml" x="502" y="220">_</text><rect class="bxb" x="524" y="184" width="140" height="56" rx="8"/><text class="ml c" x="594" y="220">2</text><text class="sm tk c" x="594" y="264">вызов в профиле</text></g>
+<g class="a e4"><text class="sm tk" x="20" y="330">читать справа налево: подчёркивания бывают и в имени функции</text><path class="lb" d="M594 274L594.0 309.0"/><polygon class="hb" points="594,318 589.5,309.0 598.5,309.0"/></g>
+<g class="a e5"><rect class="bxb" x="20" y="346" width="310" height="34" rx="8"/><text class="sm" x="34" y="368">1. номер вызова: последнее число</text><rect class="bxo" x="340" y="346" width="280" height="34" rx="8"/><text class="sm" x="354" y="368">2. номер профиля: перед ним</text><rect class="bxa" x="630" y="346" width="310" height="34" rx="8"/><text class="sm" x="644" y="368">3. всё левее: имя функции</text></g>
+<g class="a e6"><text class="sm tk" x="20" y="420">в профиле 2 два вызова, их номера идут по порядку печати</text><text class="sm" x="20" y="444">fake: вызов 1, имя fake_2_1;  multidisorder: вызов 2, имя multidisorder_2_2</text></g>
+<g class="a e7"><rect class="bxs" x="20" y="468" width="920" height="130" rx="8"/><text class="cap" x="34" y="492">проверь себя</text><text class="sm tk" x="34" y="518">в журнале встретилось имя multisplit_1_2: какой профиль и какой по счёту вызов?</text></g>
+<g class="a e8"><text class="ml" x="34" y="552">multisplit  _  1  _  2:  профиль 1, второй вызов</text><text class="sm" x="34" y="578">в нашей строке это профиль для обычного веба: первым стоит fake, вторым multisplit</text></g>
+</svg>
