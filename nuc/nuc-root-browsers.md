@@ -17,7 +17,7 @@ aliases:
   - moex.com не открывается в Ruthenium
   - Меняет ли КриптоПро CSP систему
 description: "Chromium-Gost и Ruthenium: браузеры со встроенным корнем Минцифры. Для каких сайтов действует доверие, что изменилось к декабрю 2026 и как ими пользоваться."
-image: nuc/attachments/nuc-root-browsers-header.png
+image: nuc/attachments/nuc-root-browsers-cover.jpg
 link: https://github.com/deemru/Chromium-Gost
 ---
 
@@ -26,7 +26,7 @@ link: https://github.com/deemru/Chromium-Gost
 
 # 🧭 Chromium-Gost и Ruthenium: корень Минцифры в браузере вместо системы — насколько это безопаснее
 
-![[nuc-root-browsers-header.png]]
+![[nuc-root-browsers-cover.jpg]]
 
 > [!info] О чём заметка
 > Сайты многих российских банков работают на сертификатах НУЦ (Национального удостоверяющего центра Минцифры), и обычный Chrome показывает на них ошибку. Государство предлагает установить свой сертификат в систему, а на форумах советуют другое: поставить отдельный браузер, где он уже есть. Здесь разобраны два таких браузера с открытым кодом — Chromium-Gost для компьютеров и Ruthenium для Android. Состояние проектов — на 22 декабря 2026 года. Что такое НУЦ и чем он опасен, рассказано в [[nuc/00-overview|обзоре раздела]].
