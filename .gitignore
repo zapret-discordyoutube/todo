@@ -18,3 +18,4 @@ Zapret/Dronatar.md
 /.claude/*
 !/.claude/skills/
 __pycache__/
+/.memory/
