@@ -72,7 +72,7 @@ If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it
 3. Pick a server and press the big connect button. Android and iPhone ask for VPN permission the first time — allow it. Some servers are named «exit · entry», for example «🇳🇱 Hihihaha · Timentry»: the first word is the server abroad whose address you use on the internet (the flag is its country), the second is the server in Russia the app connects to, so your provider sees only the entry. Each pair is a server with its own key; its two lines ending in «· v25» and «· v26» are two ways to reach the same entry (gRPC and WebSocket) with the same key. If a pair stops opening, pick another pair with the same exit.
 4. Check: open YouTube or a site that does not open without a VPN.
 
-In Mihomo apps (Clash Mi, Clash Verge Rev) the choice is in the group «🌐 VPnBot»: «🛡 Stable» keeps the first working server, «⚡ By latency» picks the fastest one, «👆 Manual choice» is any server from the list. If your bot is in Russian, these groups have Russian names.
+In Mihomo apps (Clash Mi, Clash Verge Rev) the choice is in the group «🌐 VPnBot»: «🛡 Stable» keeps the first working server, «⚡ By latency» picks the fastest one, «👆 Manual choice» is any server from the list. If your bot is in Russian, these groups have Russian names. Turning Mihomo on also turns on the VLESS and Hysteria 2 subscriptions of your plan, so the profile gets its servers within a few minutes; a subscription you turned off or deleted yourself stays off.
 
 On Windows, Zapret KVN has two modes. **«VPN (TUN)»** sends the whole computer through the VPN — choose it if unsure. **«Прокси»** (Proxy) covers only programs that use the system proxy.
 
