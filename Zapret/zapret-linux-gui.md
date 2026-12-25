@@ -160,6 +160,7 @@ Zapret перехватывает сетевые пакеты через меж�
 ## 📚 См. также
 
 - [[Zapret/home|Zapret 2 GUI]] — главная страница проекта
+- [[Zapret/zapret-cli|Управление Zapret командами]] — та же программа из терминала
 - [[Zapret/linux|Установка Zapret на Linux]] — консольные способы без окна
 - [[Zapret/dns-settings|Настройка DNS в Zapret 2 GUI]] — страница DNS
 - [[Zapret/hosts|Редактор hosts]] — как работает редактор файла hosts

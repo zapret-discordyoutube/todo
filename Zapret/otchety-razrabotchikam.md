@@ -112,3 +112,4 @@ description: "Отчёты разработчикам в Zapret 2 GUI: что п
 - [[Zapret/orchestrator|Оркестратор в Zapret 2 GUI]]
 - [[Zapret/Blockcheck|BlockCheck]]
 - [[Zapret/home|Zapret 2 GUI]]
+- [[Zapret/zapret-cli|Управление Zapret командами]] — журнал и отправка отчёта из консоли
