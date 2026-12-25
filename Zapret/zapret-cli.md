@@ -14,12 +14,15 @@ aliases:
   - Zapret для ИИ-агентов
   - Как управлять Zapret через Claude Code или Codex
 description: "Управление Zapret 2 GUI из консоли Windows и Linux через zapret-cli: запуск обхода, пресеты, подбор стратегии, команды для ИИ-агента."
+image: Zapret/attachments/zapret-cli-cover.jpg
 ---
 
 > [!mirror] Резервное зеркало
 > Актуальная версия этой страницы — на основной вики: [fpducwhpdw.zapret.moe/Zapret/zapret-cli](https://fpducwhpdw.zapret.moe/Zapret/zapret-cli)
 
 # ⌨️ zapret-cli: управление Zapret командами
+
+![[zapret-cli-cover.jpg]]
 
 > [!info] О чём заметка
 > Как управлять программой [[Zapret/home|Zapret 2 GUI]] без кнопок: из консоли, из своего скрипта или через ИИ-агента. Команды есть в версии 22.0.1.105 и новее, подбор стратегии командой — с 22.0.1.106. Если вам хватает окна программы, эта заметка не нужна: команды делают то же, что кнопки.
