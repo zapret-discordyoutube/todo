@@ -211,7 +211,7 @@ description: "Пошагово со скриншотами: что скачат�
 | | Обычный Telegram | ZaStoGram |
 |---|---|---|
 | Работает без VPN при блокировке | нет | да, через встроенный WSS |
-| Прокси из бота (MTProxy) | работают не всегда стабильно | работают стабильнее всего |
+| Прокси из бота («Белые списки») | работают не всегда стабильно | работают стабильнее всего |
 | Несколько аккаунтов | до 3, с Premium — больше | до 3, с Premium — до 5 |
 | Где скачать | Google Play | канал [@zastogram](https://t.me/zastogram) или [страница выпусков](https://ywumezrlvv.zapret.moe/zastogram/ZaStoGram/releases/latest), файл `ZaStoGram-standalone-arm64-v8a.apk` |
 
@@ -506,7 +506,6 @@ ZapretKVN — самый простой вариант, но подписку м
 | [v2rayNG](https://github.com/2dust/v2rayNG/releases/latest) | Xray-подписку | привычный клиент, много настроек |
 | [Happ](https://play.google.com/store/apps/details?id=com.happproxy) | Xray-подписку | есть в Google Play |
 | [FlClash](https://github.com/chen08209/FlClash) | Mihomo-подписку | VLESS и Hysteria 2 одной ссылкой, российские сайты напрямую |
-| [AmneziaVPN](https://amnezia.org/downloads) | AWG 3.0-конфиг | когда VLESS и Hysteria 2 не подключаются |
 
 Пошагово — в заметке [[premium/apps|Приложения для VPN]].
 

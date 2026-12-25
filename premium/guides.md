@@ -56,9 +56,9 @@ description: "Все инструкции Zapret VPN на одной стран�
 | 🖥 Windows: v2rayN, режим прокси, браузер | [[premium/v2rayn\|v2rayN и режим прокси]] |
 | 🖥 Windows спрашивает «частная или общедоступная сеть» | [[premium/apps#Windows\|Приложения для Windows]] — «Общедоступная» или как есть, на VPN не влияет |
 | 💻 Mac и Linux | [[premium/apps#macOS и Linux\|Приложения для Mac и Linux]] |
-| AWG 3.0 или AWG 2.0, и что такое 3.1 | [[premium/apps#AWG 3.0 или AWG 2.0\|AWG 3.0 против AWG 2.0]] |
+| Чем заменить AWG: его отключаем 15 января 2027 года | [[premium/apps#AWG отключаем 15 января 2027 года\|Что взять вместо AWG]] |
 | Какой протокол выбрать для игр | [[Zapret/premium#Какой VPN выбрать\|Какой VPN выбрать]] |
-| Hysteria 2 — только для игр? Идут ли через неё сайты, YouTube, Discord? | да, весь интернет; приоритета на игры нет — [[Zapret/premium#Чем Hysteria 2 отличается от AWG 3.0\|Hysteria 2 и AWG 3.0]] |
+| Hysteria 2 — только для игр? Идут ли через неё сайты, YouTube, Discord? | да, весь интернет; приоритета на игры нет — [[Zapret/premium#Hysteria 2 — не только для игр\|Hysteria 2 не только для игр]] |
 | Mihomo — только для iPhone? | нет, это формат подписки для всех систем — [[Zapret/premium#Mihomo — не только для iPhone\|Mihomo не только для iPhone]] |
 
 ## Telegram и Discord
