@@ -74,6 +74,8 @@ If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it
 
 In Mihomo apps (Clash Mi, Clash Verge Rev) the choice is in the group «🌐 VPnBot»: «🛡 Stable» keeps the first working server, «⚡ By latency» picks the fastest one, «👆 Manual choice» is any server from the list. If your bot is in Russian, these groups have Russian names. Turning Mihomo on also turns on the VLESS and Hysteria 2 subscriptions of your plan, so the profile gets its servers within a few minutes; a subscription you turned off or deleted yourself stays off.
 
+To share the VPN with a TV or a set-top box, open /mihomo → «📺 Share with a TV» in the bot: it lists the steps for Clash Verge Rev, FlClash, Clash Meta for Android and Clash Mi. The profile keeps the port closed to the network until you allow it in the app; do that at home only, the port has no password.
+
 On Windows, Zapret KVN has two modes. **«VPN (TUN)»** sends the whole computer through the VPN — choose it if unsure. **«Прокси»** (Proxy) covers only programs that use the system proxy.
 
 ## Personal account website
