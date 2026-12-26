@@ -61,6 +61,8 @@ XHTTP — один из транспортов Xray, подробно разоб
 
 Самое важное — что происходит, если строки в конфиге нет. Это решают функции [`GetNormalizedScMaxEachPostBytes` и `GetNormalizedScMinPostsIntervalMs`](https://github.com/XTLS/Xray-core/blob/7c8dbcb4bbec7f80d16070069e0b2f7bf3aca62c/transport/internet/splithttp/config.go#L140-L161): если параметр не задан, Xray берёт 1 000 000 байт и 30 мс. Те же значения стоят в [первой версии этого транспорта, v1.8.24 2024 года](https://github.com/XTLS/Xray-core/blob/v1.8.24/transport/internet/splithttp/config.go), когда он ещё назывался SplitHTTP, и они не менялись до ноября 2026 года. Эти же умолчания давно записаны и в таблице параметров в заметке [[xray/xhttp|о XHTTP]].
 
+В стабильной версии 26.12.22 (22 декабря 2026) эти умолчания не изменились, 1 000 000 байт и 30 мс; как и прежде, при отсутствии строки берутся они же. Новое только в проверке конфига: отрицательное значение `scMaxEachPostBytes` или диапазон, начинающийся с нуля, ядро теперь отвергает ([PR #7564](https://github.com/XTLS/Xray-core/pull/7564)), а одиночный `0` по-прежнему означает умолчание. Режим `auto` с REALITY тоже по-прежнему выбирает `stream-one`.
+
 Проще говоря: «30» в конфиге означает «делай как обычно». Строка со значением по умолчанию и пустое место на её месте для Xray одно и то же.
 
 ## Откуда взялась история
@@ -123,6 +125,7 @@ XHTTP — один из транспортов Xray, подробно разоб
 - [3x-ui v2.9.4 — значение «30» для исходящих XHTTP-подключений в outbound.js](https://github.com/MHSanaei/3x-ui/blob/v2.9.4/web/assets/js/model/outbound.js#L359)
 - [3x-ui v2.9.4 — значение «1000000» для входящих XHTTP-подключений в inbound.js](https://github.com/MHSanaei/3x-ui/blob/v2.9.4/web/assets/js/model/inbound.js#L481)
 - [Xray-core, config.go — значения по умолчанию 1 000 000 байт и 30 мс](https://github.com/XTLS/Xray-core/blob/7c8dbcb4bbec7f80d16070069e0b2f7bf3aca62c/transport/internet/splithttp/config.go#L140-L161)
+- [Xray-core, PR #7564 — проверка `scMaxEachPostBytes` в 26.12.22](https://github.com/XTLS/Xray-core/pull/7564)
 - [Xray-core v1.8.24, config.go — те же умолчания в 2024 году](https://github.com/XTLS/Xray-core/blob/v1.8.24/transport/internet/splithttp/config.go)
 - [Xray-core, dialer.go — пауза перед каждым POST в режиме packet-up](https://github.com/XTLS/Xray-core/blob/7c8dbcb4bbec7f80d16070069e0b2f7bf3aca62c/transport/internet/splithttp/dialer.go#L506-L508)
 - [Xray-core, dialer.go — выбор режима stream-one для REALITY в режиме auto](https://github.com/XTLS/Xray-core/blob/7c8dbcb4bbec7f80d16070069e0b2f7bf3aca62c/transport/internet/splithttp/dialer.go#L333-L341)

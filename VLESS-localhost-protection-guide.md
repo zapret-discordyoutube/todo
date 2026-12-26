@@ -286,19 +286,19 @@ Karing использует sing-box core с тремя mixed-inbound порта
        "rules": [
          {
            "type": "field",
-           "processName": ["firefox", "chrome", "msedge", "telegram"],
+           "process": ["firefox", "chrome", "msedge", "telegram"],
            "outboundTag": "proxy"
          },
          {
            "type": "field",
-           "processName": ["yandex", "vk", "ozon"],
+           "process": ["yandex", "vk", "ozon"],
            "outboundTag": "block"
          }
        ]
      }
    }
    ```
-   > **Ограничение:** `processName` работает только для локальных подключений (тот же хост). Формат: `"firefox"` (без .exe) или `"C:\\Program Files\\app.exe"` (абсолютный путь).
+   > **Ограничение:** `process` работает только для локальных подключений (тот же хост). Формат: `"firefox"` (без .exe) или `"C:\\Program Files\\app.exe"` (абсолютный путь).
 
 ### Приоритет 2: Конфигурация клиента
 
@@ -684,6 +684,9 @@ xray-core и sing-box **не реализуют** per-packet аутентифи�
 }
 ```
 
+> [!note] `blackhole` в Xray-core 26.12.22
+> Версия 26.12.22 объявила исходящий `blackhole` устаревшим: он работает, но ядро печатает предупреждение. Замена — `{"protocol":"direct","tag":"block","settings":{"firewall":[{"action":"block","delay":0,"logLevel":"none"}]}}`. Ставить её можно только после обновления ядра: на 26.11.9 такой блок не блокирует, а открывает прямой выход. Подробности — [[xray-core/changes-26-12-22|Что нового в Xray-core 26.12.22]].
+
 ### Что делает каждое правило маршрутизации
 
 | Правило | Что блокирует/перенаправляет | Зачем |
@@ -883,6 +886,8 @@ bash warp-go.sh
 
 ### xray-core клиент
 
+Исходящий `proxy` записан «плоско»: адрес, UUID и `flow` лежат прямо в `settings`. Такая запись работает и в 26.11.9, и в 26.12.22, а старая с `vnext` в 26.12.22 не запускается ([[xray-core/changes-26-12-22|Что нового в Xray-core 26.12.22]]).
+
 ```json
 {
   "routing": {
@@ -919,15 +924,11 @@ bash warp-go.sh
       "protocol": "vless",
       "tag": "proxy",
       "settings": {
-        "vnext": [{
-          "address": "ВАШ_СЕРВЕР",
-          "port": 443,
-          "users": [{
-            "id": "ВАШ_UUID",
-            "encryption": "none",
-            "flow": "xtls-rprx-vision"
-          }]
-        }]
+        "address": "ВАШ_СЕРВЕР",
+        "port": 443,
+        "id": "ВАШ_UUID",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "network": "tcp",
@@ -1082,6 +1083,8 @@ v2rayNG — самый популярный xray-клиент на Android. Он
 
 v2rayNG поддерживает импорт полного xray JSON-конфига. Можно попробовать включить auth через custom config:
 
+Исходящий в этом конфиге записан «плоско», без `vnext`: так его принимают и ядро 26.11.9, и 26.12.22, а старая запись в 26.12.22 не запускается.
+
 **Шаг 1.** Создайте файл `config.json` на телефоне (через любой текстовый редактор):
 
 ```json
@@ -1131,19 +1134,11 @@ v2rayNG поддерживает импорт полного xray JSON-конф�
       "protocol": "vless",
       "tag": "proxy",
       "settings": {
-        "vnext": [
-          {
-            "address": "ВАШ_СЕРВЕР_IP",
-            "port": 443,
-            "users": [
-              {
-                "id": "ВАШ_UUID",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
+        "address": "ВАШ_СЕРВЕР_IP",
+        "port": 443,
+        "id": "ВАШ_UUID",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "network": "tcp",
