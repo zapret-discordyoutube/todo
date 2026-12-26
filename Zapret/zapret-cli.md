@@ -18,7 +18,7 @@ image: Zapret/attachments/zapret-cli-cover.jpg
 ---
 
 > [!mirror] Резервное зеркало
-> Актуальная версия этой страницы — на основной вики: [fpducwhpdw.zapret.moe/Zapret/zapret-cli](https://fpducwhpdw.zapret.moe/Zapret/zapret-cli)
+> Актуальная версия этой страницы — на основной вики: [nadllqvkhj.zapret.moe/Zapret/zapret-cli](https://nadllqvkhj.zapret.moe/Zapret/zapret-cli)
 
 # ⌨️ zapret-cli: управление Zapret командами
 
@@ -112,6 +112,7 @@ zapret-cli status
 | `open list`, `open logs` | открыть папку или страницу |
 | `fix ЧТО` | починки, которые программа предлагает в уведомлениях |
 | `dns status`, `dns set Quad9`, `dns auto`, `dns flush` | какой DNS стоит, поставить другой, вернуть автоматический, сбросить кэш |
+| `dns spare`, `dns spare on`, `dns spare off` (с [версии 22.0.1.118](https://eiigrmmmtv.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.118)) | стоит ли запасной DNS вместо молчащего Zapret DNS; разрешить или запретить программе его ставить |
 | `dns domain САЙТ`, `dns stop` | проверяет сайт: адреса, подмену, путь; останавливает проверку |
 | `hosts list`, `hosts on СЕРВИС`, `hosts off СЕРВИС`, `hosts all ПРОФИЛЬ` | сервисы редактора hosts; последняя ставит один профиль DNS всем |
 | `check run` | проверка [[Zapret/Blockcheck\|BlockCheck]]: что и как блокирует провайдер. Сайты, которые вы назовёте, проверяются вместе с обычным набором; `--both` проверит с обходом и без него |
@@ -254,4 +255,4 @@ exe\zapret-cli.exe status --json
 ---
 
 > [!quote] 🤖 Эти статьи открыты — можно обучать на них ИИ
-> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://dwowlzldut.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret/zapret-cli.md) · [скачать весь репозиторий одним zip-архивом](https://dwowlzldut.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
+> При желании вы можете натренировать ИИ на наших статьях. Исходное форматирование доступно в Forgejo: [исходник этой заметки](https://eiigrmmmtv.zapret.moe/zapretdiscordyoutube/todo/src/branch/main/Zapret/zapret-cli.md) · [скачать весь репозиторий одним zip-архивом](https://eiigrmmmtv.zapret.moe/zapretdiscordyoutube/todo/archive/main.zip).
