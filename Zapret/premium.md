@@ -258,7 +258,7 @@ flowchart LR
 
 | Приложение | Куда вставить | Подробно |
 |---|---|---|
-| ZapretKVN (Android) | «Серверы» → «Ссылка» → вставить → «Загрузить preview» → «Один профиль-группа» | [[ZapretKVN/android\|по шагам со скриншотами]] |
+| ZapretKVN (Android) | «Подписки» → «Ссылка» → вставить → «Добавить» | [[ZapretKVN/android\|по шагам со скриншотами]] |
 | Zapret KVN (Windows), v2rayN | добавить подписку по ссылке, обновить подписки | [[premium/v2rayn\|v2rayN со скриншотами]] |
 | Clash Mi, Clash Verge Rev, FlClash | «Профили» → добавить по ссылке | [[premium/apps\|по приложениям]] |
 | Happ, V2RayTun | «+» → вставить из буфера обмена | [[premium/apps\|по приложениям]] |
