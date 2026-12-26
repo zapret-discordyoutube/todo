@@ -191,9 +191,9 @@ image: Zapret/attachments/hosts-v98-editor.png
 | GeoHide | новые адреса открылись в 6 сетях из 8, три других — в 1 из 8 |
 | DNS-AI | новый адрес открылся в 7 сетях из 8, но ответ шёл 4–11 секунд |
 | Malw.link, AstraCat | не ответили ни в одной |
-| Zapret DNS | сервер не работает с 26 декабря, около 04:00 |
+| Zapret DNS | утром не работал, снова включён в 16:28; в 16:30 посредник открылся в 14 сетях из 16, ответ около секунды |
 
-Новые адреса GeoHide и DNS-AI записаны в [версии 22.0.1.121](https://eiigrmmmtv.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.121). Попробуйте сначала GeoHide, потом DNS-AI.
+Новые адреса GeoHide и DNS-AI записаны в [версии 22.0.1.121](https://eiigrmmmtv.zapret.moe/zapretdiscordyoutube/zapretgui/releases/tag/22.0.1.121). Попробуйте сначала Zapret DNS, потом GeoHide, а если не помогло — DNS-AI.
 
 ## Если ни один профиль не помогает
 
