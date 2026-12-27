@@ -26,7 +26,7 @@ description: "Карта протоколов обхода блокировок:
 - Протоколы-ветераны — [[protocols/shadowsocks|Shadowsocks]], [[protocols/vmess|VMess]], [[protocols/trojan|Trojan]] — рабочие, но у каждого есть исторический багаж: сломанные шифры, устаревшие режимы, отсутствие ответа на современный детект.
 - Сегодняшний мейнстрим — [[xray/vless|VLESS]] с [[xray/reality|REALITY]] по TCP и [[Hysteria/00-overview|Hysteria 2]] с [[protocols/tuic|TUIC]] по QUIC/UDP.
 - Отдельная линия — протоколы, целиком посвящённые маскировке: [[protocols/anytls|AnyTLS]], [[protocols/shadowtls|ShadowTLS]] и Restls, [[protocols/naiveproxy|NaiveProxy]].
-- **Поддержка протокола ядром — не формальность, а жёсткое ограничение**: NaiveProxy есть только в sing-box; TUIC и ShadowTLS — не в Xray-core; Hysteria 2 в Xray-core появилась недавно (январь 2026) и настраивается иначе, чем у соседей. Сначала проверяйте поддержку, потом сравнивайте удобство.
+- **Поддержка протокола ядром — не формальность, а жёсткое ограничение**: NaiveProxy есть в sing-box и, с версии 1.19.36, в mihomo; TUIC и ShadowTLS — не в Xray-core; Hysteria 2 в Xray-core появилась недавно (январь 2026) и настраивается иначе, чем у соседей. Сначала проверяйте поддержку, потом сравнивайте удобство.
 
 ## Три слоя, которые все путают
 
@@ -121,7 +121,7 @@ description: "Карта протоколов обхода блокировок:
 | AnyTLS | ✅ | ✅ | ❌ |
 | Snell | ✅ | только в 1.14-beta | ❌ |
 | SSH | ✅ | ✅ | ❌ |
-| **NaiveProxy** | ❌ | ✅ | ❌ |
+| **NaiveProxy** | только исходящий, с 1.19.36 (декабрь 2026) | ✅ | ❌ |
 | Tailscale | ✅ | ✅ (как endpoint) | ❌ |
 | OpenVPN | ✅ | только в 1.14-beta (endpoint: и клиент, и сервер) | ❌ |
 | Mieru, MASQUE, Sudoku, TrustTunnel | ✅ | только в форке [[sing-box/sing-box-extended\|sing-box-extended]] | ❌ |

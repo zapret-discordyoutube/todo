@@ -229,7 +229,8 @@ NaiveProxy (произносится «наив-прокси») — это пр�
 | [**NekoBox**](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) 1.4.2 для Android | ✅ проверено нами: и ключ-строка из буфера, и подписка работают, но нужен отдельный плагин Naive (APK из [MatsuriDayo/plugins](https://github.com/MatsuriDayo/plugins/releases), без него NaiveProxy в приложении не включается); после импорта из строки имя сервера заменяется на `хост:443` |
 | [**Throne**](https://github.com/throneproj/Throne/releases) 1.4.5 для Windows | ✅ проверено нами: и ключ-строка, и подписка подключаются. Linux и macOS не проверялись |
 | [**Shadowrocket**](https://apps.apple.com/us/app/shadowrocket/id932747118) (iPhone) | ⚠️ NaiveProxy упомянут в обновлениях приложения; импорт подписки не подтверждён |
-| Clash Verge Rev и другие программы на ядре Mihomo | ❌ NaiveProxy не поддерживают (в описании ядра такого типа сервера нет) |
+| [**Clash Meta for Android**](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) 2.11.39+, Clash Mi и само ядро Mihomo 1.19.36+ | ✅ с 27 декабря 2026 линии NaiveProxy приходят в подписке Mihomo сами, отдельно ничего добавлять не нужно. Они стоят в общем списке, автоматические группы берут их последними. UDP через такую линию не идёт: программы пробуют TCP, а звонкам и играм лучше другая линия |
+| Clash Verge Rev, FlClash, Clash Party (ядро Mihomo) | ❌ линий NaiveProxy не будет: программа не сообщает версию своего ядра, а старое ядро с такой линией отвергает всю подписку целиком. Остальные линии работают как раньше |
 | v2rayNG (официальная сборка), Streisand, Happ | ❌ NaiveProxy в списках их протоколов нет |
 | sing-box (официальные приложения SFA, SFI, SFM) | ❔ ядро умеет NaiveProxy только в части сборок; в приложениях не подтверждено |
 
