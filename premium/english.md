@@ -26,26 +26,26 @@ description: "Zapret VPN guide in English: the bot @zapretvpns_bot speaks Englis
 
 | Step | Where | What to tap | What you get |
 |---|---|---|---|
-| 1. Top up the balance | bot | «💳 Plan and balance» → «💰 Top up» → amount → pay | money on your bot balance |
-| 2. Buy a plan | bot | «🛒 Buy / renew» → plan → period → confirm | an active plan |
+| 1. Choose a plan | bot | «💳 Plan and balance» → «🛒 Buy / renew» → plan | the payment screen |
+| 2. Pay | bot | «💳 Pay … and turn on …» → pay with SBP | an active plan: it turns on by itself |
 | 3. Get your link | bot | «🚀 Connect a device» → «🌐 Whole internet (VPN)» → your device → the subscription button | a link `https://…` |
 | 4. Turn on the VPN | app | add the link as a subscription, pick a server, connect | a working VPN |
 
 If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it has 15 servers instead of 2 and all Telegram proxies.
 
-## Step 1. Top up the balance
+## Step 1. Choose a plan
 
 1. Open [@zapretvpns_bot](https://telegram.me/zapretvpns_bot) and tap «Start».
-2. Tap **«💳 Plan and balance»** («💳 Подписка и баланс»), then **«💰 Top up»** («💰 Пополнить»).
-3. Choose an amount or type it in digits, for example `199`.
-4. Tap a payment button, open the link it gives and pay with SBP (Russia's fast payment system) in your bank app. The bot offers two payment systems, Pally and Antilopay: either one credits the same balance, so if one does not open, use the other. The «💝 … (N ₽ + donation)» button adds a voluntary donation to the project; the «🔁 Antilopay … every month / every week» buttons turn on an automatic top-up that charges the linked account on schedule.
-5. Come back to the bot: the money arrives by itself within seconds. If nothing changed after a minute, tap «🔄 Check payment» («🔄 Проверить оплату»): the card switches to «🔄 Checking the payment…» and a few seconds later shows the answer in the same card — paid, still processing, not paid or declined by the bank. If the bank declined it, the bill is still valid: pay again with the same link, in SBP you can choose another bank. The bot sends a separate message once the money is credited.
+2. Tap **«💳 Plan and balance»** («💳 Подписка и баланс»), then **«🛒 Buy / renew»** («🛒 Купить / продлить»).
+3. All plans are on one screen with the price for a month. For another period tap it in the upper buttons, from 1 day to 2 years: the prices change at once.
+4. Tap a plan — **💎 MAX** if unsure.
 
-## Step 2. Buy a plan
+## Step 2. Pay
 
-1. On the same screen tap **«🛒 Buy / renew»** («🛒 Купить / продлить»).
-2. Choose a plan — **💎 MAX** if unsure — then the period.
-3. Confirm. The bot answers «✅ Subscription successfully purchased!» («✅ Подписка успешно оформлена!») and shows the next step. Usually this takes a couple of seconds. If the purchase has not finished yet, the bot shows «⏳ Purchase in progress» («⏳ Покупка обрабатывается»): do not tap again — there is no second charge, and the bot sends the result in a separate message. If the subscription could not be created, the charged amount goes back to your balance, and a message tells you so.
+1. Tap the green button **«💳 Pay 199 ₽ and turn on MAX»** («💳 Оплатить 199 ₽ и включить MAX») and pay with SBP (Russia's fast payment system) in your bank app. If the page does not open, use «💳 Antilopay …», the second payment system. «💝 … with a donation to the project» adds a voluntary donation; «🔁 Pay every month automatically» charges the linked account once a month.
+2. Come back to the bot. **The plan turns on by itself** within seconds: the bot says «✅ MAX is on until …» and asks which device to connect.
+
+The plan waits for the payment for one hour, the exact time is on the screen. If you pay later, the money stays on your balance and you can buy the plan with it. If you already have money on the balance, the bot asks only for what is missing. While your current subscription still runs, the bot asks you to top up first and then to choose: merge the subscriptions or buy a separate one. If the bank declined the payment, pay again with the same link: in SBP you can choose another bank.
 
 ## Step 3. Get your link
 
