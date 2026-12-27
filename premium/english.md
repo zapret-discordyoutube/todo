@@ -45,7 +45,7 @@ If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it
 1. Tap the green button **«💳 Pay 199 ₽ and turn on MAX»** («💳 Оплатить 199 ₽ и включить MAX») and pay with SBP (Russia's fast payment system) in your bank app. If the page does not open, use «💳 Antilopay …», the second payment system. «💝 … with a donation to the project» adds a voluntary donation; «🔁 Pay every month automatically» charges the linked account once a month.
 2. Come back to the bot. **The plan turns on by itself** within seconds: the bot says «✅ MAX is on until …» and asks which device to connect.
 
-The plan waits for the payment for one hour, the exact time is on the screen. If you pay later, the money stays on your balance and you can buy the plan with it. If you already have money on the balance, the bot asks only for what is missing. While your current subscription still runs, the bot asks you to top up first and then to choose: merge the subscriptions or buy a separate one. If the bank declined the payment, pay again with the same link: in SBP you can choose another bank.
+The plan waits for the payment for one hour, the exact time is on the screen. If you pay later, the money stays on your balance and you can buy the plan with it. If you already have money on the balance, the bot asks only for what is missing. While your current subscription still runs, the bot asks before the payment: merge the subscriptions (what is left of the old one becomes days of the new one, the bot shows how many) or buy a separate one. If the bank declined the payment, pay again with the same link: in SBP you can choose another bank.
 
 ## Step 3. Get your link
 
