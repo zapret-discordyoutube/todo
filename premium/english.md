@@ -28,7 +28,7 @@ description: "Zapret VPN guide in English: the bot @zapretvpns_bot speaks Englis
 |---|---|---|---|
 | 1. Choose a plan | bot | «💳 Plan and balance» → «🛒 Buy / renew» → plan | the payment screen |
 | 2. Pay | bot | «💳 Pay … and turn on …» → pay with SBP | an active plan: it turns on by itself |
-| 3. Get your link | bot | «🚀 Connect a device» → «🌐 Whole internet (VPN)» → your device → the subscription button | a link `https://…` |
+| 3. Get your link | bot | «🚀 Connect a device» → your device → «➕ Add to …» | a link `https://…` |
 | 4. Turn on the VPN | app | add the link as a subscription, pick a server, connect | a working VPN |
 
 If you don't know which plan to take — take **💎 MAX** (199 ₽ a month): it has 15 servers instead of 2 and all Telegram proxies.
@@ -50,24 +50,24 @@ The plan waits for the payment for one hour, the exact time is on the screen. If
 ## Step 3. Get your link
 
 1. In the main menu tap the green button **«🚀 Connect a device»** («🚀 Подключить устройство»).
-2. Tap **«🌐 Whole internet (VPN)»** («🌐 Весь интернет (VPN)»). «✈️ Telegram only» («✈️ Только Telegram») gives a proxy inside Telegram instead.
-3. Choose your device. The bot names the app to install and gives one button for your link:
+2. Choose your device. «✈️ Telegram only» («✈️ Только Telegram») gives a proxy inside Telegram instead.
+3. The screen of the device has three steps and the buttons «⬇️ Download …» («⬇️ Скачать …»), «➕ Add to …» («➕ Добавить в …») and «🔗 Link and QR code» («🔗 Ссылка и QR-код»). If something does not work, «🆘 It does not work» («🆘 Не получается») asks what happens and helps.
 
-| Your device | Install | Tap in the bot |
+| Your device | Install | The link the bot gives |
 |---|---|---|
-| 🤖 Android | [ZapretKVN](https://git2.zapret.moe/zapretkvn/ZapretKVN-android/releases/latest), file `…-arm64-v8a.apk` | «🔗 Get Xray subscription» («🔗 Получить Xray-подписку») |
-| 🍏 iPhone / iPad | [Clash Mi](https://clashmi.app/download) | «🧭 Get Mihomo subscription» («🧭 Получить Mihomo-подписку») |
-| 🪟 Windows | [Zapret KVN](https://git2.zapret.moe/zapretkvn/zapret-kvn) | «🔗 Get Xray subscription» |
-| 💻 macOS / Linux | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | «🧭 Get Mihomo subscription» |
+| 🤖 Android | [ZapretKVN](https://git2.zapret.moe/zapretkvn/ZapretKVN-android/releases/latest), file `…-arm64-v8a.apk` | Xray subscription |
+| 🍏 iPhone / iPad | [Clash Mi](https://clashmi.app/download) | Mihomo subscription |
+| 🪟 Windows | [Zapret KVN](https://git2.zapret.moe/zapretkvn/zapret-kvn) | Xray subscription |
+| 💻 macOS / Linux | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | Mihomo subscription |
 
-4. The bot shows a card with your link `https://…`. **Tap the link — Telegram copies it.**
+4. «🔗 Link and QR code» shows a card with your link `https://…`. **Tap the link — Telegram copies it.**
 
 > [!warning] The link is personal
 > Anyone with your link can use your VPN. Do not post it in chats or show it on screenshots. If it leaked, open the subscription card → «⋯ More» («⋯ Ещё») → «♻️ Change link» («♻️ Сменить ссылку»).
 
 ## Step 4. Turn on the VPN
 
-1. On Android the fastest way is a button: on the subscription card tap «📲 Import» («📲 Импортировать») → «📲 Open in ZapretKVN» («📲 Открыть в ZapretKVN») → «Open ZapretKVN» → «Добавить» (version 0.7.34 or newer). Otherwise open the app and add the link as a subscription: in ZapretKVN for Android «Серверы» → «Ссылка» → paste; in Zapret KVN for Windows — add a subscription by link; in Clash apps — «Profiles» → add by URL.
+1. On Android the fastest way is a button: on the screen of the device tap «➕ Add to ZapretKVN» («➕ Добавить в ZapretKVN») → «Open ZapretKVN» → «Добавить» (version 0.7.34 or newer). Otherwise open the app and add the link as a subscription: in ZapretKVN for Android «Серверы» → «Ссылка» → paste; in Zapret KVN for Windows — add a subscription by link; in Clash apps — «Profiles» → add by URL.
 2. If the server list is empty, refresh the subscription. An empty list explains itself: its entries say what to do, for example «⚠️ No keys yet — open the bot».
 3. Pick a server and press the big connect button. Android and iPhone ask for VPN permission the first time — allow it. Some servers are named «exit · entry», for example «🇳🇱 Hihihaha · Timentry»: the first word is the server abroad whose address you use on the internet (the flag is its country), the second is the server in Russia the app connects to, so your provider sees only the entry. Each pair is a server with its own key; its second line has a number, «🇳🇱 Hihihaha · Timentry · 2»: the two lines are two ways to reach the same entry (gRPC and WebSocket) with the same key, so if one does not work, try the other. If a pair stops opening, pick another pair with the same exit. When your plan ends, the first line of the list says «Your subscription has ended, renew it in the bot @zapretvpns_bot» and the old names under it do not connect: renew the plan and update the subscription, the link stays the same.
 4. Check: open YouTube or a site that does not open without a VPN.
