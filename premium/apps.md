@@ -66,7 +66,7 @@ description: "Какое приложение поставить для Zapret V
 
 | Приложение | Ссылка из бота | Как добавить |
 |---|---|---|
-| ⭐ [ZapretKVN](https://eiigrmmmtv.zapret.moe/zapretkvn/ZapretKVN-android/releases/latest) — наш клиент | Xray- и Hysteria 2-подписка | «Серверы» → «Ссылка» → вставить → «Добавить». [[ZapretKVN/android\|Пошагово со скриншотами]] |
+| ⭐ [ZapretKVN](https://eiigrmmmtv.zapret.moe/zapretkvn/ZapretKVN-android/releases/latest) — наш клиент | Xray- и Hysteria 2-подписка | в боте «📲 Импортировать» → «📲 Открыть в ZapretKVN» → «Открыть ZapretKVN» → «Добавить» (с версии 0.7.34) или вручную: «Серверы» → «Ссылка» → вставить → «Добавить». [[ZapretKVN/android\|Пошагово со скриншотами]] |
 | [v2rayNG](https://github.com/2dust/v2rayNG/releases/latest) | Xray-подписка | меню ☰ → группы подписок → «+» → вставить адрес в поле URL → сохранить; на главном экране «⋮» → обновить подписку; включение — круглая кнопка внизу справа |
 | [Happ](https://play.google.com/store/apps/details?id=com.happproxy) (есть в Google Play) | Xray-подписка | «+» в правом верхнем углу → вставка из буфера обмена; включение — большая кнопка |
 | [FlClash](https://github.com/chen08209/FlClash) | Mihomo-подписка | «Профили» → «+» → по URL → вставить; затем кнопка запуска на главной |
