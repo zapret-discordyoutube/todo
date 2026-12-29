@@ -70,7 +70,7 @@ flowchart TB
 | **Zapret Premium** | оформление Zapret GUI: фоны, новогодняя тема, плашка Premium; к VPN отношения не имеет | [[premium/premium\|что даёт Premium]] |
 | **ZapretKVN / Zapret KVN** | наше VPN-приложение: Android (ZapretKVN) и Windows (Zapret KVN) | [[ZapretKVN/android\|Android по шагам]], [[ZapretKVN/zapret-kvn-windows\|Windows]] |
 | **ZaStoGram** | наш Telegram-клиент для Android и Windows, обходит блокировку Telegram сам | [[ZapretKVN/android#ZaStoGram: Telegram, которому не нужен VPN\|что это]] |
-| **status.zapret.moe** | открытая страница состояния всех серверов и протоколов: у какого сервера сбой, насколько он надёжен за месяц, сколько на нём людей | [status.zapret.moe](https://status.zapret.moe), [[Zapret/premium#Что показывает status.zapret.moe\|как её читать]] |
+| **status.zapret.moe** | открытая страница состояния всех серверов и протоколов: у какого сервера сбой, насколько он надёжен за месяц, сколько на нём людей | [открыть страницу статуса](https://script.google.com/macros/s/AKfycbxW1N9fe8QG4e0kemVM_uD9e3hnzNdx0fBSaVISyIsK_gG_O4FY1neDHAGUE3AHvDs4/exec?s=status), [[Zapret/premium#Что показывает status.zapret.moe\|как её читать]] |
 
 ## Бот и оплата
 
